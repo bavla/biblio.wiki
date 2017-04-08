@@ -13,5 +13,5 @@ n'(N) = diag(1/max(1,outdeg(v)-1)) * N
 `Vectors/Max(First,Second)`  
 `Vector/Transform/Invert`  
 `select network N`  
-`Operations/Network+Vector/Vector#Network/Output = n'(N)'`  
+`Operations/Network+Vector/Vector#Network/Output = n'(N)`  
 
