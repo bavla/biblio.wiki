@@ -1,6 +1,6 @@
-## normalization of 2-mode network
+## Newman's normalization of 2-mode network
 
-n(N) = diag(1/max(1,outdeg(v))) * N
+n'(WA) = diag(1/max(1,outdeg(v)-1)) * WA
 
 `select/read WAc network`  
 `Network/Create Vector/Centrality/Degree/Output`  
@@ -11,4 +11,11 @@ n(N) = diag(1/max(1,outdeg(v))) * N
 `Vectors/Max(First,Second)`  
 `Vector/Transform/Invert`  
 `Operations/Network+Vector/Vector#Network/Output = N`  
+`select V1 as First vector`  
+`select V2 as Second vector`  
+`Vectors/Subtract (First-Second)`  
+`Vectors/Max(First,Second)`  
+`Vector/Transform/Invert`  
+`select/read WAc network`  
+`Operations/Network+Vector/Vector#Network/Output = N'`  
 
