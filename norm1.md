@@ -1,3 +1,18 @@
+## normalization of 1-mode network
+
+n(N) = diag(1/max(1,outdeg(v))) * N
+
+`select/read WAc network`  
+`Network/Create Vector/Centrality/Degree/Output`  
+`Network/2-Mode Network/Partition into 2 Modes`  
+`Operations/Vector+Partition/Extract Subvector [1] = V1`  
+`Vector/Create Constant Vector [5695,1] = V2`  
+`select V1 as Second vector`  
+`Vectors/Max(First,Second)`  
+`Vector/Transform/Invert`  
+`Operations/Network+Vector/Vector#Network/Output = N`  
+
+
 `% Normalized 1-mode network N`  
 `% by Vladimir Batagelj, April 4, 2017`  
 `% Output degree centrality of 3. Cite.net (5695)`  
