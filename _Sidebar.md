@@ -1,5 +1,3 @@
-# NetGloW Workshop
-* examples
-* problem 1
-* problem 2
-* problem 3
+# Index
+* [NetGloW workshop 2018](https://github.com/bavla/biblio/wiki/ngWS)
+* [Bibliographic macros](https://github.com/bavla/biblio/wiki/macros)
