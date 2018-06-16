@@ -30,7 +30,7 @@ institutions, countries, etc.).
 ## Workshop outline
 
 
-See the Upsala slides - https://github.com/bavla/biblio/blob/master/doc/WS/bibnet.pdf .
+See the Upsala slides - [bibnet.pdf](https://github.com/bavla/biblio/blob/master/doc/WS/bibnet.pdf).
 
 ### 1. Transforming bibliographic data into networks
 
