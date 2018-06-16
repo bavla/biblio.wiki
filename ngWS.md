@@ -1,6 +1,5 @@
 # NetGloW workshop
 
-# Workshop outline
 
 ## Info
 
@@ -28,9 +27,10 @@ of networks transformation we can get many different kinds of mostly two-mode ne
 relations between different entities included in data bases (works, authors, journals, key words, 
 institutions, countries, etc.).
 
-## Outline
+## Workshop outline
 
-See the Upsala slides - bibnet.pdf.
+
+See the Upsala slides - https://github.com/bavla/biblio/blob/master/doc/WS/bibnet.pdf .
 
 ### 1. Transforming bibliographic data into networks
 
