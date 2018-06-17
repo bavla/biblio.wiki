@@ -34,7 +34,7 @@ See the Upsala slides - [bibnet.pdf](https://github.com/bavla/biblio/blob/master
 
 ### 1. Transforming bibliographic data into networks
 
-Goals, research questions, theory
+[Goals, research questions, theory](https://github.com/bavla/biblio/wiki/ngWS-goals)
 
 Sources of data
 
