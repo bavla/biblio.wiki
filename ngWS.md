@@ -44,8 +44,7 @@ See the Upsala slides - [bibnet.pdf](https://github.com/bavla/biblio/blob/master
 
 [Problem 3:](https://github.com/bavla/biblio/wiki/ngWS-P3) Entity identification/resolution
 
-[Problem 4:](https://github.com/bavla/biblio/wiki/ngWS-P4) non-Latin alphabets
-- Russian (Unicode, automatic transcription)
+[Problem 4:](https://github.com/bavla/biblio/wiki/ngWS-P4) Non-Latin alphabets
 
 [Problem 5:](https://github.com/bavla/biblio/wiki/ngWS-P5) Boundary problem when extracting subset of data
 - preliminary citation network analysis; manually completing the important data 
