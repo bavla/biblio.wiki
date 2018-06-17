@@ -38,12 +38,12 @@ See the Upsala slides - [bibnet.pdf](https://github.com/bavla/biblio/blob/master
 
 [Bibliographic data](https://github.com/bavla/biblio/wiki/ngWS-data)
 
-Problem 1: detail of description (list of attributes); completnes of description (all authors?)
+[Problem 1:](https://github.com/bavla/biblio/wiki/ngWS-P1) detail of description (list of attributes); completnes of description (all authors?)
 
-Problem 2: different cultures in different disciplines
+[Problem 2:](https://github.com/bavla/biblio/wiki/ngWS-P2) different cultures in different disciplines
 - examples of diverse citation practices
 
-Problem 3: entity identification/resolution
+[Problem 3:](https://github.com/bavla/biblio/wiki/ngWS-P3) entity identification/resolution
 - synonyms, homonyms
   - normalization - at data entry
   - standardization use standards whenever possible
@@ -54,15 +54,15 @@ Problem 3: entity identification/resolution
   - "dictionaries"
     - [keywords](https://www.wordstream.com/keywords) [lemmatization lists](https://github.com/michmech/lemmatization-lists)
 
-Problem 4: non-Latin alphabets
+[Problem 4:](https://github.com/bavla/biblio/wiki/ngWS-P4) non-Latin alphabets
 - Russian (Unicode, automatic transcription)
 
-Boundary problem when extracting subset of data
+[Problem 5:](https://github.com/bavla/biblio/wiki/ngWS-P5) Boundary problem when extracting subset of data
 - preliminary citation network analysis; manually completing the important data 
 
-Tools for collection and mantainance of bibliographic data
+[Tools](https://github.com/bavla/biblio/wiki/ngWS-collT) for collection and mantainance of bibliographic data
 
-Conversion to networks
+[Conversion](https://github.com/bavla/biblio/wiki/ngWS-conv) to networks
 
 **Note:** examples from WoS and eLibrary.
 
