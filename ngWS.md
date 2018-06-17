@@ -32,6 +32,8 @@ institutions, countries, etc.).
 
 See the Upsala slides - [bibnet.pdf](https://github.com/bavla/biblio/blob/master/doc/WS/bibnet.pdf).
 
+Interesting [URLs](https://github.com/bavla/biblio/wiki/ngWS-URLs)
+
 ### 1. Transforming bibliographic data into networks
 
 [Goals, research questions, theory](https://github.com/bavla/biblio/wiki/ngWS-goals)
