@@ -46,10 +46,9 @@ See the Upsala slides - [bibnet.pdf](https://github.com/bavla/biblio/blob/master
 
 [Problem 4:](https://github.com/bavla/biblio/wiki/ngWS-P4) Non-Latin alphabets
 
-[Problem 5:](https://github.com/bavla/biblio/wiki/ngWS-P5) Boundary problem when extracting subset of data
-- preliminary citation network analysis; manually completing the important data 
+[Problem 5:](https://github.com/bavla/biblio/wiki/ngWS-P5) Boundary problem 
 
-[Tools](https://github.com/bavla/biblio/wiki/ngWS-collT) for collection and mantainance of bibliographic data
+[Tools](https://github.com/bavla/biblio/wiki/ngWS-collT) for collection and maintenance of bibliographic data
 
 [Conversion](https://github.com/bavla/biblio/wiki/ngWS-conv) to networks
 
