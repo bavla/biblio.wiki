@@ -36,11 +36,7 @@ See the Upsala slides - [bibnet.pdf](https://github.com/bavla/biblio/blob/master
 
 [Goals, research questions, theory](https://github.com/bavla/biblio/wiki/ngWS-goals)
 
-Sources of data
-
-Typical data
-- (semi) structured from data bases
-- data from bibliographies
+[Bibliographic data](https://github.com/bavla/biblio/wiki/ngWS-data)
 
 Problem 1: detail of description (list of attributes); completnes of description (all authors?)
 
