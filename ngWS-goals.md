@@ -1,1 +1,1 @@
-# Goals
+# Goals, research questions, theory
