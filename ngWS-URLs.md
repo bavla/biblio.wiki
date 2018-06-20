@@ -7,4 +7,4 @@
 - [Otfried Cheong](https://en.wikipedia.org/wiki/Otfried_Cheong)
 - [Michael Deza](http://www.mathnet.ru/php/archive.phtml?wshow=paper&jrnid=cheb&paperid=530&option_lang=eng)
 - [Transliteration](http://vladowiki.fmf.uni-lj.si/doku.php?id=pro:bib:tralit)
- 
+- [Citation formats](http://vladowiki.fmf.uni-lj.si/doku.php?id=pro:bib:citef) 
