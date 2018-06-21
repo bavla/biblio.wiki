@@ -56,7 +56,7 @@ of works by the publication year, and the vector of number of pages.
 
 
 
-==== Records from DBLP ====
+#### Records from DBLP 
 
   <article mdate="2004-01-15" key="journals/arscom/BeinekeGL97">
   <author>Lowell W. Beineke</author>
@@ -85,7 +85,7 @@ of works by the publication year, and the vector of number of pages.
 
 
 
-==== Records from Zentralblatt Math ====
+#### Records from Zentralblatt Math 
 
 
   an  00549739
@@ -112,7 +112,7 @@ of works by the publication year, and the vector of number of pages.
 [[http://vlado.fmf.uni-lj.si/pub/progs/ZBml.py|ZBml.py]]
 
 
-==== Record from Web of Science ====
+#### Record from Web of Science 
 
 
   PT J
@@ -154,7 +154,7 @@ of works by the publication year, and the vector of number of pages.
 
 
 
-=== Problems in producing networks ===
+### Problems in producing networks 
 
 Most of the source bibliographic data are semi-structured -- they are available in the form of records from some data base. Selected fields in the record represent different units: names of people, names of journals, keywords, IDs of works, countries, institutions, etc. Unfortunately the names of these units are usually not stored in a standardized way.
 * Synonymy: Unit names meaning the same. Make a partition. Identify (shrink) equivalent units.
@@ -162,11 +162,11 @@ Most of the source bibliographic data are semi-structured -- they are available 
 
 When the unit names are extracted from the text the so called  \keyw{stopwords} are omitted. The equivalence is automatically determined using stemming or lemmatization.
 
-==== Names ==== 
+#### Names  
 Many ways to write the name.  Some data bases are
 trying to standardize the names (DBLP, ZB, ResearcherId). Chinese, 100 names.
 
-==== Keywords ====
+#### Keywords
 Provided in data or extracted from the text (title, abstract). Key phrases.
 
 There can be also errors (typos) in the data base -- correct them in your copy
