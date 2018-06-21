@@ -1,0 +1,230 @@
+
+====== Bibliographic data ======
+===== Sources of data =====
+
+==== Typical data ====
+- (semi) structured from data bases
+- data from bibliographies
+
+
+
+
+
+==== Networks from bibliographic data ====
+
+
+
+From special bibliographies
+(\href{http://www.math.utah.edu/~beebe/}{Bib\TeX})
+and bibliographic services
+(\href{http://thomsonreuters.com/products_services/science/science_products/a-z/web_of_science/}{Web of Science},
+\href{http://www.scopus.com/home.url}{Scopus},
+\href{http://sicris.izum.si/default.aspx?lang=eng}{SICRIS},
+\href{http://citeseer.ist.psu.edu/}{CiteSeer},
+\href{http://www.zentralblatt-math.org/zmath/}{Zentralblatt MATH},
+\href{http://scholar.google.com/schhp?hl=en}{Google Scholar},
+\href{http://www.informatik.uni-trier.de/~ley/db/}{DBLP Bibliography},
+\href{http://www.uspto.gov/}{US patent office},
+\href{http://www.imdb.com/interfaces}{IMDb},
+and others)
+we can derive some two-mode networks on selected topics:\\ \smallskip
+works $\times$ authors ($\mathbf{WA}$),\\
+works $\times$ keywords ($\mathbf{WK}$);\\ \smallskip
+ and from some data also the network\\ \smallskip
+works $\times$ classification ($\mathbf{WC}$) \\ \smallskip
+and the one-mode citation network\\ \smallskip works $\times$ works ($\mathbf{Ci}$);\\ \smallskip
+where works include papers, reports, books, patents etc.\medskip
+
+Besides this we get also at least the partition of works by the journal or publisher, the partition
+of works by the publication year, and the vector of number of pages.
+
+
+\end{frame}
+
+<code>
+%******************************************************************************
+\begin{frame}[fragile]
+\frametitle{Records from BiB\TeX}
+
+{\renewcommand{\baselinestretch}{0.6}\scriptsize
+\begin{verbatim}
+@Article{int:Mizuno1,
+  author =       "S. Mizuno",
+  title =        "An ${O(n^{3}L)}$ algorithm using a sequence for
+                 linear complementarity problems",
+  journal =      "Journal of the Operations Research Society of Japan",
+  volume =       "33",
+  year =         "1990",
+  pages =        "66--75",
+}
+
+@InCollection{int:Vorst1,
+  author =       "{J. G. G. van de} Vorst",
+  title =        "An attempt to use parallel computing in large scale
+                 optimisation",
+  booktitle =    "Logistics, Where Ends Have to Meet~: Proceedings of
+                 the Shell Conference on Logistics in Apeldoorn, The
+                 Netherlands, November 1988",
+  editor =       "{C. F. H. van} Rijn",
+  year =         "1989",
+  pages =        "112--119",
+  publisher =    "Pergamon Press",
+  address =      "Oxford, United Kingdom",
+}
+\end{verbatim}
+}
+
+\href{http://vlado.fmf.uni-lj.si/seminar/05apr06/bib2pajek.py}{Bib2Pajek.py}
+\end{frame}
+
+%******************************************************************************
+\begin{frame}[fragile]
+\frametitle{Records from DBLP}
+
+{\renewcommand{\baselinestretch}{0.6}\scriptsize
+\begin{verbatim}
+<article mdate="2004-01-15" key="journals/arscom/BeinekeGL97">
+<author>Lowell W. Beineke</author>
+<author>Wayne Goddard</author>
+<author>Marc J. Lipman</author>
+<title>Graphs with Maximum Edge-Integrity.</title>
+<year>1997</year>
+<volume>46</volume>
+<journal>Ars Comb.</journal>
+<url>db/journals/arscom/arscom46.html#BeinekeGL97</url>
+</article>
+
+<inproceedings mdate="2004-12-09" key="conf/sigcse/BermanD96">
+<author>A. Michael Berman</author>
+<author>Robert C. Duvall</author>
+<title>Thinking about binary trees in an object-oriented world.</title>
+<pages>185-189</pages>
+<year>1996</year>
+<crossref>conf/sigcse/1996</crossref>
+<booktitle>SIGCSE</booktitle>
+<ee>http://doi.acm.org/10.1145/236536</ee>
+<url>db/conf/sigcse/sigcse1996.html#BermanD96</url>
+</inproceedings>
+\end{verbatim}
+}
+
+\href{http://vlado.fmf.uni-lj.si/seminar/05apr06/dblp2pajek.py}{DBLP2Pajek.py}
+\end{frame}
+
+
+%******************************************************************************
+\begin{frame}[fragile]
+\frametitle{Records from Zentralblatt}
+
+{\renewcommand{\baselinestretch}{0.6}\scriptsize
+\begin{verbatim}
+an  00549739
+ai  gross.mark-d
+is  ISSN 0025-5874; ISSN 1432-1823
+au  Gross, Mark
+py  1993
+cc  *14M15 14J15
+ti  Surfaces of bidegree $(3,n)$ in $\text{Gr}(1,\bbfP\sp 3)$.
+ut  congruence; family of lines
+so  Math. Z. 212, No.1, 73-106 (1993).
+an  01488230
+ai  tiras.yuecel; harmanci.abdullah; -
+is  ISSN 0092-7872; ISSN 1532-4125
+au  T{\i}ra\D{s}, Y\"ucel; Harmanc{\i}, Abdullah; Smith, P.F.
+py  2000
+cc  *13A15 13C05
+ti  Some remarks on dense submodules of multiplication modules.
+ut  multiplication module; dense submodule
+so  Commun. Algebra 28, No.5, 2291-2296 (2000).
+se  00000057  Communications in Algebra  Commun. Algebra 0092-7872; 1532-4125
+\end{verbatim}
+}
+
+\href{http://vlado.fmf.uni-lj.si/pub/progs/ZBml.py}{ZBml.py}
+
+\end{frame}
+
+
+%******************************************************************************
+\begin{frame}[fragile]
+\frametitle{Record from Web of Science}
+
+{\renewcommand{\baselinestretch}{0.7}\tiny
+\begin{verbatim}
+PT J
+AU Dipple, H
+   Evans, B
+TI The Leicestershire Huntington's disease support group: a social network
+   analysis
+SO HEALTH & SOCIAL CARE IN THE COMMUNITY
+LA English
+DT Article
+C1 Rehabil Serv, Troon Way Business Ctr, Leicester LE4 9HA, Leics, England.
+RP Dipple, H, Rehabil Serv, Troon Way Business Ctr, Sandringham
+   Suite,Humberstone Lane, Leicester LE4 9HA, Leics, England.
+CR BORGATTI SP, 1992, UCINET 4 VERSION 1 0
+   FOLSTEIN S, 1989, HUNTINGTONS DIS DISO
+   SCOTT J, 1991, SOCIAL NETWORK ANAL
+NR 3
+TC 3
+PU BLACKWELL SCIENCE LTD
+PI OXFORD
+PA P O BOX 88, OSNEY MEAD, OXFORD OX2 0NE, OXON, ENGLAND
+SN 0966-0410
+J9 HEALTH SOC CARE COMMUNITY
+JI Health Soc. Care Community
+PD JUL
+PY 1998
+VL 6
+IS 4
+BP 286
+EP 289
+PG 4
+SC Public, Environmental & Occupational Health; Social Work
+GA 105UP
+UT ISI:000075092200008
+ER
+\end{verbatim}
+}
+
+\href{http://vladowiki.fmf.uni-lj.si/doku.php?id=pajek:wos2pajek}{\WoSPajek}
+\end{frame}
+
+
+%******************************************************************************
+\begin{frame}
+\frametitle{Problems in producing networks}
+
+\footnotesize
+Most of the source bibliographic data are semi-structured -- they are available
+in the form of records from some data base. Selected fields in the record
+represent different units:
+names of people, names of journals, keywords, IDs of works, countries, institutions
+\ldots Unfortunately the names of these units are usually not stored in a
+standardized way.\medskip
+
+\keyw{Synonymy}: Unit names meaning the same. Make a partition. Identify (shrink) equivalent units.\medskip
+
+\keyw{Homonymy}: Same unit names having different meanings. Correct the data in your copy of the data base.\medskip
+
+When the unit names are extracted from the text the so called  \keyw{stopwords}
+are omitted. The equivalence is automatically determined using
+stemming or lemmatization.
+
+\textbf{Names}: many ways to write the name.  Some data bases are
+trying to standardize the names (DBLP, ZB, ResearcherId). Chinese, 100 names.
+
+\textbf{Keywords}: provided in data or extracted from the text (title, abstract).
+Key phrases.
+
+There can be also errors (typos) in the data base -- correct them in your copy
+of the data base data.
+
+
+\end{frame}
+</code>
+
+
+
+
+ 
