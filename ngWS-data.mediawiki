@@ -1,8 +1,8 @@
 
-====== Bibliographic data ======
-===== Sources of data =====
+= Bibliographic data =
+== Sources of data ==
 
-==== Typical data ====
+=== Typical data ===
 - (semi) structured from data bases
 - data from bibliographies
 
@@ -10,14 +10,12 @@
 
 
 
-==== Networks from bibliographic data ====
+=== Networks from bibliographic data ===
 
 
 
-From special bibliographies
-(\href{http://www.math.utah.edu/~beebe/}{Bib\TeX})
-and bibliographic services
-(\href{http://thomsonreuters.com/products_services/science/science_products/a-z/web_of_science/}{Web of Science},
+From special bibliographies ([[\href{http://www.math.utah.edu/~beebe/|Bib\TeX]]) and bibliographic services
+([[\href{http://thomsonreuters.com/products_services/science/science_products/a-z/web_of_science/|Web of Science]],
 \href{http://www.scopus.com/home.url}{Scopus},
 \href{http://sicris.izum.si/default.aspx?lang=eng}{SICRIS},
 \href{http://citeseer.ist.psu.edu/}{CiteSeer},
