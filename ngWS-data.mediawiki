@@ -4,8 +4,8 @@
 
 === Typical data ===
 
-- (semi) structured from data bases
-- data from bibliographies
+* (semi) structured from data bases
+* data from bibliographies
 
 === Networks from bibliographic data ===
 
