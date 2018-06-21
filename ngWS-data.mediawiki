@@ -58,39 +58,34 @@ of works by the publication year, and the vector of number of pages.
 [[http://vlado.fmf.uni-lj.si/seminar/05apr06/bib2pajek.py|Bib2Pajek.py]]
 
 
-%******************************************************************************
-\begin{frame}[fragile]
-\frametitle{Records from DBLP}
 
-{\renewcommand{\baselinestretch}{0.6}\scriptsize
-\begin{verbatim}
-<article mdate="2004-01-15" key="journals/arscom/BeinekeGL97">
-<author>Lowell W. Beineke</author>
-<author>Wayne Goddard</author>
-<author>Marc J. Lipman</author>
-<title>Graphs with Maximum Edge-Integrity.</title>
-<year>1997</year>
-<volume>46</volume>
-<journal>Ars Comb.</journal>
-<url>db/journals/arscom/arscom46.html#BeinekeGL97</url>
-</article>
+==== Records from DBLP ====
 
-<inproceedings mdate="2004-12-09" key="conf/sigcse/BermanD96">
-<author>A. Michael Berman</author>
-<author>Robert C. Duvall</author>
-<title>Thinking about binary trees in an object-oriented world.</title>
-<pages>185-189</pages>
-<year>1996</year>
-<crossref>conf/sigcse/1996</crossref>
-<booktitle>SIGCSE</booktitle>
-<ee>http://doi.acm.org/10.1145/236536</ee>
-<url>db/conf/sigcse/sigcse1996.html#BermanD96</url>
-</inproceedings>
-\end{verbatim}
-}
+  <article mdate="2004-01-15" key="journals/arscom/BeinekeGL97">
+  <author>Lowell W. Beineke</author>
+  <author>Wayne Goddard</author>
+  <author>Marc J. Lipman</author>
+  <title>Graphs with Maximum Edge-Integrity.</title>
+  <year>1997</year>
+  <volume>46</volume>
+  <journal>Ars Comb.</journal>
+  <url>db/journals/arscom/arscom46.html#BeinekeGL97</url>
+  </article>
+  
+  <inproceedings mdate="2004-12-09" key="conf/sigcse/BermanD96">
+  <author>A. Michael Berman</author>
+  <author>Robert C. Duvall</author>
+  <title>Thinking about binary trees in an object-oriented world.</title>
+  <pages>185-189</pages>
+  <year>1996</year>
+  <crossref>conf/sigcse/1996</crossref>
+  <booktitle>SIGCSE</booktitle>
+  <ee>http://doi.acm.org/10.1145/236536</ee>
+  <url>db/conf/sigcse/sigcse1996.html#BermanD96</url>
+  </inproceedings>
 
-\href{http://vlado.fmf.uni-lj.si/seminar/05apr06/dblp2pajek.py}{DBLP2Pajek.py}
-\end{frame}
+[[http://vlado.fmf.uni-lj.si/seminar/05apr06/dblp2pajek.py|DBLP2Pajek.py]]
+
 
 
 %******************************************************************************
