@@ -1,13 +1,12 @@
 
-= Bibliographic data =
-== Sources of data ==
+# Bibliographic data 
+## Sources of data 
+### Typical data 
 
-=== Typical data ===
+1. (semi) structured from data bases
+1. data from bibliographies
 
-* (semi) structured from data bases
-* data from bibliographies
-
-=== Networks from bibliographic data ===
+### Networks from bibliographic data 
 
 From special bibliographies ([[http://www.math.utah.edu/~beebe/|Bib\TeX]]) and bibliographic services ([[http://thomsonreuters.com/products_services/science/science_products/a-z/web_of_science/|Web of Science]],[[http://www.scopus.com/home.url|Scopus]], [[http://sicris.izum.si/default.aspx?lang=eng|SICRIS]], [[http://citeseer.ist.psu.edu/|CiteSeer}]], [[http://www.zentralblatt-math.org/zmath/|Zentralblatt MATH]], [[http://scholar.google.com/schhp?hl=en|Google Scholar]], [[http://www.informatik.uni-trier.de/~ley/db/|DBLP Bibliography]], [[http://www.uspto.gov/|US patent office]], [[http://www.imdb.com/interfaces|IMDb]], and others)
 we can derive some two-mode networks on selected topics:
@@ -24,7 +23,7 @@ of works by the publication year, and the vector of number of pages.
 
 
 
-==== Records from BiB\TeX ====
+#### Records from BiB\TeX 
 
 
 
