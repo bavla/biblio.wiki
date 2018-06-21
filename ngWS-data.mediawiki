@@ -88,35 +88,32 @@ of works by the publication year, and the vector of number of pages.
 
 
 
-%******************************************************************************
-\begin{frame}[fragile]
-\frametitle{Records from Zentralblatt}
+==== Records from Zentralblatt Math ====
 
-{\renewcommand{\baselinestretch}{0.6}\scriptsize
-\begin{verbatim}
-an  00549739
-ai  gross.mark-d
-is  ISSN 0025-5874; ISSN 1432-1823
-au  Gross, Mark
-py  1993
-cc  *14M15 14J15
-ti  Surfaces of bidegree $(3,n)$ in $\text{Gr}(1,\bbfP\sp 3)$.
-ut  congruence; family of lines
-so  Math. Z. 212, No.1, 73-106 (1993).
-an  01488230
-ai  tiras.yuecel; harmanci.abdullah; -
-is  ISSN 0092-7872; ISSN 1532-4125
-au  T{\i}ra\D{s}, Y\"ucel; Harmanc{\i}, Abdullah; Smith, P.F.
-py  2000
-cc  *13A15 13C05
-ti  Some remarks on dense submodules of multiplication modules.
-ut  multiplication module; dense submodule
-so  Commun. Algebra 28, No.5, 2291-2296 (2000).
-se  00000057  Communications in Algebra  Commun. Algebra 0092-7872; 1532-4125
-\end{verbatim}
-}
 
-\href{http://vlado.fmf.uni-lj.si/pub/progs/ZBml.py}{ZBml.py}
+  an  00549739
+  ai  gross.mark-d
+  is  ISSN 0025-5874; ISSN 1432-1823
+  au  Gross, Mark
+  py  1993
+  cc  *14M15 14J15
+  ti  Surfaces of bidegree $(3,n)$ in $\text{Gr}(1,\bbfP\sp 3)$.
+  ut  congruence; family of lines
+  so  Math. Z. 212, No.1, 73-106 (1993).
+  an  01488230
+  ai  tiras.yuecel; harmanci.abdullah; -
+  is  ISSN 0092-7872; ISSN 1532-4125
+  au  T{\i}ra\D{s}, Y\"ucel; Harmanc{\i}, Abdullah; Smith, P.F.
+  py  2000
+  cc  *13A15 13C05
+  ti  Some remarks on dense submodules of multiplication modules.
+  ut  multiplication module; dense submodule
+  so  Commun. Algebra 28, No.5, 2291-2296 (2000).
+  se  00000057  Communications in Algebra  Commun. Algebra 0092-7872; 1532-4125
+
+
+[[http://vlado.fmf.uni-lj.si/pub/progs/ZBml.py|ZBml.py]]
+
 
 \end{frame}
 
