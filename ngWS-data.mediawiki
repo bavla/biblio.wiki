@@ -14,38 +14,25 @@
 
 
 
-From special bibliographies ([[\href{http://www.math.utah.edu/~beebe/|Bib\TeX]]) and bibliographic services
-([[\href{http://thomsonreuters.com/products_services/science/science_products/a-z/web_of_science/|Web of Science]],
-\href{http://www.scopus.com/home.url}{Scopus},
-\href{http://sicris.izum.si/default.aspx?lang=eng}{SICRIS},
-\href{http://citeseer.ist.psu.edu/}{CiteSeer},
-\href{http://www.zentralblatt-math.org/zmath/}{Zentralblatt MATH},
-\href{http://scholar.google.com/schhp?hl=en}{Google Scholar},
-\href{http://www.informatik.uni-trier.de/~ley/db/}{DBLP Bibliography},
-\href{http://www.uspto.gov/}{US patent office},
-\href{http://www.imdb.com/interfaces}{IMDb},
-and others)
-we can derive some two-mode networks on selected topics:\\ \smallskip
-works $\times$ authors ($\mathbf{WA}$),\\
-works $\times$ keywords ($\mathbf{WK}$);\\ \smallskip
- and from some data also the network\\ \smallskip
-works $\times$ classification ($\mathbf{WC}$) \\ \smallskip
-and the one-mode citation network\\ \smallskip works $\times$ works ($\mathbf{Ci}$);\\ \smallskip
-where works include papers, reports, books, patents etc.\medskip
+From special bibliographies ([[http://www.math.utah.edu/~beebe/|Bib\TeX]]) and bibliographic services ([[http://thomsonreuters.com/products_services/science/science_products/a-z/web_of_science/|Web of Science]],[[http://www.scopus.com/home.url|Scopus]], [[http://sicris.izum.si/default.aspx?lang=eng|SICRIS]], [[http://citeseer.ist.psu.edu/|CiteSeer}]], [[http://www.zentralblatt-math.org/zmath/|Zentralblatt MATH]], [[http://scholar.google.com/schhp?hl=en|Google Scholar]], [[http://www.informatik.uni-trier.de/~ley/db/|DBLP Bibliography]], [[http://www.uspto.gov/|US patent office]], [[http://www.imdb.com/interfaces|IMDb]], and others)
+we can derive some two-mode networks on selected topics:
+  * works $\times$ authors (**WA**),
+  * works $\times$ keywords (**WK**);
+and from some data also the network
+  * works $\times$ classification (**WC**), 
+and the one-mode citation network
+  * works $\times$ works (**Ci**);
+where works include papers, reports, books, patents etc.
 
 Besides this we get also at least the partition of works by the journal or publisher, the partition
 of works by the publication year, and the vector of number of pages.
 
 
-\end{frame}
+
+==== Records from BiB\TeX ====
+
 
 <code>
-%******************************************************************************
-\begin{frame}[fragile]
-\frametitle{Records from BiB\TeX}
-
-{\renewcommand{\baselinestretch}{0.6}\scriptsize
-\begin{verbatim}
 @Article{int:Mizuno1,
   author =       "S. Mizuno",
   title =        "An ${O(n^{3}L)}$ algorithm using a sequence for
@@ -69,11 +56,10 @@ of works by the publication year, and the vector of number of pages.
   publisher =    "Pergamon Press",
   address =      "Oxford, United Kingdom",
 }
-\end{verbatim}
-}
+</code>
 
-\href{http://vlado.fmf.uni-lj.si/seminar/05apr06/bib2pajek.py}{Bib2Pajek.py}
-\end{frame}
+[[http://vlado.fmf.uni-lj.si/seminar/05apr06/bib2pajek.py|Bib2Pajek.py]]
+
 
 %******************************************************************************
 \begin{frame}[fragile]
