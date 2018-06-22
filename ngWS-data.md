@@ -362,7 +362,28 @@ When the unit names are extracted from the text the so called  **stopwords** are
 * manually/visually identify equivalent units
 * create partition
 
+
+#### Dictionaries
+
+The synonymy and homonymy problems can be solved using dictionaries. See [python template](http://vladowiki.fmf.uni-lj.si/doku.php?id=pro:bib:lem#dictionary_lemmatizer) and [dictionaries](http://www.lexiconista.com/datasets/lemmatization/).
+
+[authors](https://github.com/bavla/biblio/raw/master/dat/authors.xlsx)
+[Otfried Cheong](https://en.wikipedia.org/wiki/Otfried_Cheong);
+[Michael Deza](http://www.mathnet.ru/php/archive.phtml?wshow=paper&jrnid=cheb&paperid=530&option_lang=eng)
+ 
+
+#### Details
+
 ##### Author names
+ 
+Many ways to write the name.  Some data bases are trying to standardize the names (DBLP, ZB, ResearcherId). Chinese, 100 names.
+
+[MathSciNet](https://mathscinet.ams.org/mathscinet/index.html);
+[Orcid](https://orcid.org/) enter author name in Search field;
+[Scopus]();
+[eLibrary]().
+
+
 
 Variations in the first names. Sort (last name, first name).
 
@@ -381,25 +402,6 @@ Sort (key, journal name) where key is formed from initials of journal name
 [DOI]();
 [ISBN]().
 
-
-#### Dictionaries
-
-The synonymy and homonymy problems can be solved using dictionaries. See [python template](http://vladowiki.fmf.uni-lj.si/doku.php?id=pro:bib:lem#dictionary_lemmatizer) and [dictionaries](http://www.lexiconista.com/datasets/lemmatization/).
-
-[authors](https://github.com/bavla/biblio/raw/master/dat/authors.xlsx)
-[Otfried Cheong](https://en.wikipedia.org/wiki/Otfried_Cheong);
-[Michael Deza](http://www.mathnet.ru/php/archive.phtml?wshow=paper&jrnid=cheb&paperid=530&option_lang=eng)
- 
-
-
-
-##### Names  
-Many ways to write the name.  Some data bases are trying to standardize the names (DBLP, ZB, ResearcherId). Chinese, 100 names.
-
-[MathSciNet](https://mathscinet.ams.org/mathscinet/index.html);
-[Orcid](https://orcid.org/) enter author name in Search field;
-[Scopus]();
-[eLibrary]().
 
 ##### Keywords
 Provided in data or extracted from the text (title, abstract). Key phrases.
