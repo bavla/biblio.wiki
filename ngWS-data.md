@@ -348,6 +348,14 @@ close(net); close(clu); close(sex)
               analysis
 ```
 
+#### Problems in producing networks 
+
+Most of the source bibliographic data are semi-structured -- they are available in the form of records from some data base. Selected fields in the record represent different units: names of people, names of journals, keywords, IDs of works, countries, institutions, etc. Unfortunately the names of these units are usually not stored in a standardized way.
+* **Synonymy**: Unit names meaning the same. Make a partition. Identify (shrink) equivalent units.
+* **Homonymy**: Same unit names having different meanings. Correct the data in your copy of the data base.
+
+When the unit names are extracted from the text the so called  **stopwords** are omitted. The equivalence is automatically determined using stemming or [lemmatization](http://vladowiki.fmf.uni-lj.si/doku.php?id=pro:bib:lem)
+.
 #### Partitions
 
 * sort labels of units
@@ -382,14 +390,7 @@ The synonymy and homonymy problems can be solved using dictionaries. See [python
 [Otfried Cheong](https://en.wikipedia.org/wiki/Otfried_Cheong);
 [Michael Deza](http://www.mathnet.ru/php/archive.phtml?wshow=paper&jrnid=cheb&paperid=530&option_lang=eng)
  
-### Problems in producing networks 
 
-Most of the source bibliographic data are semi-structured -- they are available in the form of records from some data base. Selected fields in the record represent different units: names of people, names of journals, keywords, IDs of works, countries, institutions, etc. Unfortunately the names of these units are usually not stored in a standardized way.
-* **Synonymy**: Unit names meaning the same. Make a partition. Identify (shrink) equivalent units.
-* **Homonymy**: Same unit names having different meanings. Correct the data in your copy of the data base.
-
-When the unit names are extracted from the text the so called  **stopwords** are omitted. The equivalence is automatically determined using stemming or [lemmatization](http://vladowiki.fmf.uni-lj.si/doku.php?id=pro:bib:lem)
-.
 
 
 ##### Names  
