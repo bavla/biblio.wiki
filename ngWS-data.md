@@ -155,6 +155,33 @@ of works by the publication year, and the vector of number of pages.
 [WoSPajek](http://vladowiki.fmf.uni-lj.si/doku.php?id=pajek:wos2pajek)
 
 
+### Transforming bibliographic data into networks
+
+```
+              Data Base
+                  │
+               Queries
+                  ↓              
+          Local copy of hits   ←─────────────────┐
+                  │                              │
+          Conversion program                Adding and
+                  ↓                       correcting data      
+               Networks                          │
+                  ├←───────────────────┐         ├←──────┐
+                  ↓               Partitions     │   Additional        
+              Cleaning            extracting     │    sources
+             Completing           shrinking      │
+                  ├────────────────────┘         │
+                  ├──────────────────────────────┘
+                  ↓              
+            Networks for
+              analysis
+```
+
+└│─┘┐├↓←
+The best/final solution is to enter data in bibliographic data base in standardized way resolving homonyms.
+
+
 
 ### Problems in producing networks 
 
