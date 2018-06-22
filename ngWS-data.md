@@ -381,7 +381,10 @@ Many ways to write the name.  Some data bases are trying to standardize the name
 [MathSciNet](https://mathscinet.ams.org/mathscinet/index.html);
 [Orcid](https://orcid.org/) enter author name in Search field;
 [Scopus]();
-[eLibrary]().
+[eLibrary](https://elibrary.ru/author_items.asp?authorid=155240) Click on author's name and take the number after `authorid`
+```
+https://elibrary.ru/author_items.asp?authorid=155240
+```
 
 
 
