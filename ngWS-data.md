@@ -363,9 +363,16 @@ In the case of multi-alphabet convert names to selected alphabet or use "diction
 Converting from Cyrillic to Latin. [Transliteration](http://vladowiki.fmf.uni-lj.si/doku.php?id=pro:bib:tralit)
 
 
-##### Journal names
+##### Journal names and Books
 
 Sort (key, journal name) where key is formed from initials of journal name
+
+[Books data](http://vladowiki.fmf.uni-lj.si/doku.php?id=pro:bib:fmts)
+
+[ISSN]();
+[DOI]();
+[ISBN]().
+
 
 #### Dictionaries
 
@@ -390,6 +397,8 @@ Many ways to write the name.  Some data bases are trying to standardize the name
 
 [MathSciNet](https://mathscinet.ams.org/mathscinet/index.html);
 [Orcid](https://orcid.org/) enter author name in Search field;
+[Scopus]();
+[eLibrary]().
 
 ##### Keywords
 Provided in data or extracted from the text (title, abstract). Key phrases.
