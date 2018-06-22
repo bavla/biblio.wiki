@@ -21,6 +21,173 @@ where works include papers, reports, books, patents etc.
 Besides this we get also at least the partition of works by the journal or publisher, the partition
 of works by the publication year, and the vector of number of pages.
 
+#### Creating your own bibliographic data base in Excel
+
+How to describe a network $\network{N}$?
+In principle the answer is simple -- we list its components $\vertices{V}$, $\edges{L}$, $\functions{P}$, and $\functions{W}$.
+\medskip
+
+The simplest way is to describe a network $\network{N}$ by providing $(\vertices{V},\functions{P})$ and 
+$(\edges{L},\functions{W})$ in a form of two tables.
+\medskip
+
+As an example, let us describe a part of network determined by the following works:
+
+\href{http://www.cambridge.org/tw/academic/subjects/sociology/sociology-general-interest/generalized-blockmodeling}{Generalized blockmodeling}, \href{http://link.springer.com/article/10.1007%2FBF02293706}{Clustering with relational constraint}, \href{http://www.sciencedirect.com/science/article/pii/S0378873308000397}{Partitioning signed social networks}, \href{http://www.journals.uchicago.edu/doi/abs/10.1086/225469}{The Strength of Weak Ties}\medskip
+
+There are nodes of different types (modes): persons, papers, books, series, journals, publishers; and different relations among them:  author\_of, editor\_of, contained\_in, cites, published\_by.\medskip
+
+Both tables are often maintained in Excel. They can be exported as text in \href{https://en.wikipedia.org/wiki/Comma-separated_values}{CSV} (Comma Separated Values) format. 
+\end{frame}
+
+##### bibNodes.csv
+
+
+```
+name;mode;country;sex;year;vol;num;fPage;lPage;x;y
+"Batagelj, Vladimir";person;SI;m;;;;;;809.1;653.7
+"Doreian, Patrick";person;US;m;;;;;;358.5;679.1
+"Ferligoj, Anuška";person;SI;f;;;;;;619.5;680.7
+"Granovetter, Mark";person;US;m;;;;;;145.6;660.5
+"Moustaki, Irini";person;UK;f;;;;;;783.0;228.0
+"Mrvar, Andrej";person;SI;m;;;;;;478.0;630.1
+"Clustering with relational constraint";paper;;;1982;47;;413;426;684.1;380.1
+"The Strength of Weak Ties";paper;;;1973;78;6;1360;1380;111.3;329.4
+"Partitioning signed social networks";paper;;;2009;31;1;1;11;408.0;337.8
+"Generalized Blockmodeling";book;;;2005;24;;1;385;533.0;445.9
+"Psychometrika";journal;;;;;;;;741.8;086.1
+"Social Networks";journal;;;;;;;;321.4;236.5
+"The American Journal of Sociology";journal;;;;;;;;111.3;168.9
+"Structural Analysis in the Social Sciences";series;;;;;;;;310.4;082.8
+"Cambridge University Press";publisher;UK;;;;;;;534.3;238.2
+"Springer";publisher;US;;;;;;;884.6;174.0
+```
+
+\href{http://vlado.fmf.uni-lj.si/pub/vis/EUSN/bibNodes.csv}{bibNodes.csv}\medskip
+
+\footnotesize
+In large networks, to avoid the empty cells, we split a network to some subnetworks -- a collection.
+
+##### bibLinks.csv
+
+
+```
+from;relation;to
+"Batagelj, Vladimir";authorOf;"Generalized Blockmodeling"
+"Doreian, Patrick";authorOf;"Generalized Blockmodeling"
+"Ferligoj, Anuška";authorOf;"Generalized Blockmodeling"
+"Batagelj, Vladimir";authorOf;"Clustering with relational constraint"
+"Ferligoj, Anuška";authorOf;"Clustering with relational constraint"
+"Granovetter, Mark";authorOf;"The Strength of Weak Ties"
+"Granovetter, Mark";editorOf;"Structural Analysis in the Social Sciences"
+"Doreian, Patrick";authorOf;"Partitioning signed social networks"
+"Mrvar, Andrej";authorOf;"Partitioning signed social networks"
+"Moustaki, Irini";editorOf;"Psychometrika"
+"Doreian, Patrick";editorOf;"Social Networks"
+"Generalized Blockmodeling";containedIn;"Structural Analysis in the Social Sciences"
+"Clustering with relational constraint";containedIn;"Psychometrika"
+"The Strength of Weak Ties";containedIn;"The American Journal of Sociology"
+"Partitioning signed social networks";containedIn;"Social Networks"
+"Partitioning signed social networks";cites;"Generalized Blockmodeling"
+"Generalized Blockmodeling";cites;"Clustering with relational constraint"
+"Structural Analysis in the Social Sciences";publishedBy;"Cambridge University Press"
+"Psychometrika";publishedBy;"Springer"
+```
+
+\href{http://vlado.fmf.uni-lj.si/pub/vis/EUSN/bibLinks.csv}{bibLinks.csv}
+
+
+
+##### Factorization and description of large networks
+
+To save space and improve the computing efficiency we often replace values of categorical variables with integers. In R this encoding is called a **factorization**.
+
+We enumerate all possible values of a given categorical variable (coding table) and afterwards replace each its value by the corresponding index in the coding table.
+
+This approach is used in most programs dealing with large networks. Unfortunately the coding table is often a kind
+of meta-data.
+
+
+
+
+
+##### CSV2Pajek.R
+
+```
+# transforming CSV file to Pajek files
+# by Vladimir Batagelj, June 2016
+setwd("C:/Users/batagelj/work/Python/graph/SVG/EUSN")
+colC <- c(rep("character",4),rep("integer",7)); nas <- c("","NA","NaN")
+nodes <- read.csv2("bibNodes.csv",encoding='UTF-8',colClasses=colC,na.strings=nas)
+n <- nrow(nodes); M <- factor(nodes$mode); S <- factor(nodes$sex)
+mod <- levels(M); sx <- levels(S); S <- as.numeric(S); S[is.na(S)] <- 0
+links <- read.csv2("bibLinks.csv",encoding='UTF-8',colClasses="character")
+F <- factor(links$from,levels=nodes$name,ordered=TRUE)
+T <- factor(links$to,levels=nodes$name,ordered=TRUE)
+R <- factor(links$relation); rel <- levels(R)
+net <- file("bib.net","w"); cat('*vertices ',n,'\n',file=net)
+clu <- file("bibMode.clu","w"); sex <- file("bibSex.clu","w")
+cat('%',file=clu); cat('%',file=sex)
+for(i in 1:length(mod)) cat(' ',i,mod[i],file=clu)
+cat('\n*vertices ',n,'\n',file=clu)
+for(i in 1:length(sx)) cat(' ',i,sx[i],file=sex)
+cat('\n*vertices ',n,'\n',file=sex)
+for(v in 1:n) {
+  cat(v,' "',nodes$name[v],'"\n',sep='',file=net);
+  cat(M[v],'\n',file=clu); cat(S[v],'\n',file=sex)
+}
+for(r in 1:length(rel)) cat('*arcs :',r,' "',rel[r],'"\n',sep='',file=net)
+cat('*arcs\n',file=net)
+for(a in 1:nrow(links))
+  cat(R[a],': ',F[a],' ',T[a],' 1 l "',rel[R[a]],'"\n',sep='',file=net)
+close(net); close(clu); close(sex)
+```
+
+\href{http://vlado.fmf.uni-lj.si/pub/vis/EUSN/CSV2Pajek.R}{CSV2Pajek.R}
+
+
+
+##### bib.net
+
+
+```
+ *vertices  16                                           *arcs
+ 1 "Batagelj, Vladimir"                                  1: 1 10 1 l "authorOf"
+ 2 "Doreian, Patrick"                                    1: 2 10 1 l "authorOf"
+ 3 "Ferligoj, Anuška"                                    1: 3 10 1 l "authorOf"
+ 4 "Granovetter, Mark"                                   1: 1 7 1 l "authorOf"
+ 5 "Moustaki, Irini"                                     1: 3 7 1 l "authorOf"
+ 6 "Mrvar, Andrej"                                       1: 4 8 1 l "authorOf"
+ 7 "Clustering with relational constraint"               4: 4 14 1 l "editorOf"
+ 8 "The Strength of Weak Ties"                           1: 2 9 1 l "authorOf"
+ 9 "Partitioning signed social networks"                 1: 6 9 1 l "authorOf"
+ 10 "Generalized Blockmodeling"                          4: 5 11 1 l "editorOf"
+ 11 "Psychometrika"                                      4: 2 12 1 l "editorOf"
+ 12 "Social Networks"                                    3: 10 14 1 l "containedIn"
+ 13 "The American Journal of Sociology"                  3: 7 11 1 l "containedIn"
+ 14 "Structural Analysis in the Social Sciences"         3: 8 13 1 l "containedIn"
+ 15 "Cambridge University Press"                         3: 9 12 1 l "containedIn"
+ 16 "Springer"                                           2: 9 10 1 l "cites"
+ *arcs :1 "authorOf"                                     2: 10 7 1 l "cites"
+ *arcs :2 "cites"                                        5: 14 15 1 l "publishedBy"
+ *arcs :3 "containedIn"                                  5: 11 16 1 l "publishedBy"
+ *arcs :4 "editorOf"
+ *arcs :5 "publishedBy"
+```
+
+\href{http://vlado.fmf.uni-lj.si/pub/vis/EUSN/bib.net}{bib.net}, \href{http://vlado.fmf.uni-lj.si/pub/vis/EUSN/bibMode.clu}{bibMode.clu}, \href{http://vlado.fmf.uni-lj.si/pub/vis/EUSN/bibSex.clu}{bibSex.clu};  \href{http://vlado.fmf.uni-lj.si/pub/vis/EUSN/bib.paj}{bib.paj},  \href{http://vlado.fmf.uni-lj.si/pub/vis/EUSN/bib.ini}{bib.ini}.
+
+
+
+% C:\Users\batagelj\work\Python\graph\SVG\EUSN\
+##### Bibliographic network -- picture / Pajek
+   \centerline{\includegraphics[width=100mm]{bibPic.pdf}}
+
+
+
+
+
+
 
 
 #### Records from BiBTeX 
