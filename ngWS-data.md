@@ -382,6 +382,9 @@ When the unit names are extracted from the text the so called  **stopwords** are
 ##### Names  
 Many ways to write the name.  Some data bases are trying to standardize the names (DBLP, ZB, ResearcherId). Chinese, 100 names.
 
+[MathSciNet](https://mathscinet.ams.org/mathscinet/index.html)
+
+
 ##### Keywords
 Provided in data or extracted from the text (title, abstract). Key phrases.
 
