@@ -52,7 +52,7 @@ of works by the publication year, and the vector of number of pages.
   }
 ```
 
-[[http://vlado.fmf.uni-lj.si/seminar/05apr06/bib2pajek.py|Bib2Pajek.py]]
+[Bib2Pajek.py](http://vlado.fmf.uni-lj.si/seminar/05apr06/bib2pajek.py)
 
 
 
@@ -83,7 +83,7 @@ of works by the publication year, and the vector of number of pages.
   </inproceedings>
 ```
 
-[[http://vlado.fmf.uni-lj.si/seminar/05apr06/dblp2pajek.py|DBLP2Pajek.py]]
+[DBLP2Pajek.py](http://vlado.fmf.uni-lj.si/seminar/05apr06/dblp2pajek.py)
 
 
 
@@ -111,7 +111,7 @@ of works by the publication year, and the vector of number of pages.
   se  00000057  Communications in Algebra  Commun. Algebra 0092-7872; 1532-4125
 ```
 
-[[http://vlado.fmf.uni-lj.si/pub/progs/ZBml.py|ZBml.py]]
+[ZBml.py](http://vlado.fmf.uni-lj.si/pub/progs/ZBml.py)
 
 
 #### Record from Web of Science 
@@ -152,7 +152,7 @@ of works by the publication year, and the vector of number of pages.
   ER
 ```
 
-[[http://vladowiki.fmf.uni-lj.si/doku.php?id=pajek:wos2pajek|WoSPajek]]
+[WoSPajek](http://vladowiki.fmf.uni-lj.si/doku.php?id=pajek:wos2pajek)
 
 
 
