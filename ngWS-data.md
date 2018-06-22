@@ -23,22 +23,20 @@ of works by the publication year, and the vector of number of pages.
 
 #### Creating your own bibliographic data base in Excel
 
-How to describe a network $\network{N}$?
-In principle the answer is simple -- we list its components $\vertices{V}$, $\edges{L}$, $\functions{P}$, and $\functions{W}$.
-\medskip
+How to describe a network **N** = (**V**,**L**,**P**,**W**)?
+In principle the answer is simple - we list its components: nodes **V**, links **L**, node properties **P**, and link weights **W**.
 
-The simplest way is to describe a network $\network{N}$ by providing $(\vertices{V},\functions{P})$ and 
-$(\edges{L},\functions{W})$ in a form of two tables.
-\medskip
+
+The simplest way is to describe a network **N** by providing (**V**,**P**) and (**L**,**W**) in a form of two tables.
 
 As an example, let us describe a part of network determined by the following works:
 
-\href{http://www.cambridge.org/tw/academic/subjects/sociology/sociology-general-interest/generalized-blockmodeling}{Generalized blockmodeling}, \href{http://link.springer.com/article/10.1007%2FBF02293706}{Clustering with relational constraint}, \href{http://www.sciencedirect.com/science/article/pii/S0378873308000397}{Partitioning signed social networks}, \href{http://www.journals.uchicago.edu/doi/abs/10.1086/225469}{The Strength of Weak Ties}\medskip
+[Generalized blockmodeling](http://www.cambridge.org/tw/academic/subjects/sociology/sociology-general-interest/generalized-blockmodeling), [Clustering with relational constraint](http://link.springer.com/article/10.1007%2FBF02293706), [Partitioning signed social networks](http://www.sciencedirect.com/science/article/pii/S0378873308000397), [The Strength of Weak Ties](http://www.journals.uchicago.edu/doi/abs/10.1086/225469).
 
-There are nodes of different types (modes): persons, papers, books, series, journals, publishers; and different relations among them:  author\_of, editor\_of, contained\_in, cites, published\_by.\medskip
+There are nodes of different types (modes): persons, papers, books, series, journals, publishers; and different relations among them:  author\_of, editor\_of, contained\_in, cites, published\_by.
 
-Both tables are often maintained in Excel. They can be exported as text in \href{https://en.wikipedia.org/wiki/Comma-separated_values}{CSV} (Comma Separated Values) format. 
-\end{frame}
+Both tables are often maintained in Excel. They can be exported as text in [CSV](https://en.wikipedia.org/wiki/Comma-separated_values) (Comma Separated Values) format. 
+
 
 ##### bibNodes.csv
 
@@ -63,10 +61,9 @@ name;mode;country;sex;year;vol;num;fPage;lPage;x;y
 "Springer";publisher;US;;;;;;;884.6;174.0
 ```
 
-\href{http://vlado.fmf.uni-lj.si/pub/vis/EUSN/bibNodes.csv}{bibNodes.csv}\medskip
+[bibNodes.csv](http://vlado.fmf.uni-lj.si/pub/vis/EUSN/bibNodes.csv)
 
-\footnotesize
-In large networks, to avoid the empty cells, we split a network to some subnetworks -- a collection.
+In large networks, to avoid the empty cells, we split a network to some subnetworks - a collection.
 
 ##### bibLinks.csv
 
@@ -94,7 +91,7 @@ from;relation;to
 "Psychometrika";publishedBy;"Springer"
 ```
 
-\href{http://vlado.fmf.uni-lj.si/pub/vis/EUSN/bibLinks.csv}{bibLinks.csv}
+[bibLinks.csv](http://vlado.fmf.uni-lj.si/pub/vis/EUSN/bibLinks.csv)
 
 
 
@@ -106,9 +103,6 @@ We enumerate all possible values of a given categorical variable (coding table) 
 
 This approach is used in most programs dealing with large networks. Unfortunately the coding table is often a kind
 of meta-data.
-
-
-
 
 
 ##### CSV2Pajek.R
@@ -143,9 +137,7 @@ for(a in 1:nrow(links))
 close(net); close(clu); close(sex)
 ```
 
-\href{http://vlado.fmf.uni-lj.si/pub/vis/EUSN/CSV2Pajek.R}{CSV2Pajek.R}
-
-
+[CSV2Pajek.R](http://vlado.fmf.uni-lj.si/pub/vis/EUSN/CSV2Pajek.R)
 
 ##### bib.net
 
@@ -175,7 +167,7 @@ close(net); close(clu); close(sex)
  *arcs :5 "publishedBy"
 ```
 
-\href{http://vlado.fmf.uni-lj.si/pub/vis/EUSN/bib.net}{bib.net}, \href{http://vlado.fmf.uni-lj.si/pub/vis/EUSN/bibMode.clu}{bibMode.clu}, \href{http://vlado.fmf.uni-lj.si/pub/vis/EUSN/bibSex.clu}{bibSex.clu};  \href{http://vlado.fmf.uni-lj.si/pub/vis/EUSN/bib.paj}{bib.paj},  \href{http://vlado.fmf.uni-lj.si/pub/vis/EUSN/bib.ini}{bib.ini}.
+[bib.net](http://vlado.fmf.uni-lj.si/pub/vis/EUSN/bib.net), [bibMode.clu](http://vlado.fmf.uni-lj.si/pub/vis/EUSN/bibMode.clu), [bibSex.clu](http://vlado.fmf.uni-lj.si/pub/vis/EUSN/bibSex.clu);  [bib.paj](http://vlado.fmf.uni-lj.si/pub/vis/EUSN/bib.paj),  [bib.ini](http://vlado.fmf.uni-lj.si/pub/vis/EUSN/bib.ini).
 
 
 
