@@ -360,7 +360,8 @@ Variations in the first names. Sort (last name, first name).
 
 In the case of multi-alphabet convert names to selected alphabet or use "dictionary".
 
-Converting from Cyrillic to Latin.
+Converting from Cyrillic to Latin. [Transliteration](http://vladowiki.fmf.uni-lj.si/doku.php?id=pro:bib:tralit)
+
 
 ##### Journal names
 
