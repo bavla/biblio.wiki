@@ -8,7 +8,7 @@
 
 ### Networks from bibliographic data 
 
-From special bibliographies ([[http://www.math.utah.edu/~beebe/|BibTeX]]) and bibliographic services ([[http://thomsonreuters.com/products_services/science/science_products/a-z/web_of_science/|Web of Science]],[[http://www.scopus.com/home.url|Scopus]], [[http://sicris.izum.si/default.aspx?lang=eng|SICRIS]], [[http://citeseer.ist.psu.edu/|CiteSeer}]], [[http://www.zentralblatt-math.org/zmath/|Zentralblatt MATH]], [[http://scholar.google.com/schhp?hl=en|Google Scholar]], [[http://www.informatik.uni-trier.de/~ley/db/|DBLP Bibliography]], [[http://www.uspto.gov/|US patent office]], [[http://www.imdb.com/interfaces|IMDb]], and others)
+From special bibliographies ([BibTeX](http://www.math.utah.edu/~beebe/)) and bibliographic services ([Web of Science](http://thomsonreuters.com/products_services/science/science_products/a-z/web_of_science/),[Scopus](http://www.scopus.com/home.url), [SICRIS](http://sicris.izum.si/default.aspx?lang=eng), [CiteSeer](http://citeseer.ist.psu.edu/), [Zentralblatt MATH](http://www.zentralblatt-math.org/zmath/), [Google Scholar](http://scholar.google.com/schhp?hl=en), [DBLP Bibliography](http://www.informatik.uni-trier.de/~ley/db/), [US patent office](http://www.uspto.gov/), [IMDb](http://www.imdb.com/interfaces), and others)
 we can derive some two-mode networks on selected topics:
 * works ✕ authors (**WA**),
 * works ✕ keywords (**WK**);
