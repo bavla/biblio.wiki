@@ -175,7 +175,7 @@ close(net); close(clu); close(sex)
 ##### Bibliographic network -- picture / Pajek
    \centerline{\includegraphics[width=100mm]{bibPic.pdf}}
 
-
+![Bibliographic network](https://github.com/bavla/biblio/raw/master/pics/bibnet.png)
 
 
 
