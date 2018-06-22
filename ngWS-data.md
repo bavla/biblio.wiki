@@ -8,14 +8,14 @@
 
 ### Networks from bibliographic data 
 
-From special bibliographies ([[http://www.math.utah.edu/~beebe/|Bib\TeX]]) and bibliographic services ([[http://thomsonreuters.com/products_services/science/science_products/a-z/web_of_science/|Web of Science]],[[http://www.scopus.com/home.url|Scopus]], [[http://sicris.izum.si/default.aspx?lang=eng|SICRIS]], [[http://citeseer.ist.psu.edu/|CiteSeer}]], [[http://www.zentralblatt-math.org/zmath/|Zentralblatt MATH]], [[http://scholar.google.com/schhp?hl=en|Google Scholar]], [[http://www.informatik.uni-trier.de/~ley/db/|DBLP Bibliography]], [[http://www.uspto.gov/|US patent office]], [[http://www.imdb.com/interfaces|IMDb]], and others)
+From special bibliographies ([[http://www.math.utah.edu/~beebe/|BibTeX]]) and bibliographic services ([[http://thomsonreuters.com/products_services/science/science_products/a-z/web_of_science/|Web of Science]],[[http://www.scopus.com/home.url|Scopus]], [[http://sicris.izum.si/default.aspx?lang=eng|SICRIS]], [[http://citeseer.ist.psu.edu/|CiteSeer}]], [[http://www.zentralblatt-math.org/zmath/|Zentralblatt MATH]], [[http://scholar.google.com/schhp?hl=en|Google Scholar]], [[http://www.informatik.uni-trier.de/~ley/db/|DBLP Bibliography]], [[http://www.uspto.gov/|US patent office]], [[http://www.imdb.com/interfaces|IMDb]], and others)
 we can derive some two-mode networks on selected topics:
-* works $\times$ authors (**WA**),
-* works $\times$ keywords (**WK**);
+* works ✕ authors (**WA**),
+* works ✕ keywords (**WK**);
 and from some data also the network
-* works $\times$ classification (**WC**), 
+* works ✕ classification (**WC**), 
 and the one-mode citation network
-* works $\times$ works (**Ci**);
+* works ✕ works (**Ci**);
 where works include papers, reports, books, patents etc.
 
 Besides this we get also at least the partition of works by the journal or publisher, the partition
@@ -23,7 +23,7 @@ of works by the publication year, and the vector of number of pages.
 
 
 
-#### Records from BiB\TeX 
+#### Records from BiBTeX 
 
 
 ```
