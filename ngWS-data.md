@@ -178,29 +178,47 @@ of works by the publication year, and the vector of number of pages.
               analysis
 ```
 
-└│─┘┐├↓←
-The best/final solution is to enter data in bibliographic data base in standardized way resolving homonyms.
+#### Partitions
 
+* sort labels of units
+* manually/visually identify equivalent units
+* create partition
 
+##### Author names
 
+Variations in the first names. Sort (last name, first name).
+
+In the case of multi-alphabet convert names to selected alphabet or use "dictionary".
+
+Converting from Cyrillic to Latin.
+
+##### Journal names
+
+Sort (key, journal name) where key is formed from initials of journal name
+
+#### Dictionaries
+
+[authors](https://github.com/bavla/biblio/raw/master/dat/authors.xlsx)
+ 
 ### Problems in producing networks 
 
 Most of the source bibliographic data are semi-structured -- they are available in the form of records from some data base. Selected fields in the record represent different units: names of people, names of journals, keywords, IDs of works, countries, institutions, etc. Unfortunately the names of these units are usually not stored in a standardized way.
 * **Synonymy**: Unit names meaning the same. Make a partition. Identify (shrink) equivalent units.
 * **Homonymy**: Same unit names having different meanings. Correct the data in your copy of the data base.
 
-When the unit names are extracted from the text the so called  \keyw{stopwords} are omitted. The equivalence is automatically determined using stemming or lemmatization.
+When the unit names are extracted from the text the so called  **stopwords** are omitted. The equivalence is automatically determined using stemming or lemmatization.
 
-#### Names  
-Many ways to write the name.  Some data bases are
-trying to standardize the names (DBLP, ZB, ResearcherId). Chinese, 100 names.
 
-#### Keywords
+##### Names  
+Many ways to write the name.  Some data bases are trying to standardize the names (DBLP, ZB, ResearcherId). Chinese, 100 names.
+
+##### Keywords
 Provided in data or extracted from the text (title, abstract). Key phrases.
 
 There can be also errors (typos) in the data base -- correct them in your copy
 of the data base data.
 
+**The best/final solution is to enter data in bibliographic data base in standardized way resolving homonyms.**
 
 
 
