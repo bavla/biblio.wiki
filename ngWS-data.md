@@ -1,5 +1,12 @@
 
 # Bibliographic data 
+
+> Draga Daša,
+> click on pencil to edit the text. At the end click to green Save Page at the bottom of the page.
+> To comment use this format of quotes.
+> About the rules of markdown see https://help.github.com/articles/basic-writing-and-formatting-syntax/
+> lep pozdrav,  Vlado
+
 ## Sources of data 
 ### Typical data 
 
