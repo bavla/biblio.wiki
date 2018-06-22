@@ -26,7 +26,7 @@ of works by the publication year, and the vector of number of pages.
 #### Records from BiB\TeX 
 
 
-
+```
   @Article{int:Mizuno1,
     author =       "S. Mizuno",
     title =        "An ${O(n^{3}L)}$ algorithm using a sequence for
@@ -50,7 +50,7 @@ of works by the publication year, and the vector of number of pages.
     publisher =    "Pergamon Press",
     address =      "Oxford, United Kingdom",
   }
-
+```
 
 [[http://vlado.fmf.uni-lj.si/seminar/05apr06/bib2pajek.py|Bib2Pajek.py]]
 
@@ -58,6 +58,7 @@ of works by the publication year, and the vector of number of pages.
 
 #### Records from DBLP 
 
+```xml
   <article mdate="2004-01-15" key="journals/arscom/BeinekeGL97">
   <author>Lowell W. Beineke</author>
   <author>Wayne Goddard</author>
@@ -80,6 +81,7 @@ of works by the publication year, and the vector of number of pages.
   <ee>http://doi.acm.org/10.1145/236536</ee>
   <url>db/conf/sigcse/sigcse1996.html#BermanD96</url>
   </inproceedings>
+```
 
 [[http://vlado.fmf.uni-lj.si/seminar/05apr06/dblp2pajek.py|DBLP2Pajek.py]]
 
@@ -87,7 +89,7 @@ of works by the publication year, and the vector of number of pages.
 
 #### Records from Zentralblatt Math 
 
-
+```
   an  00549739
   ai  gross.mark-d
   is  ISSN 0025-5874; ISSN 1432-1823
@@ -107,14 +109,14 @@ of works by the publication year, and the vector of number of pages.
   ut  multiplication module; dense submodule
   so  Commun. Algebra 28, No.5, 2291-2296 (2000).
   se  00000057  Communications in Algebra  Commun. Algebra 0092-7872; 1532-4125
-
+```
 
 [[http://vlado.fmf.uni-lj.si/pub/progs/ZBml.py|ZBml.py]]
 
 
 #### Record from Web of Science 
 
-
+```
   PT J
   AU Dipple, H
      Evans, B
@@ -148,7 +150,7 @@ of works by the publication year, and the vector of number of pages.
   GA 105UP
   UT ISI:000075092200008
   ER
-
+```
 
 [[http://vladowiki.fmf.uni-lj.si/doku.php?id=pajek:wos2pajek|WoSPajek]]
 
@@ -157,8 +159,8 @@ of works by the publication year, and the vector of number of pages.
 ### Problems in producing networks 
 
 Most of the source bibliographic data are semi-structured -- they are available in the form of records from some data base. Selected fields in the record represent different units: names of people, names of journals, keywords, IDs of works, countries, institutions, etc. Unfortunately the names of these units are usually not stored in a standardized way.
-* Synonymy: Unit names meaning the same. Make a partition. Identify (shrink) equivalent units.
-* Homonymy: Same unit names having different meanings. Correct the data in your copy of the data base.
+* **Synonymy**: Unit names meaning the same. Make a partition. Identify (shrink) equivalent units.
+* **Homonymy**: Same unit names having different meanings. Correct the data in your copy of the data base.
 
 When the unit names are extracted from the text the so called  \keyw{stopwords} are omitted. The equivalence is automatically determined using stemming or lemmatization.
 
