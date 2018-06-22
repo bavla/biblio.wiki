@@ -354,8 +354,13 @@ Most of the source bibliographic data are semi-structured -- they are available 
 * **Synonymy**: Unit names meaning the same. Make a partition. Identify (shrink) equivalent units.
 * **Homonymy**: Same unit names having different meanings. Correct the data in your copy of the data base.
 
-When the unit names are extracted from the text the so called  **stopwords** are omitted. The equivalence is automatically determined using stemming or [lemmatization](http://vladowiki.fmf.uni-lj.si/doku.php?id=pro:bib:lem)
-.
+When the unit names are extracted from the text the so called  **stopwords** are omitted. The equivalence is automatically determined using stemming or [lemmatization](http://vladowiki.fmf.uni-lj.si/doku.php?id=pro:bib:lem).
+
+**Boundary problem**
+
+For small bibliographies where we can inspect, accept and "correct" each entry the "Excel table" approach is sufficient.
+
+
 #### Partitions
 
 * sort labels of units
