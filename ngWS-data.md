@@ -358,8 +358,8 @@ close(net); close(clu); close(sex)
 >
 > Problem 1: Quality of descriptions  
 > Problem 2: Different cultures  
-> Problem 3: Entity identification/resolution 
-> Problem 4: Non-Latin alphabets  
+> Problem 3: Entity identification/resolution  
+> Problem 4: Non-Latin alphabets   
 > Problem 5: Boundary problem  
 >
 > Dasa 
