@@ -4,3 +4,6 @@ Most of the source bibliographic data are semi-structured -- they are available 
 
 - detail of description (list of attributes)
 - completness of description (all authors?)
+
+- [Citation formats](http://vladowiki.fmf.uni-lj.si/doku.php?id=pro:bib:citef) 
+- [Bibliographic formats](http://vladowiki.fmf.uni-lj.si/doku.php?id=pro:bib:fmts)
