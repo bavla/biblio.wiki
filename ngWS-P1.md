@@ -8,7 +8,7 @@ Most of the source bibliographic data are semi-structured -- they are available 
 - [Citation formats](http://vladowiki.fmf.uni-lj.si/doku.php?id=pro:bib:citef) 
 - [Bibliographic formats](http://vladowiki.fmf.uni-lj.si/doku.php?id=pro:bib:fmts)
 
-[Graph products]()
+[Graph products](https://github.com/bavla/biblio/tree/master/dat/sandi)
 
 A typical description in bibliographies from books and (survey) papers contains the following elements:
 
