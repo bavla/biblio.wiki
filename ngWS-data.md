@@ -354,7 +354,7 @@ close(net); close(clu); close(sex)
 > Dragi Vlado,
 >
 > I think that the problems which were provided here overlap with the problems stored at [ngWS](https://github.com/bavla/biblio/wiki/ngWS). 
-> I tranfered the text to suitable problems:
+> I transfered the text to suitable problems:
 >
 > Problem 1: Quality of descriptions  
 > Problem 2: Different cultures  
