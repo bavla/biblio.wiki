@@ -55,4 +55,11 @@ of the data base data.
 
     [keywords](https://www.wordstream.com/keywords); [lemmatization lists](https://github.com/michmech/lemmatization-lists)
 
+#### Partitions
+
+* sort labels of units
+* manually/visually identify equivalent units
+* create partition
+
+
 **The best/final solution is to enter data in bibliographic data base in standardized way resolving homonyms.**
