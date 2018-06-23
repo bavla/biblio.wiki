@@ -63,6 +63,7 @@ Provided in data or extracted from the text (title, abstract). Key phrases.
 
  - ISI names: The usual ISI name of a work (field CR in WoS)   
 > LEFKOVITCH LP, 1985, THEOR APPL GENET, V70, P585   
+   
    has the following structure   
 > AU + ’, ’ + PY + ’, ’ + SO[:20] + ’, V’ + VL + ’, P’ + BP   
    In WoS the same work can have different ISI names. To improve the precission the program WoS2Pajek supports also short names. They have the format:   
