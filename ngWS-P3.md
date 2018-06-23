@@ -64,17 +64,18 @@ Provided in data or extracted from the text (title, abstract). Key phrases.
  - for homonymy: correct the data in your copy of the data base.
 
  - ISI names: The usual ISI name of a work (field CR in WoS)   
-> LEFKOVITCH LP, 1985, THEOR APPL GENET, V70, P585   
-   
+```
+LEFKOVITCH LP, 1985, THEOR APPL GENET, V70, P585   
+```   
    has the following structure
-   
-> AU + ’, ’ + PY + ’, ’ + SO[:20] + ’, V’ + VL + ’, P’ + BP
-   
+```   
+AU + ’, ’ + PY + ’, ’ + SO[:20] + ’, V’ + VL + ’, P’ + BP
+```   
    In WoS the same work can have different ISI names. To improve the precission the program WoS2Pajek supports also short names. They have the format:   
-
-> LastNm[:8] + ’ ’ + FirstNm[0] + ’(’ + PY + ’)’ + VL + ’:’ + BP   
-
-   For example: LEFKOVIT L(1985)70:585   
-   From the last names with prefixes VAN, DE, . . . the space is deleted.   
+```
+LastNm[:8] + ’ ’ + FirstNm[0] + ’(’ + PY + ’)’ + VL + ’:’ + BP   
+```
+   For example: `LEFKOVIT L(1985)70:585`   
+   From the last names with prefixes `VAN`, `DE`, . . . the space is deleted.   
 
 **The best/final solution is to enter data in bibliographic data base in standardized way resolving homonyms.**
