@@ -36,11 +36,9 @@ Provided in data or extracted from the text (title, abstract). Key phrases.
 
 #### Synonyms, homonyms
 
-Diferent names for the same person:   
-[Otfried Cheong](https://en.wikipedia.org/wiki/Otfried_Cheong)
-[Michael Deza](http://www.mathnet.ru/php/archive.phtml?wshow=paper&jrnid=cheb&paperid=530&option_lang=eng) 
-Same names for different people:  
-[authors](https://github.com/bavla/biblio/raw/master/dat/authors.xlsx)   
+Diferent names for the same person: [Otfried Cheong](https://en.wikipedia.org/wiki/Otfried_Cheong); [Michael Deza](http://www.mathnet.ru/php/archive.phtml?wshow=paper&jrnid=cheb&paperid=530&option_lang=eng)   
+
+Same names for different people: [authors](https://github.com/bavla/biblio/raw/master/dat/authors.xlsx)   
 
 Syninimity: Unit names meaning the same.
 Homonymy: Same unit names having different meanings. 
