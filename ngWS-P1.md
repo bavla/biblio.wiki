@@ -13,6 +13,13 @@ Most of the source bibliographic data are semi-structured -- they are available 
 A typical description in bibliographies from books and (survey) papers contains the following elements:
 - Names of authors; some times not complete (et al.)
 - Title
-
+- Publication year (date)
 for papers:
-- journal
+- Journal
+- Volume
+- Issue
+- Pages
+for books:
+- Publisher (Company, Place)
+
+> examples
