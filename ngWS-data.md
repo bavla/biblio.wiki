@@ -353,14 +353,14 @@ close(net); close(clu); close(sex)
 
 > Dragi Vlado,
 >
-> I think that the following problems overlaps with the problems stored at [ngWS](https://github.com/bavla/biblio/wiki/ngWS)
-> I tranfered the text which was below to suitable problems:
+> I think that the problems which were provided here overlap with the problems stored at [ngWS](https://github.com/bavla/biblio/wiki/ngWS)
+> I tranfered the text to suitable problems:
 >
-> Problem 1: Quality of descriptions 
-> Problem 2: Different cultures 
+> Problem 1: Quality of descriptions  
+> Problem 2: Different cultures  
 > Problem 3: Entity identification/resolution 
-> Problem 4: Non-Latin alphabets 
-> Problem 5: Boundary problem 
+> Problem 4: Non-Latin alphabets  
+> Problem 5: Boundary problem  
 >
 > Dasa 
 
