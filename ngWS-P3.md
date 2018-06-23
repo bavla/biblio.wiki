@@ -47,7 +47,7 @@ Homonymy: Same unit names having different meanings.
     - [ISSN](http://www.issn.org/) standard abreviations: [JAS](https://www.abbreviations.com/jas.php), [LTWA](http://www.issn.org/services/online-services/access-to-the-ltwa/), [WoS](https://images.webofknowledge.com/images/help/WOS/A_abrvjt.html),[Caltech](https://www.library.caltech.edu/journal-title-abbreviations),
   - syninimity: sort labels of units, manually/visually identify equivalent units, create partition, (shrink) equivalent units.
   - homonymy: correct the data in your copy of the data base.
-  - use "dictionaries": 
+  - use "dictionaries"    
     [python template](http://vladowiki.fmf.unilj.si/doku.php?id=pro:bib:lem#dictionary_lemmatizer)      
     [dictionaries](http://www.lexiconista.com/datasets/lemmatization/)   
     [authors](https://github.com/bavla/biblio/raw/master/dat/authors.xlsx)   
