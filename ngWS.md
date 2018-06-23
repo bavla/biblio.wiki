@@ -28,20 +28,21 @@ relations between different entities included in data bases (works, authors, jou
 institutions, countries, etc.).
 
 
+## Notes
 
 > About the rules of markdown see 
 >
 > https://help.github.com/articles/basic-writing-and-formatting-syntax/
 
+See the Upsala slides - [bibnet.pdf](https://github.com/bavla/biblio/blob/master/doc/WS/bibnet.pdf).
+
+Interesting [URLs](https://github.com/bavla/biblio/wiki/ngWS-URLs)
 
 
 
 ## Workshop outline
 
 
-See the Upsala slides - [bibnet.pdf](https://github.com/bavla/biblio/blob/master/doc/WS/bibnet.pdf).
-
-Interesting [URLs](https://github.com/bavla/biblio/wiki/ngWS-URLs)
 
 ### 1. Transforming bibliographic data into networks
 
