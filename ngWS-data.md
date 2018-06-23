@@ -352,14 +352,14 @@ close(net); close(clu); close(sex)
 
 > Dragi Vlado,
 >
-> I think that the following problems overlaps with the problems stored at ./ngWS
+> I think that the following problems overlaps with the problems stored at [ngWS](https://github.com/bavla/biblio/wiki/ngWS)
 > Should I tranfer the text from here to there? 
 >
-> Problem 1: Quality of descriptions
-> Problem 2: Different cultures
-> Problem 3: Entity identification/resolution
-> Problem 4: Non-Latin alphabets
-> Problem 5: Boundary problem
+> Problem 1: Quality of descriptions 
+> Problem 2: Different cultures 
+> Problem 3: Entity identification/resolution 
+> Problem 4: Non-Latin alphabets 
+> Problem 5: Boundary problem 
 >
 > lep pozdrav,  Dasa 
 
