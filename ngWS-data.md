@@ -1,17 +1,6 @@
 
 # Bibliographic data 
 
-> Draga Daša,
->
-> click on Edit to edit the text. At the end click to green Save Page at the bottom of the page.
-> To comment use this format of quotes.
-> About the rules of markdown see 
->
-> https://help.github.com/articles/basic-writing-and-formatting-syntax/
->
-> lep pozdrav,  Vlado
-
-
 
 
 ## Networks from bibliographic data 
@@ -343,20 +332,8 @@ close(net); close(clu); close(sex)
               analysis
 ```
 
-#### Problems in producing networks 
+> make comments about the above scheme 
 
-> Dragi Vlado,
->
-> I think that the problems which were provided here overlap with the problems stored at [ngWS](https://github.com/bavla/biblio/wiki/ngWS). 
-> I transfered the text to suitable problems:
->
-> Problem 1: Quality of descriptions  
-> Problem 2: Different cultures  
-> Problem 3: Entity identification/resolution  
-> Problem 4: Non-Latin alphabets   
-> Problem 5: Boundary problem  
->
-> Dasa 
 
 
 
