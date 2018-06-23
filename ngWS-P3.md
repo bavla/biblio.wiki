@@ -4,10 +4,10 @@
 
 - Many ways to write the name. Some data bases are trying to standardize the names (DBLP, ZB, ResearcherId). Chinese, 100 names.
 
-[MathSciNet](https://mathscinet.ams.org/mathscinet/index.html);
-[Orcid](https://orcid.org/) - Enter author name in Search field   
-[Scopus](https://www.scopus.com/freelookup/form/author.uri);
-[eLibrary](https://elibrary.ru/author_items.asp?authorid=155240) - Click on author's name   
+  [MathSciNet](https://mathscinet.ams.org/mathscinet/index.html);
+  [Orcid](https://orcid.org/) - Enter author name in Search field   
+  [Scopus](https://www.scopus.com/freelookup/form/author.uri);
+  [eLibrary](https://elibrary.ru/author_items.asp?authorid=155240) - Click on author's name   
 and take the number after `authorid`
 ```
 https://orcid.org/0000-0002-0240-9446
