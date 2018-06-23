@@ -8,5 +8,5 @@
     - [ISSN](http://www.issn.org/) standard abreviations: [JAS](https://www.abbreviations.com/jas.php), [LTWA](http://www.issn.org/services/online-services/access-to-the-ltwa/), [WoS](https://images.webofknowledge.com/images/help/WOS/A_abrvjt.html),[Caltech](https://www.library.caltech.edu/journal-title-abbreviations),
   - syninimity: Unit names meaning the same. Make a partition. Identify (shrink) equivalent units.
   - homonymy: Same unit names having different meanings. Correct the data in your copy of the data base.
-  - "dictionaries"
+  - "dictionaries": When the unit names are extracted from the text the so called  **stopwords** are omitted. The equivalence is automatically determined using stemming or [lemmatization](http://vladowiki.fmf.uni-lj.si/doku.php?id=pro:bib:lem).
     - [keywords](https://www.wordstream.com/keywords) [lemmatization lists](https://github.com/michmech/lemmatization-lists)
