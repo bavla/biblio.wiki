@@ -2,7 +2,7 @@
 
 ##### Author names
 
-Many ways to write the name exist. Some data bases are trying to standardize the names (DBLP, ZB, ResearcherId). Chinese, 100 names.
+- Many ways to write the name. Some data bases are trying to standardize the names (DBLP, ZB, ResearcherId). Chinese, 100 names.
 
 [MathSciNet](https://mathscinet.ams.org/mathscinet/index.html);
 [Orcid](https://orcid.org/) - Enter author name in Search field   
@@ -14,11 +14,11 @@ https://orcid.org/0000-0002-0240-9446
 https://elibrary.ru/author_items.asp?authorid=155240
 ```
 
-Variations in the first names. Sort (last name, first name).
+- Variations in the first names: Sort (last name, first name).
 
-In the case of multi-alphabet - convert names to selected alphabet or use "dictionary".
+- Multi-alphabet (names written in different languages) - convert names to selected alphabet or use "dictionary".
+  - Converting from Cyrillic to Latin. [Transliteration](http://vladowiki.fmf.uni-lj.si/doku.php?id=pro:bib:tralit)
 
-Converting from Cyrillic to Latin. [Transliteration](http://vladowiki.fmf.uni-lj.si/doku.php?id=pro:bib:tralit)
 
 
 ##### Journal names and Books
