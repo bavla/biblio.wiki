@@ -27,6 +27,15 @@ of networks transformation we can get many different kinds of mostly two-mode ne
 relations between different entities included in data bases (works, authors, journals, key words, 
 institutions, countries, etc.).
 
+
+
+> About the rules of markdown see 
+>
+> https://help.github.com/articles/basic-writing-and-formatting-syntax/
+
+
+
+
 ## Workshop outline
 
 
