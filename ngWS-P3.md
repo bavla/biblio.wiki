@@ -1,6 +1,6 @@
 # Problem 3: Entity identification/resolution
 
-##### Author names
+#### Author names
 
 - Many ways to write the name. Some data bases are trying to standardize the names (DBLP, ZB, ResearcherId). Chinese, 100 names.
 
@@ -20,18 +20,17 @@ https://elibrary.ru/author_items.asp?authorid=155240
   - Converting from Cyrillic to Latin. [Transliteration](http://vladowiki.fmf.uni-lj.si/doku.php?id=pro:bib:tralit)
 
 
+#### Journal names and Books
 
-##### Journal names and Books
+- Form a key from initials of journal nameke and sort (key, journal name)
 
-Sort (key, journal name) where key is formed from initials of journal name
-
-[Books data](http://vladowiki.fmf.uni-lj.si/doku.php?id=pro:bib:fmts)
-
+- [Books data](http://vladowiki.fmf.uni-lj.si/doku.php?id=pro:bib:fmts)
 [ISSN]();
 [DOI]();
 [ISBN]().
 
-##### Keywords
+
+#### Keywords
 Provided in data or extracted from the text (title, abstract). Key phrases.
 
 There can be also errors (typos) in the data base -- correct them in your copy
