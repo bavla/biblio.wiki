@@ -35,8 +35,6 @@ Provided in data or extracted from the text (title, abstract). Key phrases.
 There can be also errors (typos) in the data base -- correct them in your copy
 of the data base data.
 
-**The best/final solution is to enter data in bibliographic data base in standardized way resolving homonyms.**
-
 ##### Synonyms, homonyms
   - normalization - at data entry
   - standardization - use standards whenever possible
@@ -56,3 +54,5 @@ of the data base data.
     When the unit names are extracted from the text the so called  **stopwords** are omitted. The equivalence is     automatically determined using stemming or [lemmatization](http://vladowiki.fmf.uni-lj.si/doku.php?id=pro:bib:lem).
 
     [keywords](https://www.wordstream.com/keywords); [lemmatization lists](https://github.com/michmech/lemmatization-lists)
+
+**The best/final solution is to enter data in bibliographic data base in standardized way resolving homonyms.**
