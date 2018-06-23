@@ -7,3 +7,12 @@ Most of the source bibliographic data are semi-structured -- they are available 
 
 - [Citation formats](http://vladowiki.fmf.uni-lj.si/doku.php?id=pro:bib:citef) 
 - [Bibliographic formats](http://vladowiki.fmf.uni-lj.si/doku.php?id=pro:bib:fmts)
+
+[Graph products]()
+
+A typical description in bibliographies from books and (survey) papers contains the following elements:
+- Names of authors; some times not complete (et al.)
+- Title
+
+for papers:
+- journal
