@@ -43,23 +43,23 @@ Provided in data or extracted from the text (title, abstract). Key phrases.
   Same names for different people: [authors](https://github.com/bavla/biblio/raw/master/dat/authors.xlsx)   
 
 How to deal with:
-  - normalization - at data entry
-  - standardization - use standards whenever possible
+  - normalization - at data entry   
+
+  - standardization - use standards whenever possible   
     - [ORCID](https://orcid.org/)
     - [DOI](https://www.doi.org/)
     - [ISBN](https://isbnsearch.org/)
-    - [ISSN](http://www.issn.org/) standard abreviations: [JAS](https://www.abbreviations.com/jas.php), [LTWA](http://www.issn.org/services/online-services/access-to-the-ltwa/), [WoS](https://images.webofknowledge.com/images/help/WOS/A_abrvjt.html),[Caltech](https://www.library.caltech.edu/journal-title-abbreviations),
-  - for syninimity: sort labels of units, manually/visually identify equivalent units, create partition, (shrink) equivalent units.
-  - for homonymy: correct the data in your copy of the data base.
-  - use "dictionaries"    
-    [python template](http://vladowiki.fmf.unilj.si/doku.php?id=pro:bib:lem#dictionary_lemmatizer)   
-> Not found   
-    
-[dictionaries](http://www.lexiconista.com/datasets/lemmatization/)   
+    - [ISSN](http://www.issn.org/) standard abreviations: [JAS](https://www.abbreviations.com/jas.php), [LTWA](http://www.issn.org/services/online-services/access-to-the-ltwa/), [WoS](https://images.webofknowledge.com/images/help/WOS/A_abrvjt.html),[Caltech](https://www.library.caltech.edu/journal-title-abbreviations)   
 
+  - "dictionaries"   
     When the unit names are extracted from the text the so called  **stopwords** are omitted. The equivalence is     automatically determined using stemming or [lemmatization](http://vladowiki.fmf.uni-lj.si/doku.php?id=pro:bib:lem).
-    [keywords](https://www.wordstream.com/keywords); 
+    [lemmatization lists](https://github.com/michmech/lemmatization-lists)       
+    [dictionaries](http://www.lexiconista.com/datasets/lemmatization/)      
+    [python template](http://vladowiki.fmf.uni-lj.si/doku.php?id=pro:bib:lem#dictionary_lemmatizer)   
+    [keywords](https://www.wordstream.com/keywords) -  keyword recommendations
 
-[lemmatization lists](https://github.com/michmech/lemmatization-lists)
-
+ - for syninimity: sort labels of units, manually/visually identify equivalent units, create partition, (shrink) equivalent units.
+ 
+ - for homonymy: correct the data in your copy of the data base.
+ 
 **The best/final solution is to enter data in bibliographic data base in standardized way resolving homonyms.**
