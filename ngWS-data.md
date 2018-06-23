@@ -11,15 +11,12 @@
 >
 > lep pozdrav,  Vlado
 
-## Sources of data 
-### Typical data 
 
-1. (semi) structured from data bases
-1. data from bibliographies
 
-### Networks from bibliographic data 
 
-From special bibliographies ([BibTeX](http://www.math.utah.edu/~beebe/)) and bibliographic services ([Web of Science](http://thomsonreuters.com/products_services/science/science_products/a-z/web_of_science/),[Scopus](http://www.scopus.com/home.url), [SICRIS](http://sicris.izum.si/default.aspx?lang=eng), [CiteSeer](http://citeseer.ist.psu.edu/), [Zentralblatt MATH](http://www.zentralblatt-math.org/zmath/), [Google Scholar](http://scholar.google.com/schhp?hl=en), [DBLP Bibliography](http://www.informatik.uni-trier.de/~ley/db/), [US patent office](http://www.uspto.gov/), [IMDb](http://www.imdb.com/interfaces), and others)
+## Networks from bibliographic data 
+
+From bibliographies from books and survey papers, special bibliographies ([BibTeX](http://www.math.utah.edu/~beebe/)) and bibliographic services ([Web of Science](http://thomsonreuters.com/products_services/science/science_products/a-z/web_of_science/),[Scopus](http://www.scopus.com/home.url), [SICRIS](http://sicris.izum.si/default.aspx?lang=eng), [CiteSeer](http://citeseer.ist.psu.edu/), [Zentralblatt MATH](http://www.zentralblatt-math.org/zmath/), [Google Scholar](http://scholar.google.com/schhp?hl=en), [DBLP Bibliography](http://www.informatik.uni-trier.de/~ley/db/), [US patent office](http://www.uspto.gov/), [IMDb](http://www.imdb.com/interfaces), and others)
 we can derive some two-mode networks on selected topics:
 * works ✕ authors (**WA**),
 * works ✕ keywords (**WK**);
@@ -32,7 +29,7 @@ where works include papers, reports, books, patents etc.
 Besides this we get also at least the partition of works by the journal or publisher, the partition
 of works by the publication year, and the vector of number of pages.
 
-#### Creating your own bibliographic data base in Excel
+### Creating your own bibliographic data base in Excel
 
 How to describe a network **N** = (**V**,**L**,**P**,**W**)?
 In principle the answer is simple - we list its components: nodes **V**, links **L**, node properties **P**, and link weights **W**.
@@ -49,7 +46,7 @@ There are nodes of different types (modes): persons, papers, books, series, jour
 Both tables are often maintained in Excel. They can be exported as text in [CSV](https://en.wikipedia.org/wiki/Comma-separated_values) (Comma Separated Values) format. 
 
 
-##### bibNodes.csv
+#### bibNodes.csv
 
 
 ```
@@ -76,7 +73,7 @@ name;mode;country;sex;year;vol;num;fPage;lPage;x;y
 
 In large networks, to avoid the empty cells, we split a network to some subnetworks - a collection.
 
-##### bibLinks.csv
+#### bibLinks.csv
 
 
 ```
@@ -106,7 +103,7 @@ from;relation;to
 
 
 
-##### Factorization and description of large networks
+#### Factorization and description of large networks
 
 To save space and improve the computing efficiency we often replace values of categorical variables with integers. In R this encoding is called a **factorization**.
 
@@ -117,7 +114,7 @@ of meta-data.
 > I dont quite understand the last phrase about meta-data, we shoud discuss it. Dasa.
 
 
-##### CSV2Pajek.R
+#### CSV2Pajek.R
 
 ```
 # transforming CSV file to Pajek files
@@ -151,7 +148,7 @@ close(net); close(clu); close(sex)
 
 [CSV2Pajek.R](http://vlado.fmf.uni-lj.si/pub/vis/EUSN/CSV2Pajek.R)
 
-##### bib.net
+#### bib.net
 
 
 ```
@@ -182,17 +179,14 @@ close(net); close(clu); close(sex)
 [bib.net](http://vlado.fmf.uni-lj.si/pub/vis/EUSN/bib.net), [bibMode.clu](http://vlado.fmf.uni-lj.si/pub/vis/EUSN/bibMode.clu), [bibSex.clu](http://vlado.fmf.uni-lj.si/pub/vis/EUSN/bibSex.clu);  [bib.paj](http://vlado.fmf.uni-lj.si/pub/vis/EUSN/bib.paj),  [bib.ini](http://vlado.fmf.uni-lj.si/pub/vis/EUSN/bib.ini).
 
 
-
-% C:\Users\batagelj\work\Python\graph\SVG\EUSN\
-##### Bibliographic network -- picture / Pajek
-   \centerline{\includegraphics[width=100mm]{bibPic.pdf}}
+#### Bibliographic network -- picture / Pajek
 
 ![Bibliographic network](https://github.com/bavla/biblio/raw/master/pics/bibnet.png)
 
 
 
 
-
+### Collecting data from bibliographic databases
 
 #### Records from BiBTeX 
 
