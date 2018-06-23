@@ -9,7 +9,7 @@
   - syninimity: Unit names meaning the same. Make a partition. Identify (shrink) equivalent units.
   - homonymy: Same unit names having different meanings. Correct the data in your copy of the data base.
   - "dictionaries": 
-    The synonymy and homonymy problems can be solved using dictionaries. See [python template](http://vladowiki.fmf.uni-    lj.si/doku.php?id=pro:bib:lem#dictionary_lemmatizer) and [dictionaries]    (http://www.lexiconista.com/datasets/lemmatization/).
+    The synonymy and homonymy problems can be solved using dictionaries. See [python template](http://vladowiki.fmf.unilj.si/doku.php?id=pro:bib:lem#dictionary_lemmatizer) and [dictionaries] (http://www.lexiconista.com/datasets/lemmatization/).
 
     [authors](https://github.com/bavla/biblio/raw/master/dat/authors.xlsx)
     [Otfried Cheong](https://en.wikipedia.org/wiki/Otfried_Cheong);
