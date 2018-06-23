@@ -2,7 +2,7 @@
 
 #### Author names
 
-Lorenzo Bartolini from [https://en.wikipedia.org/wiki/Letters_to_Juliet](Letters to Juliet)
+Lorenzo Bartolini from [Letters to Juliet](https://en.wikipedia.org/wiki/Letters_to_Juliet)
  
 - Many ways to write the name. Some data bases are trying to standardize the names (DBLP, ZB, ResearcherId). Chinese, 100 names.
 
