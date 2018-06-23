@@ -38,7 +38,7 @@ Provided in data or extracted from the text (title, abstract). Key phrases.
 
 #### Synonyms, homonyms
 
-- Syninimity: Unit names meaning the same.   
+- Synonymy: Unit names meaning the same.   
   Diferent names for the same person: [Otfried Cheong](https://en.wikipedia.org/wiki/Otfried_Cheong); [Michael Deza](http://www.mathnet.ru/php/archive.phtml?wshow=paper&jrnid=cheb&paperid=530&option_lang=eng)   
 
 - Homonymy: Same unit names having different meanings.    
@@ -59,7 +59,7 @@ Provided in data or extracted from the text (title, abstract). Key phrases.
     [python template](http://vladowiki.fmf.uni-lj.si/doku.php?id=pro:bib:lem#dictionary_lemmatizer)   
     [keywords](https://www.wordstream.com/keywords) -  keyword recommendations
 
- - for syninimity: sort labels of units, manually/visually identify equivalent units, create partition, (shrink) equivalent units.
+ - for synonymy: sort labels of units, manually/visually identify equivalent units, create partition, (shrink) equivalent units.
  
  - for homonymy: correct the data in your copy of the data base.
 
