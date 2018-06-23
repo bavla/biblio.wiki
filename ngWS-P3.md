@@ -1,5 +1,43 @@
 # Problem 3: Entity identification/resolution
-- synonyms, homonyms
+
+##### Author names
+
+Many ways to write the name.  Some data bases are trying to standardize the names (DBLP, ZB, ResearcherId). Chinese, 100 names.
+
+[MathSciNet](https://mathscinet.ams.org/mathscinet/index.html);
+[Orcid](https://orcid.org/) enter author name in Search field;
+[Scopus](https://www.scopus.com/freelookup/form/author.uri);
+[eLibrary](https://elibrary.ru/author_items.asp?authorid=155240) Click on author's name and take the number after `authorid`
+```
+https://elibrary.ru/author_items.asp?authorid=155240
+```
+
+Variations in the first names. Sort (last name, first name).
+
+In the case of multi-alphabet - convert names to selected alphabet or use "dictionary".
+
+Converting from Cyrillic to Latin. [Transliteration](http://vladowiki.fmf.uni-lj.si/doku.php?id=pro:bib:tralit)
+
+
+##### Journal names and Books
+
+Sort (key, journal name) where key is formed from initials of journal name
+
+[Books data](http://vladowiki.fmf.uni-lj.si/doku.php?id=pro:bib:fmts)
+
+[ISSN]();
+[DOI]();
+[ISBN]().
+
+##### Keywords
+Provided in data or extracted from the text (title, abstract). Key phrases.
+
+There can be also errors (typos) in the data base -- correct them in your copy
+of the data base data.
+
+**The best/final solution is to enter data in bibliographic data base in standardized way resolving homonyms.**
+
+##### Synonyms, homonyms
   - normalization - at data entry
   - standardization - use standards whenever possible
     - [ORCID](https://orcid.org/)
