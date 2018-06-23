@@ -350,6 +350,19 @@ close(net); close(clu); close(sex)
 
 #### Problems in producing networks 
 
+> Dragi Vlado,
+>
+> I think that the following problems overlaps with the problems stored at ./ngWS
+> Should I tranfer the text from here to there? 
+>
+> Problem 1: Quality of descriptions
+> Problem 2: Different cultures
+> Problem 3: Entity identification/resolution
+> Problem 4: Non-Latin alphabets
+> Problem 5: Boundary problem
+>
+> lep pozdrav,  Dasa 
+
 Most of the source bibliographic data are semi-structured -- they are available in the form of records from some data base. Selected fields in the record represent different units: names of people, names of journals, keywords, IDs of works, countries, institutions, etc. Unfortunately the names of these units are usually not stored in a standardized way.
 * **Synonymy**: Unit names meaning the same. Make a partition. Identify (shrink) equivalent units.
 * **Homonymy**: Same unit names having different meanings. Correct the data in your copy of the data base.
