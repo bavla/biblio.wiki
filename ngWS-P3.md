@@ -39,24 +39,23 @@ Provided in data or extracted from the text (title, abstract). Key phrases.
 - Syninimity: Unit names meaning the same.   
   Diferent names for the same person: [Otfried Cheong](https://en.wikipedia.org/wiki/Otfried_Cheong); [Michael Deza](http://www.mathnet.ru/php/archive.phtml?wshow=paper&jrnid=cheb&paperid=530&option_lang=eng)   
 
-- Homonymy: Same unit names having different meanings. 
+- Homonymy: Same unit names having different meanings.    
   Same names for different people: [authors](https://github.com/bavla/biblio/raw/master/dat/authors.xlsx)   
 
-Homonymy: Same unit names having different meanings. 
-
+How to deal with:
   - normalization - at data entry
   - standardization - use standards whenever possible
     - [ORCID](https://orcid.org/)
     - [DOI](https://www.doi.org/)
     - [ISBN](https://isbnsearch.org/)
     - [ISSN](http://www.issn.org/) standard abreviations: [JAS](https://www.abbreviations.com/jas.php), [LTWA](http://www.issn.org/services/online-services/access-to-the-ltwa/), [WoS](https://images.webofknowledge.com/images/help/WOS/A_abrvjt.html),[Caltech](https://www.library.caltech.edu/journal-title-abbreviations),
-  - syninimity: sort labels of units, manually/visually identify equivalent units, create partition, (shrink) equivalent units.
-  - homonymy: correct the data in your copy of the data base.
+  - for syninimity: sort labels of units, manually/visually identify equivalent units, create partition, (shrink) equivalent units.
+  - for homonymy: correct the data in your copy of the data base.
   - use "dictionaries"    
     [python template](http://vladowiki.fmf.unilj.si/doku.php?id=pro:bib:lem#dictionary_lemmatizer)   
 > Not found   
-    [dictionaries](http://www.lexiconista.com/datasets/lemmatization/)   
-
+    
+[dictionaries](http://www.lexiconista.com/datasets/lemmatization/)   
 
     When the unit names are extracted from the text the so called  **stopwords** are omitted. The equivalence is     automatically determined using stemming or [lemmatization](http://vladowiki.fmf.uni-lj.si/doku.php?id=pro:bib:lem).
     [keywords](https://www.wordstream.com/keywords); 
