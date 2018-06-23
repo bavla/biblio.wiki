@@ -114,6 +114,7 @@ We enumerate all possible values of a given categorical variable (coding table) 
 
 This approach is used in most programs dealing with large networks. Unfortunately the coding table is often a kind
 of meta-data.
+> I dont quite understand the last phrase about meta-data, we shoud discuss it. 
 
 
 ##### CSV2Pajek.R
@@ -353,7 +354,7 @@ close(net); close(clu); close(sex)
 > Dragi Vlado,
 >
 > I think that the following problems overlaps with the problems stored at [ngWS](https://github.com/bavla/biblio/wiki/ngWS)
-> Should I tranfer the text from here to there? 
+> I tranfered the text which was below to suitable problems:
 >
 > Problem 1: Quality of descriptions 
 > Problem 2: Different cultures 
@@ -361,76 +362,7 @@ close(net); close(clu); close(sex)
 > Problem 4: Non-Latin alphabets 
 > Problem 5: Boundary problem 
 >
-> lep pozdrav,  Dasa 
-
-Most of the source bibliographic data are semi-structured -- they are available in the form of records from some data base. Selected fields in the record represent different units: names of people, names of journals, keywords, IDs of works, countries, institutions, etc. Unfortunately the names of these units are usually not stored in a standardized way.
-* **Synonymy**: Unit names meaning the same. Make a partition. Identify (shrink) equivalent units.
-* **Homonymy**: Same unit names having different meanings. Correct the data in your copy of the data base.
-
-When the unit names are extracted from the text the so called  **stopwords** are omitted. The equivalence is automatically determined using stemming or [lemmatization](http://vladowiki.fmf.uni-lj.si/doku.php?id=pro:bib:lem).
-
-**Boundary problem**
-
-For small bibliographies where we can inspect, accept and "correct" each entry the "Excel table" approach is sufficient.
-
-
-#### Partitions
-
-* sort labels of units
-* manually/visually identify equivalent units
-* create partition
-
-
-#### Dictionaries
-
-The synonymy and homonymy problems can be solved using dictionaries. See [python template](http://vladowiki.fmf.uni-lj.si/doku.php?id=pro:bib:lem#dictionary_lemmatizer) and [dictionaries](http://www.lexiconista.com/datasets/lemmatization/).
-
-[authors](https://github.com/bavla/biblio/raw/master/dat/authors.xlsx)
-[Otfried Cheong](https://en.wikipedia.org/wiki/Otfried_Cheong);
-[Michael Deza](http://www.mathnet.ru/php/archive.phtml?wshow=paper&jrnid=cheb&paperid=530&option_lang=eng)
- 
-
-#### Details
-
-##### Author names
- 
-Many ways to write the name.  Some data bases are trying to standardize the names (DBLP, ZB, ResearcherId). Chinese, 100 names.
-
-[MathSciNet](https://mathscinet.ams.org/mathscinet/index.html);
-[Orcid](https://orcid.org/) enter author name in Search field;
-[Scopus](https://www.scopus.com/freelookup/form/author.uri);
-[eLibrary](https://elibrary.ru/author_items.asp?authorid=155240) Click on author's name and take the number after `authorid`
-```
-https://elibrary.ru/author_items.asp?authorid=155240
-```
-
-
-
-Variations in the first names. Sort (last name, first name).
-
-In the case of multi-alphabet convert names to selected alphabet or use "dictionary".
-
-Converting from Cyrillic to Latin. [Transliteration](http://vladowiki.fmf.uni-lj.si/doku.php?id=pro:bib:tralit)
-
-
-##### Journal names and Books
-
-Sort (key, journal name) where key is formed from initials of journal name
-
-[Books data](http://vladowiki.fmf.uni-lj.si/doku.php?id=pro:bib:fmts)
-
-[ISSN]();
-[DOI]();
-[ISBN]().
-
-
-##### Keywords
-Provided in data or extracted from the text (title, abstract). Key phrases.
-
-There can be also errors (typos) in the data base -- correct them in your copy
-of the data base data.
-
-**The best/final solution is to enter data in bibliographic data base in standardized way resolving homonyms.**
+> Dasa 
 
 
 
