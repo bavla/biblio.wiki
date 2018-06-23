@@ -114,7 +114,7 @@ We enumerate all possible values of a given categorical variable (coding table) 
 
 This approach is used in most programs dealing with large networks. Unfortunately the coding table is often a kind
 of meta-data.
-> I dont quite understand the last phrase about meta-data, we shoud discuss it. 
+> I dont quite understand the last phrase about meta-data, we shoud discuss it. Dasa.
 
 
 ##### CSV2Pajek.R
