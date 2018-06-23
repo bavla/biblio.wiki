@@ -10,6 +10,7 @@ Many ways to write the name exist. Some data bases are trying to standardize the
 [eLibrary](https://elibrary.ru/author_items.asp?authorid=155240) - Click on author's name   
 and take the number after `authorid`
 ```
+https://orcid.org/0000-0002-0240-9446
 https://elibrary.ru/author_items.asp?authorid=155240
 ```
 
