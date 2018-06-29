@@ -1,7 +1,154 @@
 
 # Bibliographic data 
 
+## Structure of bibliographic data
 
+### Examples from bibliographies
+
+#### Survey paper
+
+#### Book
+
+#### Bibliography of scientific community 
+
+### Collecting data from bibliographic databases
+
+#### Records from BiBTeX 
+
+
+```
+  @Article{int:Mizuno1,
+    author =       "S. Mizuno",
+    title =        "An ${O(n^{3}L)}$ algorithm using a sequence for
+                   linear complementarity problems",
+    journal =      "Journal of the Operations Research Society of Japan",
+    volume =       "33",
+    year =         "1990",
+    pages =        "66--75",
+  }
+  
+  @InCollection{int:Vorst1,
+    author =       "{J. G. G. van de} Vorst",
+    title =        "An attempt to use parallel computing in large scale
+                   optimisation",
+    booktitle =    "Logistics, Where Ends Have to Meet~: Proceedings of
+                   the Shell Conference on Logistics in Apeldoorn, The
+                   Netherlands, November 1988",
+    editor =       "{C. F. H. van} Rijn",
+    year =         "1989",
+    pages =        "112--119",
+    publisher =    "Pergamon Press",
+    address =      "Oxford, United Kingdom",
+  }
+```
+
+[Bib2Pajek.py](http://vlado.fmf.uni-lj.si/seminar/05apr06/bib2pajek.py)
+
+
+
+#### Records from DBLP 
+
+```xml
+  <article mdate="2004-01-15" key="journals/arscom/BeinekeGL97">
+  <author>Lowell W. Beineke</author>
+  <author>Wayne Goddard</author>
+  <author>Marc J. Lipman</author>
+  <title>Graphs with Maximum Edge-Integrity.</title>
+  <year>1997</year>
+  <volume>46</volume>
+  <journal>Ars Comb.</journal>
+  <url>db/journals/arscom/arscom46.html#BeinekeGL97</url>
+  </article>
+  
+  <inproceedings mdate="2004-12-09" key="conf/sigcse/BermanD96">
+  <author>A. Michael Berman</author>
+  <author>Robert C. Duvall</author>
+  <title>Thinking about binary trees in an object-oriented world.</title>
+  <pages>185-189</pages>
+  <year>1996</year>
+  <crossref>conf/sigcse/1996</crossref>
+  <booktitle>SIGCSE</booktitle>
+  <ee>http://doi.acm.org/10.1145/236536</ee>
+  <url>db/conf/sigcse/sigcse1996.html#BermanD96</url>
+  </inproceedings>
+```
+
+[DBLP2Pajek.py](http://vlado.fmf.uni-lj.si/seminar/05apr06/dblp2pajek.py)
+
+
+
+#### Records from Zentralblatt Math 
+
+```
+  an  00549739
+  ai  gross.mark-d
+  is  ISSN 0025-5874; ISSN 1432-1823
+  au  Gross, Mark
+  py  1993
+  cc  *14M15 14J15
+  ti  Surfaces of bidegree $(3,n)$ in $\text{Gr}(1,\bbfP\sp 3)$.
+  ut  congruence; family of lines
+  so  Math. Z. 212, No.1, 73-106 (1993).
+  an  01488230
+  ai  tiras.yuecel; harmanci.abdullah; -
+  is  ISSN 0092-7872; ISSN 1532-4125
+  au  T{\i}ra\D{s}, Y\"ucel; Harmanc{\i}, Abdullah; Smith, P.F.
+  py  2000
+  cc  *13A15 13C05
+  ti  Some remarks on dense submodules of multiplication modules.
+  ut  multiplication module; dense submodule
+  so  Commun. Algebra 28, No.5, 2291-2296 (2000).
+  se  00000057  Communications in Algebra  Commun. Algebra 0092-7872; 1532-4125
+```
+
+[ZBml.py](http://vlado.fmf.uni-lj.si/pub/progs/ZBml.py)
+
+
+#### Record from Web of Science 
+
+```
+  PT J
+  AU Dipple, H
+     Evans, B
+  TI The Leicestershire Huntington's disease support group: a social network
+     analysis
+  SO HEALTH & SOCIAL CARE IN THE COMMUNITY
+  LA English
+  DT Article
+  C1 Rehabil Serv, Troon Way Business Ctr, Leicester LE4 9HA, Leics, England.
+  RP Dipple, H, Rehabil Serv, Troon Way Business Ctr, Sandringham
+     Suite,Humberstone Lane, Leicester LE4 9HA, Leics, England.
+  CR BORGATTI SP, 1992, UCINET 4 VERSION 1 0
+     FOLSTEIN S, 1989, HUNTINGTONS DIS DISO
+     SCOTT J, 1991, SOCIAL NETWORK ANAL
+  NR 3
+  TC 3
+  PU BLACKWELL SCIENCE LTD
+  PI OXFORD
+  PA P O BOX 88, OSNEY MEAD, OXFORD OX2 0NE, OXON, ENGLAND
+  SN 0966-0410
+  J9 HEALTH SOC CARE COMMUNITY
+  JI Health Soc. Care Community
+  PD JUL
+  PY 1998
+  VL 6
+  IS 4
+  BP 286
+  EP 289
+  PG 4
+  SC Public, Environmental & Occupational Health; Social Work
+  GA 105UP
+  UT ISI:000075092200008
+  ER
+```
+
+[WoSPajek](http://vladowiki.fmf.uni-lj.si/doku.php?id=pajek:wos2pajek)
+
+### Structure of bibliographic data
+
+prepare the scheme
+
+--> works authors keywords journals issue editor publisher ... 
 
 ## Networks from bibliographic data 
 
@@ -174,139 +321,6 @@ close(net); close(clu); close(sex)
 
 
 
-
-### Collecting data from bibliographic databases
-
-#### Records from BiBTeX 
-
-
-```
-  @Article{int:Mizuno1,
-    author =       "S. Mizuno",
-    title =        "An ${O(n^{3}L)}$ algorithm using a sequence for
-                   linear complementarity problems",
-    journal =      "Journal of the Operations Research Society of Japan",
-    volume =       "33",
-    year =         "1990",
-    pages =        "66--75",
-  }
-  
-  @InCollection{int:Vorst1,
-    author =       "{J. G. G. van de} Vorst",
-    title =        "An attempt to use parallel computing in large scale
-                   optimisation",
-    booktitle =    "Logistics, Where Ends Have to Meet~: Proceedings of
-                   the Shell Conference on Logistics in Apeldoorn, The
-                   Netherlands, November 1988",
-    editor =       "{C. F. H. van} Rijn",
-    year =         "1989",
-    pages =        "112--119",
-    publisher =    "Pergamon Press",
-    address =      "Oxford, United Kingdom",
-  }
-```
-
-[Bib2Pajek.py](http://vlado.fmf.uni-lj.si/seminar/05apr06/bib2pajek.py)
-
-
-
-#### Records from DBLP 
-
-```xml
-  <article mdate="2004-01-15" key="journals/arscom/BeinekeGL97">
-  <author>Lowell W. Beineke</author>
-  <author>Wayne Goddard</author>
-  <author>Marc J. Lipman</author>
-  <title>Graphs with Maximum Edge-Integrity.</title>
-  <year>1997</year>
-  <volume>46</volume>
-  <journal>Ars Comb.</journal>
-  <url>db/journals/arscom/arscom46.html#BeinekeGL97</url>
-  </article>
-  
-  <inproceedings mdate="2004-12-09" key="conf/sigcse/BermanD96">
-  <author>A. Michael Berman</author>
-  <author>Robert C. Duvall</author>
-  <title>Thinking about binary trees in an object-oriented world.</title>
-  <pages>185-189</pages>
-  <year>1996</year>
-  <crossref>conf/sigcse/1996</crossref>
-  <booktitle>SIGCSE</booktitle>
-  <ee>http://doi.acm.org/10.1145/236536</ee>
-  <url>db/conf/sigcse/sigcse1996.html#BermanD96</url>
-  </inproceedings>
-```
-
-[DBLP2Pajek.py](http://vlado.fmf.uni-lj.si/seminar/05apr06/dblp2pajek.py)
-
-
-
-#### Records from Zentralblatt Math 
-
-```
-  an  00549739
-  ai  gross.mark-d
-  is  ISSN 0025-5874; ISSN 1432-1823
-  au  Gross, Mark
-  py  1993
-  cc  *14M15 14J15
-  ti  Surfaces of bidegree $(3,n)$ in $\text{Gr}(1,\bbfP\sp 3)$.
-  ut  congruence; family of lines
-  so  Math. Z. 212, No.1, 73-106 (1993).
-  an  01488230
-  ai  tiras.yuecel; harmanci.abdullah; -
-  is  ISSN 0092-7872; ISSN 1532-4125
-  au  T{\i}ra\D{s}, Y\"ucel; Harmanc{\i}, Abdullah; Smith, P.F.
-  py  2000
-  cc  *13A15 13C05
-  ti  Some remarks on dense submodules of multiplication modules.
-  ut  multiplication module; dense submodule
-  so  Commun. Algebra 28, No.5, 2291-2296 (2000).
-  se  00000057  Communications in Algebra  Commun. Algebra 0092-7872; 1532-4125
-```
-
-[ZBml.py](http://vlado.fmf.uni-lj.si/pub/progs/ZBml.py)
-
-
-#### Record from Web of Science 
-
-```
-  PT J
-  AU Dipple, H
-     Evans, B
-  TI The Leicestershire Huntington's disease support group: a social network
-     analysis
-  SO HEALTH & SOCIAL CARE IN THE COMMUNITY
-  LA English
-  DT Article
-  C1 Rehabil Serv, Troon Way Business Ctr, Leicester LE4 9HA, Leics, England.
-  RP Dipple, H, Rehabil Serv, Troon Way Business Ctr, Sandringham
-     Suite,Humberstone Lane, Leicester LE4 9HA, Leics, England.
-  CR BORGATTI SP, 1992, UCINET 4 VERSION 1 0
-     FOLSTEIN S, 1989, HUNTINGTONS DIS DISO
-     SCOTT J, 1991, SOCIAL NETWORK ANAL
-  NR 3
-  TC 3
-  PU BLACKWELL SCIENCE LTD
-  PI OXFORD
-  PA P O BOX 88, OSNEY MEAD, OXFORD OX2 0NE, OXON, ENGLAND
-  SN 0966-0410
-  J9 HEALTH SOC CARE COMMUNITY
-  JI Health Soc. Care Community
-  PD JUL
-  PY 1998
-  VL 6
-  IS 4
-  BP 286
-  EP 289
-  PG 4
-  SC Public, Environmental & Occupational Health; Social Work
-  GA 105UP
-  UT ISI:000075092200008
-  ER
-```
-
-[WoSPajek](http://vladowiki.fmf.uni-lj.si/doku.php?id=pajek:wos2pajek)
 
 
 ### Transforming bibliographic data into networks
