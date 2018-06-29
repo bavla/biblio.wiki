@@ -349,7 +349,9 @@ close(net); close(clu); close(sex)
 
 > make comments about the above scheme 
 
-
+Complementing:
+- missing
+- Missing
 
 
 
