@@ -13,3 +13,5 @@
 ![Bib entry](https://github.com/bavla/biblio/raw/master/pics/download.png)
 
 ![Index](https://github.com/bavla/biblio/raw/master/pics/index.jpg)
+
+![Work](https://github.com/bavla/biblio/raw/master/pics/workBib.jpg)
