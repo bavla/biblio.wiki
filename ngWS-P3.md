@@ -112,12 +112,13 @@ collecting different appearances of the same author. For example O’Regan, Dona
 written as oregan.donal and another time as o’regan.d. This author has a ZBunified
 name oregan.donal, but sometimes his unified name is not written and in such cases
 our program for the data conversion creates it from the full author’s name O’Regan, Donal
-and gets unified-like name o’regan.d. Another author with similar problem is Pecˇaric´,
+and gets unified-like name o’regan.d. Another author with similar problem is Pečarić,
 Josip E. His unified ZB-name is pecaric.josip-e, sometimes unified name is not
 written and we get pecaric.j and pecaric.j-e because of two different writings of
-his full name: Pecˇaric´, J. and Pecˇaric´, J. E. Yet another source of problems is the writing of
+his full name: Pečarić, J. and Pečarić, J. E. Yet another source of problems is the writing of
 Eastern European surnames: Krachkovskij, A. P., and Krachkovskii, A. P. are probably
 representing the same author.
+
 The partition of author’s names solved the unification problem only partially. We also
 used the AMS identification of authors (TePaske-King and Richert 2014) for help with the
 unification problem. All the following analyses were made after the additional unification
