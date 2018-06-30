@@ -38,7 +38,7 @@ See the Upsala slides - [bibnet.pdf](https://github.com/bavla/biblio/blob/master
 
 Interesting [URLs](https://github.com/bavla/biblio/wiki/ngWS-URLs)
 
-
+[Pictures](https://github.com/bavla/biblio/wiki/ngWS-pics)
 
 ## Workshop outline
 
