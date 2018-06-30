@@ -21,6 +21,7 @@ https://elibrary.ru/author_items.asp?authorid=155240
 - Multi-alphabet (names written in different languages) - convert names to selected alphabet or use "dictionary".
   - Converting from Cyrillic to Latin. [Transliteration](http://vladowiki.fmf.uni-lj.si/doku.php?id=pro:bib:tralit)
 
+[AMS approach](http://www.istl.org/01-summer/databases.html)
 
 #### Journal names and Books
 
