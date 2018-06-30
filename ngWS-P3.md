@@ -79,3 +79,27 @@ LastNm[:8] + ’ ’ + FirstNm[0] + ’(’ + PY + ’)’ + VL + ’:’ + BP
    From the last names with prefixes `VAN`, `DE`, . . . the space is deleted.   
 
 **The best/final solution is to enter data in bibliographic data base in standardized way resolving homonyms.**
+
+## From ESNAM 2
+
+Another problem that often occurs when defining
+the set of nodes is the identification (entity
+resolution, disambiguation) of nodes. The unit
+corresponding to a node can have different
+names (synonymy), or the same name can denote
+different units (homonymy or ambiguity). For
+example, in a bibliography on mathematics from
+Zentralblatt MATH, the names Borštnik, N. S.
+Mankoč; Mankoč Borštnik, N.;
+Mankoč-Borštnik, Norma; Mankoč Borštnik,
+Norma Susana; Mankoc-Borstnik, N.S.; and
+Mankoč Borštnik, N.S. belong to the same author.
+On the other hand, in Zentralblatt MATH at least
+two different Smith, John W. are recorded,
+because publications of the author(s) with this
+name spanned from 1868 to 2007. There are at
+least 623 different mathematicians with the name
+Zhang, Li in the MathSciNet Database. Its editors
+are trying hard, from the year 1985, to resolve the
+author’s identification problem (Martin et al.
+2013) during the data entry phase. 
