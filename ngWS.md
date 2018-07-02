@@ -68,6 +68,8 @@ Interesting [URLs](https://github.com/bavla/biblio/wiki/ngWS-URLs)
 
 ### 2. Analyzing bibliographic networks
 
+[Slides](https://github.com/bavla/biblio/blob/master/doc/WS/bibnet18b.pdf)
+
 Methods for analysis of bibliographic networks
 
 Global properties, distributions
