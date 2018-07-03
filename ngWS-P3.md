@@ -52,7 +52,8 @@ Provided in data or extracted from the text (title, abstract). Key phrases.
     - [ORCID](https://orcid.org/)
     - [DOI](https://www.doi.org/)
     - [ISBN](https://isbnsearch.org/)
-    - [ISSN](http://www.issn.org/) standard abreviations: [JAS](https://www.abbreviations.com/jas.php), [LTWA](http://www.issn.org/services/online-services/access-to-the-ltwa/), [WoS](https://images.webofknowledge.com/images/help/WOS/A_abrvjt.html),[Caltech](https://www.library.caltech.edu/journal-title-abbreviations)   
+    - [ISSN](http://www.issn.org/) 
+    - standard abreviations: [JAS](https://www.abbreviations.com/jas.php), [LTWA](http://www.issn.org/services/online-services/access-to-the-ltwa/), [WoS](https://images.webofknowledge.com/images/help/WOS/A_abrvjt.html),[Caltech](https://www.library.caltech.edu/journal-title-abbreviations)   
 
   - "dictionaries"   
     When the unit names are extracted from the text the so called  **stopwords** are omitted. The equivalence is     automatically determined using stemming or [lemmatization](http://vladowiki.fmf.uni-lj.si/doku.php?id=pro:bib:lem).   
