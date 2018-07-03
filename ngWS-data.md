@@ -9,11 +9,22 @@
 ```
 Granovetter, M. (1983). The strength of weak ties: A network theory revisited. 
 Sociological theory, 201-233.
+
+Albert, R., & Barabási, A. L. (2002). Statistical mechanics of complex networks. 
+Reviews of modern physics, 74(1), 47.
+
+Batagelj V., Ferligoj A., Squazzoni F. The emergence of a field: a network analysis 
+of research on peer review //Scientometrics. – 2017. – Т. 113. – №. 1. – С. 503-532.
 ```
 
 #### Book
 ```
-White, H. C. (2012). Identity and control. Princeton University Press.
+White, Harrison C. Identity and Control: How Social Formations Emerge (Second Edition). 
+PRINCETON; OXFORD: Princeton University Press, 2008.
+
+Burt R. S. Structural holes: The social structure of competition. – Harvard university press, 2009.
+
+Batagelj, Vladimir, Andrej Mrvar, and Wouter de Nooy. "Exploratory social network analysis with Pajek." (2008).
 ```
 
 #### Bibliography of scientific community 
