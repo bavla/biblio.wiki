@@ -14,6 +14,11 @@ Lebon G., 2011, PSIHOLOGIJA NARODOV
 Le Bon Gustave, 1930, CROWD STUDY POPULAR
 Gustave Le Bon, 1982, PSYCHOL MASSEN
 ```
+```
+Newman, M. E. (2001). Scientific collaboration networks. 
+II. Shortest paths, weighted networks, and centrality. Physical review E, 64(1), 016132.
+M.E.J. Newman, preceding paper, Phys. Rev. E 64, 016131 (2001).
+```
 ## examples of diverse citation practices
 
 - Vol, Issue, pages
@@ -26,7 +31,7 @@ Sociological methodology, 127-146.
 Newman, M. E. (2001). Scientific collaboration networks. 
 II. Shortest paths, weighted networks, and centrality. Physical review E, 64(1), 016132.
 
-P. Erdos and A. Renyi, Publ. Math. Inst. Hung. Acad. Sci. 5, 17, 1960.
+P. Erdos and A. Renyi, Publ. Math. Inst. Hung. Acad. Sci. 5, 17 (1960).
 ```
 
 
