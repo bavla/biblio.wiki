@@ -7,7 +7,8 @@
 
 #### Survey paper
 ```
-Granovetter, M. (1983). The strength of weak ties: A network theory revisited. Sociological theory, 201-233.
+Granovetter, M. (1983). The strength of weak ties: A network theory revisited. 
+Sociological theory, 201-233.
 ```
 
 #### Book
@@ -112,41 +113,47 @@ White, H. C. (2012). Identity and control. Princeton University Press.
 
 #### Record from Web of Science 
 
-> Replace it with some record with more interesting CR fields
 ```
-  PT J
-  AU Dipple, H
-     Evans, B
-  TI The Leicestershire Huntington's disease support group: a social network
-     analysis
-  SO HEALTH & SOCIAL CARE IN THE COMMUNITY
-  LA English
-  DT Article
-  C1 Rehabil Serv, Troon Way Business Ctr, Leicester LE4 9HA, Leics, England.
-  RP Dipple, H, Rehabil Serv, Troon Way Business Ctr, Sandringham
-     Suite,Humberstone Lane, Leicester LE4 9HA, Leics, England.
-  CR BORGATTI SP, 1992, UCINET 4 VERSION 1 0
-     FOLSTEIN S, 1989, HUNTINGTONS DIS DISO
-     SCOTT J, 1991, SOCIAL NETWORK ANAL
-  NR 3
-  TC 3
-  PU BLACKWELL SCIENCE LTD
-  PI OXFORD
-  PA P O BOX 88, OSNEY MEAD, OXFORD OX2 0NE, OXON, ENGLAND
-  SN 0966-0410
-  J9 HEALTH SOC CARE COMMUNITY
-  JI Health Soc. Care Community
-  PD JUL
-  PY 1998
-  VL 6
-  IS 4
-  BP 286
-  EP 289
-  PG 4
-  SC Public, Environmental & Occupational Health; Social Work
-  GA 105UP
-  UT ISI:000075092200008
-  ER
+PT J
+AU Elmer, T
+   Boda, Z
+   Stadtfeld, C
+TI The co-evolution of emotional well-being with weak and strong friendship
+   ties
+SO NETWORK SCIENCE
+LA English
+DT Article
+DE social networks; ordered stochastic actor-oriented models [...]
+ID ADOLESCENT DEPRESSIVE SYMPTOMS;[...]
+AB Social ties are strongly related to well-being. But what characterizes this relationship? [...]
+C1 [Elmer, Timon; Boda, Zsofia; Stadtfeld, Christoph] Swiss Fed Inst Technol, Chair Social Networks, Dept Humanities Social & Polit Sci, Zurich, Switzerland.
+RP Elmer, T (reprint author), Swiss Fed Inst Technol, Chair Social Networks, Dept Humanities Social & Polit Sci, Zurich, Switzerland.
+EM timon.elmer@gess.ethz.ch; [...]
+CR Aharony N, 2011, PERVASIVE MOB COMPUT, V7, P643, DOI 10.1016/j.pmcj.2011.09.004
+   Baerveldt C., 2004, CONNECTIONS, V26, P11
+   Reis H. T., 2000, HDB RES METHODS SOCI
+   Ripley Ruth M., 2015, MANUAL RSIENA
+   ...
+NR 83
+TC 1
+PU CAMBRIDGE UNIV PRESS
+PI NEW YORK
+PA 32 AVENUE OF THE AMERICAS, NEW YORK, NY 10013-2473 USA
+SN 2050-1242
+J9 NETW SCI
+JI Netw. Sci.
+PD SEP
+PY 2017
+VL 5
+IS 3
+BP 278
+EP 307
+DI 10.1017/nws.2017.20
+PG 30
+SC Social Sciences - Other Topics
+GA FF0AM
+UT WOS:000408564600003
+ER
 ```
 
 [WoSPajek](http://vladowiki.fmf.uni-lj.si/doku.php?id=pajek:wos2pajek)
