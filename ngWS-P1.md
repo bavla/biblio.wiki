@@ -5,7 +5,9 @@ Most of the source bibliographic data are semi-structured -- they are available 
 - detail of description (list of attributes)
 - completness of description (all authors?)
 
-- [Citation formats](http://vladowiki.fmf.uni-lj.si/doku.php?id=pro:bib:citef) 
+- [Citation formats](http://vladowiki.fmf.uni-lj.si/doku.php?id=pro:bib:citef): 
+Different academic styles, guided by different associations: [MLA](https://en.wikipedia.org/wiki/MLA_Style_Manual)  (Modern Language Association of America ), [APA](https://en.wikipedia.org/wiki/APA_style) (American Psychological Association), [AMA](https://en.wikipedia.org/wiki/AMA_Manual_of_Style) (American Medical Association),  [SCE](https://en.wikipedia.org/wiki/Council_of_Science_Editors) (Council of Science Editors), [GOST](https://ru.wikisource.org/wiki/%D0%93%D0%9E%D0%A1%D0%A2_%D0%A0_7.0.5%E2%80%942008) (Russian state standard). 
+
 - [Bibliographic formats](http://vladowiki.fmf.uni-lj.si/doku.php?id=pro:bib:fmts)
 
 [Graph products](https://github.com/bavla/biblio/tree/master/dat/sandi)
