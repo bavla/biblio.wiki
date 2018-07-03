@@ -28,11 +28,16 @@ M.E.J. Newman, preceding paper, Phys. Rev. E 64, 016131 (2001).
 ```
 Freeman, L. C., & White, D. R. (1993). Using Galois lattices to represent network data. 
 Sociological methodology, 127-146.
-
+```
+> pages
+```
 Newman, M. E. (2001). Scientific collaboration networks. 
 II. Shortest paths, weighted networks, and centrality. Physical review E, 64(1), 016132.
-
+```
+> volume, issue, first page
+```
 P. Erdos and A. Renyi, Publ. Math. Inst. Hung. Acad. Sci. 5, 17 (1960).
 ```
+> volume, first page, year 
 
 
