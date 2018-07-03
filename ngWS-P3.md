@@ -27,10 +27,10 @@ https://elibrary.ru/author_items.asp?authorid=155240
 
 - Form a key from initials of journal nameke and sort (key, journal name)
 
-- [Books data](http://vladowiki.fmf.uni-lj.si/doku.php?id=pro:bib:fmts)
-[ISSN]();
-[DOI]();
-[ISBN]().
+- [Books data](http://vladowiki.fmf.uni-lj.si/doku.php?id=pro:bib:fmts)   
+International Standard Serial Number [ISSN](https://en.wikipedia.org/wiki/International_Standard_Serial_Number);   
+Digital Object Identifier [DOI](https://en.wikipedia.org/wiki/Digital_object_identifier);   
+International Standard Book Number [ISBN](https://en.wikipedia.org/wiki/International_Standard_Book_Number).   
 
 
 #### Keywords
