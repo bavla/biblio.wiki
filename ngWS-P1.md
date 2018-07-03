@@ -67,6 +67,14 @@ ER  -
 A typical description in bibliographies from books and (survey) papers contains the following elements:
 
 - Names of authors; some times not complete (et al.)
+```
+WASSERMAN S, 1994, SOCILA NETWORK ANAL
+```
+for 
+```
+Wasserman, S., & Faust, K. (1994). Social network analysis: 
+Methods and applications (Vol. 8). Cambridge university press.
+```
 - Title
 - Publication year (date)
 
