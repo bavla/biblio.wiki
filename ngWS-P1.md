@@ -6,11 +6,11 @@ Most of the source bibliographic data are semi-structured -- they are available 
 - completness of description (all authors?)
 
 - [Citation formats](http://vladowiki.fmf.uni-lj.si/doku.php?id=pro:bib:citef): 
-Different academic styles, guided by different associations: [MLA](https://en.wikipedia.org/wiki/MLA_Style_Manual)  (Modern Language Association of America ), [APA](https://en.wikipedia.org/wiki/APA_style) (American Psychological Association), [AMA](https://en.wikipedia.org/wiki/AMA_Manual_of_Style) (American Medical Association),  [SCE](https://en.wikipedia.org/wiki/Council_of_Science_Editors) (Council of Science Editors), [GOST](https://ru.wikisource.org/wiki/%D0%93%D0%9E%D0%A1%D0%A2_%D0%A0_7.0.5%E2%80%942008) (Russian state standard). 
+Different academic styles, guided by different associations: [MLA](https://en.wikipedia.org/wiki/MLA_Style_Manual)  (Modern Language Association of America ), [APA](https://en.wikipedia.org/wiki/APA_style) (American Psychological Association), [Chicago](https://en.wikipedia.org/wiki/The_Chicago_Manual_of_Style) (University of Chicago Press), [AMA](https://en.wikipedia.org/wiki/AMA_Manual_of_Style) (American Medical Association),  [SCE](https://en.wikipedia.org/wiki/Council_of_Science_Editors) (Council of Science Editors), [GOST](https://ru.wikisource.org/wiki/%D0%93%D0%9E%D0%A1%D0%A2_%D0%A0_7.0.5%E2%80%942008) (Russian state standard). 
 
 - [Bibliographic formats](http://vladowiki.fmf.uni-lj.si/doku.php?id=pro:bib:fmts):
 
-BibTex:
+[BibTex](https://en.wikipedia.org/wiki/BibTeX) (LaTeX style):
 ```
 @book{white2012identity,
   title={Identity and control},
@@ -19,7 +19,7 @@ BibTex:
   publisher={Princeton University Press}
 }
 ```
-EndNote
+[EndNote](https://en.wikipedia.org/wiki/EndNote) (Clarivate Analytics):
 ```
 %0 Book
 %T Identity and control
@@ -27,13 +27,17 @@ EndNote
 %D 2012
 %I Princeton University Press
 ```
-RefMan
+[RIS](https://en.wikipedia.org/wiki/RIS_(file_format)) (Research Information Systems style):
 ```
 TY  - BOOK
-T1  - Identity and control
-A1  - White, Harrison C
-Y1  - 2012
+TI  - Identity and Control
+AU  - White, Harrison C.
+AB  - <p>In this completely revised edition ...</p>
 PB  - Princeton University Press
+PY  - 2008
+SN  - 9780691137155
+T1  - How Social Formations Emerge (Second Edition)
+UR  - http://www.jstor.org/stable/j.ctt1r2fg1
 ER  - 
 ```
 
