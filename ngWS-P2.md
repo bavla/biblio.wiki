@@ -2,10 +2,18 @@
 
 ## different cultures in different disciplines
 - writing of names (initial/full name, first name first/last)
-- what is first/last name? Spanish, Arabian names
+- the order of first and last name (French, Spanish, Arabian names etc., names with prefixes). 
 - number of co-authors; phd-candidates supposed to publish as the only author
 - some journals have special rules about abbreviations of journal names
--  
+
+```
+Bon G., 1896, CROWD STUDY POPULAR
+Le Bon G, 1897, CROWD STUDY POPULAR
+LeBon  G., 1960, CROWD STUDY POPULAR
+Lebon G., 2011, PSIHOLOGIJA NARODOV
+Le Bon Gustave, 1930, CROWD STUDY POPULAR
+Gustave Le Bon, 1982, PSYCHOL MASSEN
+```
 ## examples of diverse citation practices
 
 - Vol, Issue, pages
