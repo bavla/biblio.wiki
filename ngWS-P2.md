@@ -8,9 +8,17 @@
 -  
 ## examples of diverse citation practices
 
-find examples of citations from papers
 - Vol, Issue, pages
-- paper number
-- citation without paper title
+- Paper number
+- Citation without paper title
+```
+Freeman, L. C., & White, D. R. (1993). Using Galois lattices to represent network data. 
+Sociological methodology, 127-146.
+
+Newman, M. E. (2001). Scientific collaboration networks. 
+II. Shortest paths, weighted networks, and centrality. Physical review E, 64(1), 016132.
+
+P. Erdos and A. Renyi, Publ. Math. Inst. Hung. Acad. Sci. 5, 17, 1960.
+```
 
 
