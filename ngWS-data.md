@@ -6,8 +6,14 @@
 ### Examples from bibliographies
 
 #### Survey paper
+```
+Granovetter, M. (1983). The strength of weak ties: A network theory revisited. Sociological theory, 201-233.
+```
 
 #### Book
+```
+White, H. C. (2012). Identity and control. Princeton University Press.
+```
 
 #### Bibliography of scientific community 
 
