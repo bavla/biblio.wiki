@@ -126,8 +126,10 @@ DT Article
 DE social networks; ordered stochastic actor-oriented models [...]
 ID ADOLESCENT DEPRESSIVE SYMPTOMS;[...]
 AB Social ties are strongly related to well-being. But what characterizes this relationship? [...]
-C1 [Elmer, Timon; Boda, Zsofia; Stadtfeld, Christoph] Swiss Fed Inst Technol, Chair Social Networks, Dept Humanities Social & Polit Sci, Zurich, Switzerland.
-RP Elmer, T (reprint author), Swiss Fed Inst Technol, Chair Social Networks, Dept Humanities Social & Polit Sci, Zurich, Switzerland.
+C1 [Elmer, Timon; Boda, Zsofia; Stadtfeld, Christoph] Swiss Fed Inst Technol, 
+Chair Social Networks, Dept Humanities Social & Polit Sci, Zurich, Switzerland.
+RP Elmer, T (reprint author), Swiss Fed Inst Technol, Chair Social Networks, 
+Dept Humanities Social & Polit Sci, Zurich, Switzerland.
 EM timon.elmer@gess.ethz.ch; [...]
 CR Aharony N, 2011, PERVASIVE MOB COMPUT, V7, P643, DOI 10.1016/j.pmcj.2011.09.004
    Baerveldt C., 2004, CONNECTIONS, V26, P11
