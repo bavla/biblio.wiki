@@ -40,6 +40,8 @@ Interesting [URLs](https://github.com/bavla/biblio/wiki/ngWS-URLs)
 
 [Pictures](https://github.com/bavla/biblio/wiki/ngWS-pics)
 
+> look at:  https://github.com/crossref/rest-api-doc
+
 ## Workshop outline
 
 
