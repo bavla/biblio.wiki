@@ -21,4 +21,9 @@ To transform this data set to Pajek format we first extract (using R) from the f
 > out <- file("title.txt","w")
 > cat(paste("*vertices ",nw),as.character(P$title),sep="\n",file=out)
 > close(out)
+
+> out <- file("num.txt","w")
+> s <- vector('character',6855); for(i in 1:6855) s[i] <- paste(format(i,width=6),"")
+> cat(paste("*vertices ",6855),s,sep="\n",file=out)
+> close(out)
 ```
