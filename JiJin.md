@@ -62,3 +62,4 @@ Number of multiple lines                  0              0
 
 Average Degree = 3.52339901
 ```
+The Pajek files are available at  https://github.com/bavla/biblio/tree/master/dat/JiJin
