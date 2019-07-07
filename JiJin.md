@@ -27,3 +27,46 @@ To transform this data set to Pajek format we first extract (using R) from the f
 > cat(paste("*vertices ",6855),s,sep="\n",file=out)
 > close(out)
 ```
+```
+==============================================================================
+Info on 2-Mode Network 3. C:\Users\batagelj\Documents\papers\2019\Moskva\summer\data\JiJin\authorPaper.mat [2-Mode] (6855)
+==============================================================================
+Number of vertices (n): 6855
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                     0           7655
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=3607, Cols=3248
+Density [2-Mode] = 0.00065341
+Average Degree = 2.23340627
+
+
+==============================================================================
+Reading Network   ---    C:\Users\batagelj\Documents\papers\2019\Moskva\summer\data\JiJin\paperCite.mat
+==============================================================================
+ Working...
+           6498 lines read.
+ Time spent:  0:00:03
+
+==============================================================================
+4. C:\Users\batagelj\Documents\papers\2019\Moskva\summer\data\JiJin\paperCite.mat (3248)
+==============================================================================
+Number of vertices (n): 3248
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                  5722              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density1 [loops allowed]    = 0.00054240
+Density2 [no loops allowed] = 0.00054256
+Average Degree = 3.52339901
+```
