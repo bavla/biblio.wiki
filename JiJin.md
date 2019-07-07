@@ -1,5 +1,8 @@
 # Ji and Jin data set
 
+Pengsheng Ji, Jiashun Jin: [[https://arxiv.org/abs/1410.2840|Coauthorship and Citation Networks for Statisticians]]. [[http://www.stat.uga.edu/directory/people/pengsheng-ji|Pengsheng Ji page]], [[http://www.stat.uga.edu/sites/default/files/psji/SCC2016-with-abs.zip|data/ZIP]]
+
+To transform this data set to Pajek format we first extract (using R) from the file `paperList.txt` the files `DOI.nam` (DOI IDs of papers), `year.clu` (publication year), and `title.txt` (paper title):
 ```
 > wdir <- "C:/Users/batagelj/Documents/papers/2019/Moskva/summer/data/JiJin"
 > setwd(wdir)
