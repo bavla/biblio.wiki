@@ -1,6 +1,8 @@
 # Ji and Jin data set
 
-Pengsheng Ji, Jiashun Jin: [Coauthorship and Citation Networks for Statisticians](https://arxiv.org/abs/1410.2840). [Pengsheng Ji page](http://www.stat.uga.edu/directory/people/pengsheng-ji), [data/ZIP](http://www.stat.uga.edu/sites/default/files/psji/SCC2016-with-abs.zip).
+Pengsheng Ji, Jiashun Jin: [Coauthorship and Citation Networks for Statisticians](https://arxiv.org/abs/1410.2840). Annals of Applied Statistics with discussion,  Vol. 10, No. 4, 1779-1812.
+
+[Pengsheng Ji page](http://www.stat.uga.edu/directory/people/pengsheng-ji), [data/ZIP](http://www.stat.uga.edu/sites/default/files/psji/SCC2016-with-abs.zip).
 
 To transform this data set to Pajek format we first extract (using R) from the file `paperList.txt` the files `DOI.nam` (DOI IDs of papers), `year.clu` (publication year), and `title.txt` (paper title):
 ```
