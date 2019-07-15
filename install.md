@@ -2,7 +2,7 @@
 
 ## Textpad
 
-[[`text.txt`|https://github.com/bavla/biblio/blob/master/dat/text.txt]]
+[`text.txt`](https://github.com/bavla/biblio/blob/master/dat/text.txt)
 - each word in a separate line
 - capitalize
 - remove empty lines
