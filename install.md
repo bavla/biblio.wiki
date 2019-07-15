@@ -13,3 +13,32 @@
 > cat(paste("*vertices ",6855),s,sep="\n",file=out)
 > close(out)
 ```
+
+## EmEditor
+
+AMiner
+
+## GsView and Ghostscript
+
+- convert *.EPS to *.PDF
+- coordinates on the picture
+
+## Inkscape
+
+- convert *.EPS, *.SVG, ... to *.PDF
+- enhance a given picture
+- determine borders of the picture
+- extract picture from *.PDF
+
+## Excel
+
+- CSV format
+
+## txt2pajek
+
+- convert list of links to Pajek's network
+
+## R
+
+## WoS2pajek
+
