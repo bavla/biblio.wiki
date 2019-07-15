@@ -46,5 +46,13 @@
 
 ## R
 
+## Python 2 and 3 
+
+- system variables setting for switching between Paython 2 and Python 3
+
+## Zip
+
 ## WoS2pajek
+
+## MontyLingua, Pypi - lemmatization
 
