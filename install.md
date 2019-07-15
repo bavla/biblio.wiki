@@ -18,6 +18,10 @@
 
 AMiner
 
+## Pajek
+
+- draw a network, export it in EPS
+
 ## GsView and Ghostscript
 
 - convert *.EPS to *.PDF
