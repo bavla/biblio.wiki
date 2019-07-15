@@ -20,12 +20,14 @@ AMiner
 
 ## Pajek
 
-- draw a network, export it in EPS
+[`shrink.net`](https://github.com/bavla/biblio/blob/master/dat/shrink.net), [`shrink.clu`](https://github.com/bavla/biblio/blob/master/dat/shrink.clu)
+- draw a network, export it in EPS (weights, partition)
 
 ## GsView and Ghostscript
 
 - convert *.EPS to *.PDF
 - coordinates on the picture
+- format / user defined
 
 ## Inkscape
 
