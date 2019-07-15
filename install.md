@@ -16,7 +16,7 @@
 
 ## EmEditor
 
-AMiner
+[[AMiner Citation Networks|acite]]
 
 ## Pajek
 
