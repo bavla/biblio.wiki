@@ -54,5 +54,7 @@
 
 ## WoS2pajek
 
-## MontyLingua, Pypi - lemmatization
+## MontyLingua
+
+- lemmatization
 
