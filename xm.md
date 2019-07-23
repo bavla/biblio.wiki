@@ -8,7 +8,7 @@ We added to altmetrics also other Xmetrics:
 
 altmetric* OR cybermetric* OR webometric* OR librametric* OR informetric*  
 
-We tried also the query from the paper:
+We tried also the query from the paper Bar-Ilan:_Informetrics at the beginning of the 21st century; A review:
 
 citation analys* OR co$citation analys* OR patent analys* OR self?citation* OR science policy OR research policy OR impact factor* OR h?index OR Hirsch index OR Zipf OR Bradford OR Lotka OR collaboration network* OR co$authorship network*
 
