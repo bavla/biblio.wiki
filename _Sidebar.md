@@ -2,3 +2,4 @@
 * [NetGloW workshop 2018](https://github.com/bavla/biblio/wiki/ngWS)
 * [Summer School 2019](https://github.com/bavla/biblio/wiki/SS19)
 * [Bibliographic macros](https://github.com/bavla/biblio/wiki/macros)
+* [Xmetrics](https://github.com/bavla/biblio/wiki/Xm)
