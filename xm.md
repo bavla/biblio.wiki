@@ -15,13 +15,22 @@ citation analys* OR co$citation analys* OR patent analys* OR self?citation* OR s
 It gives a very large number of hits: 1,329,204 in all WoS bases and  693,385 in the core base.
 
 We also tried some single keyword queries:
-patent analys* 24,234;
-h?index OR Hirsch index 796;
-Zipf OR Bradford OR Lotka 12,711;
-collaboration network* OR co$authorship network* 63,615;
-collaboration network* 63,450;
-co$authorship network* 524;
-co$citation analys* 997;
-bibliographic coupling 558.
+patent analys* 24,234;   
+h?index OR Hirsch index 796;    
+Zipf OR Bradford OR Lotka 12,711;     
+collaboration network* OR co$authorship network* 63,615;    
+collaboration network* 63,450;    
+co$authorship network* 524;    
+co$citation analys* 997;    
+bibliographic coupling 558.    
 
 We decided to consider only the specialized additional queries 
+
+For `Zipf OR Bradford OR Lotka` Daria got: 
+```
+Результаты: 10 527
+(из Web of Science Core Collection)
+Вы искали: ТЕМА: (Zipf) OR ТЕМА: (Bradford) OR ТЕМА: (Lotka)
+Период: Все годы. Указатели: SCI-EXPANDED, SSCI, A&HCI, CPCI-S, CPCI-SSH, BKCI-S, BKCI-SSH, ESCI.
+```
+According to the titles and abstracts of the first works, they are not in the topic. 
