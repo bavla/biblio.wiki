@@ -39,4 +39,4 @@ Lotka has a lot of hits for Lotka-Volterra. If we exclude it
 
  (Zipf OR Bradford OR (Lotka NOT Lotka-Volterra))
 
-we get 5,787 hits. Also the keyword Bradford has non X-metrics links - we consider them as noise.
+we get 5,787 hits. Also the keyword Bradford has non X-metrics links - we consider them as a noise.
