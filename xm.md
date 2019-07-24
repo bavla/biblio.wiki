@@ -34,3 +34,9 @@ For `Zipf OR Bradford OR Lotka` Daria got:
 Период: Все годы. Указатели: SCI-EXPANDED, SSCI, A&HCI, CPCI-S, CPCI-SSH, BKCI-S, BKCI-SSH, ESCI.
 ```
 According to the titles and abstracts of the first works, they are not in the topic. 
+
+Lotka has a lot of hits for Lotka-Volterra. If we exclude it
+
+ (Zipf OR Bradford OR (Lotka NOT Lotka-Volterra))
+
+we get 5,787 hits. Also the keyword Bradford has non X-metrics links - we consider them as noise.
