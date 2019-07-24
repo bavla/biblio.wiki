@@ -40,3 +40,29 @@ Lotka has a lot of hits for Lotka-Volterra. If we exclude it
  (Zipf OR Bradford OR (Lotka NOT Lotka-Volterra))
 
 we get 5,787 hits. Also the keyword Bradford has non X-metrics links - we consider them as a noise.
+
+We joined all files into Xmetrics.WoS and processed it with WoS2Pajek. We got the following Pajek files:
+
+```
+number of works      =  481521
+number of authors    =  211929
+number of journals   =  41511
+number of keywords   =  23165
+number of records    =  26038
+number of duplicates =  3114
+clean WoS data  : clean.WoS
+works + titles  : titles.csv
+works index file: vtxIndex.txt
+
+*** FILES:
+year of publication partition: C:\...\Xmetrics\Year.clu
+described / cited only partition: C:\...\Xmetrics\DC.clu
+number of pages vector: C:\...\Xmetrics\NP.vec
+citation network: C:\...\Xmetrics\Cite.net
+works X journals network: C:\...\Xmetrics\WJ.net
+works X keywords network: C:\...\Xmetrics\WK.net
+works X authors  network: C:\...\Xmetrics\WA.net
+finished: Wed Jul 24 11:39:53 2019
+time used:  0:09:35.233000
+
+```
