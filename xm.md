@@ -26,15 +26,6 @@ bibliographic coupling 558.
 
 We decided to consider only the specialized additional queries 
 
-For `Zipf OR Bradford OR Lotka` Daria got: 
-```
-Результаты: 10 527
-(из Web of Science Core Collection)
-Вы искали: ТЕМА: (Zipf) OR ТЕМА: (Bradford) OR ТЕМА: (Lotka)
-Период: Все годы. Указатели: SCI-EXPANDED, SSCI, A&HCI, CPCI-S, CPCI-SSH, BKCI-S, BKCI-SSH, ESCI.
-```
-According to the titles and abstracts of the first works, they are not in the topic. 
-
 Lotka has a lot of hits for Lotka-Volterra. If we exclude it
 
  (Zipf OR Bradford OR (Lotka NOT Lotka-Volterra))
