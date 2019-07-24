@@ -55,5 +55,6 @@ works X keywords network: C:\...\Xmetrics\WK.net
 works X authors  network: C:\...\Xmetrics\WA.net
 finished: Wed Jul 24 11:39:53 2019
 time used:  0:09:35.233000
-
 ```
+Processing Cite.net in Pajek we get the following list of cited only works:
+[[Cited only|https://github.com/bavla/biblio/blob/master/dat/Xmetrics/citedOnly.txt]]
