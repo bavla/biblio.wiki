@@ -58,3 +58,44 @@ time used:  0:09:35.233000
 ```
 Processing Cite.net in Pajek we get the following list of cited only works:
 [[Cited only|https://github.com/bavla/biblio/blob/master/dat/Xmetrics/citedOnly.txt]]
+
+## Extra collection for cited only 
+
+We split the collection of the extrs entries in the following way: 1-195 for Vlado and 196-390 for Dasa.    
+
+**Report on Dasa's part:**     
+I collected 129 articles with full WoS description, 19 articles and 40 books in Bibtex format (from Google scholar).    
+I could not / decided not to include 8 following entries: 
+```
+[ANONYMO(2018):
+[ANONYMO(2005):
+[ANONYMO(2007):
+SCI2_T(2009): some "SCI2 Team" publications 
+ZAHEDI_Z(2014): several different works on this year for this author 
+CLARIVAT_A(2017): link to Clarivate Analytics
+BASTIAN_M(2009)8:361   - Bastian, M., Heymann, S., & Jacomy, M. Gephi: an open source software for exploring and manipulating networks. ICWSM. 2009; 8: 361–2.
+BATAGELJ_V(1998)21:47   - Batagelj, V. and Mrvar, A. 1998. Pajek—Program for large network analysis. Connections 21: 47-57.
+(for 2 last -- these are the papers for tools)
+```
+
+I run 129 works with WoS2Pajek and compared the short names of the articles. In 2 cases we have problems:    
+1. 
+```
+VANDEN_B(2006)68:377 - in CITED ONLY file 
+VANDENBE_P(2006)68:377 - in resulting clean.WoS file
+```
+The work is written by Van Den Besselaar, P - Mapping research topics using word-reference co-occurrences: A method and an exploratory case study     
+
+2. 
+```
+SEGLEN_P(1997)314:497 - in CITED ONLY file 
+SEGLEN_P(1997)314:498 - in resulting clean.WoS file
+```
+It seems like there is an error in citations -- look at the [article](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2126010/).   
+Example from `clean.WoS` file:    
+```
+Seglen P. O., 1997, BRIT MED J, V314, P498
+Seglen PO, 1997, BRIT MED J, V314, P497, DOI DOI 10.1136/BMJ.314.7079.497
+``` 
+THE QUESTION:     
+I collected other articles in Bibtex format and thought I will transform them. But it turned out I have a code only for transformation from RIS to WoS. But how do we collect data in RIS format?...
