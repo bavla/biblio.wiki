@@ -102,12 +102,7 @@ Seglen PO, 1997, BRIT MED J, V314, P497, DOI DOI 10.1136/BMJ.314.7079.497
 
 ### RIS format 
   
-I (at first) collected other articles in Bibtex format and thought I will transform them. But it turned out I have a code only for transformation from RIS to WoS. Right format is **RIS** (**RefMan** in Google Scholar). 
-
-Extra 59 descriptions were collected, some transformations were done with the following: 
-```
-```
-
+I (at first) collected other articles in Bibtex format and thought I will transform them. But the right format is **RIS** (**RefMan** in Google Scholar). Extra 59 descriptions in RIS were collected.     
 Then I mergde the files and converted to WoS format: 
 ```
 files <- dir()
