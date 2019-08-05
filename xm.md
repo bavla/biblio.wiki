@@ -99,6 +99,8 @@ Example from `clean.WoS` file:
 Seglen P. O., 1997, BRIT MED J, V314, P498
 Seglen PO, 1997, BRIT MED J, V314, P497, DOI DOI 10.1136/BMJ.314.7079.497
 ``` 
+I didn't make any changes with these cases.     
+Resulting file is `ExtraWoS.txt`.     
 
 ### RIS format 
   
@@ -168,7 +170,4 @@ PY 1990
 PU Newbury Park, CA: Sage Publications
 ER 
 ```
-Checked again, everything is fine. 
-
-
-
+Checked again, everything is fine. Resulting file is `RIS_final.WoS`. 
