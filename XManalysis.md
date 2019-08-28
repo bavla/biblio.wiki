@@ -1,7 +1,296 @@
 # Citation analysis 
 
 ## Cite indegree
+`Cite.net`    
+```
+==============================================================================
+1. C:\Mail.Ru Cloud\ANR HSE\ANR Projects\Scientometrics\Data\WoS2Pajek\Cite.net (484667)
+==============================================================================
+Number of vertices (n): 484667
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                818538              0
+----------------------------------------------------------
+Number of loops                          29              0
+Number of multiple lines               2847              0
+----------------------------------------------------------
+Density [loops allowed] = 0.00000348
+Average Degree = 3.37773358
+```
+Remove loops, multiple lines to single lines. Saved as `Cite_simpl`
+```
+==============================================================================
+3. Cite_simpl (484667)
+==============================================================================
+Number of vertices (n): 484667
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                815666              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
 
-indegree vec save as separate file 
+Density1 [loops allowed]    = 0.00000347
+Density2 [no loops allowed] = 0.00000347
+Average Degree = 3.36588214
+```
+Indegree vec save as separate file - `Cite_Indegree.vec`
 
-## Boundary network    
++ 50 works with largest indegree: 
+```
+==============================================================================
+1. Input Degree of N3 (484667)
+==============================================================================
+Dimension: 484667
+The lowest value:                         0.0000
+The highest value:                     2085.0000
+
+Highest values: 
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1        62                   2085.0000   HIRSCH_J(2005)102:16569
+         2       703                    774.0000   SMALL_H(1973)24:265
+         3      8023                    772.0000   ZIPF_G(1949):
+         4      3691                    616.0000   LOTKA_A(1926)16:317
+         5     95847                    572.0000   BRADFORD_M(1976)72:248
+         6       717                    557.0000   VANECK_N(2010)84:523
+         7      2433                    551.0000   GARFIELD_E(1972)178:471
+         8       496                    527.0000   EGGHE_L(2006)69:131
+         9      3704                    526.0000   PRITCHAR_A(1969)25:348
+        10      5917                    495.0000   GARFIELD_E(1955)122:108
+        11      2959                    476.0000   PRICE_D(1963):
+        12       682                    458.0000   PRICE_D(1965)149:510
+        13      2432                    447.0000   GARFIELD_E(2006)295:90
+        14      2357                    439.0000   GARFIELD_E(1979):
+        15      2455                    407.0000   SEGLEN_P(1997)314:498
+        16       491                    404.0000   CHEN_C(2006)57:359
+        17       236                    402.0000   MOED_H(2005):
+        18       723                    395.0000   WHITE_H(1998)49:327
+        19       722                    380.0000   WHITE_H(1981)32:163
+        20      6044                    376.0000   KATZ_J(1997)26:1
+        21      5530                    365.0000   WASSERMA_S(1994):
+        22      1460                    359.0000   KESSLER_M(1963)14:10
+        23      2162                    355.0000   MERTON_R(1968)159:56
+        24      1172                    353.0000   FALAGAS_M(2008)22:338
+        25      8119                    325.0000   BRADFORD_S(1934)137:85
+        26      5644                    301.0000   VANRAAN_A(2006)67:491
+        27      4715                    300.0000   NEWMAN_M(2001)98:404
+        28        61                    297.0000   HIRSCH_J(2007)104:19193
+        29       655                    297.0000   MCCAIN_K(1990)41:433
+        30      1915                    296.0000   BORGATTI_S(2002):
+        31     25852                    292.0000   BARABASI_A(1999)286:509
+        32       318                    284.0000   MEHO_L(2007)58:2105
+        33       328                    277.0000   PRICE_D(1976)27:292
+        34      6015                    276.0000   NEWMAN_M(2004)101:5200
+        35      7305                    274.0000   FREEMAN_L(1979)1:215
+        36       170                    259.0000   BORNMANN_L(2008)64:45
+        37      5226                    257.0000   ALONSO_S(2009)3:273
+        38     36871                    257.0000   NEWMAN_M(2005)46:323
+        39      6130                    256.0000   WATTS_D(1998)393:440
+        40     36875                    255.0000   SIMON_H(1955)42:425
+        41     17065                    253.0000   EGGHE_L(1990):
+        42       689                    242.0000   RAMOS-RO_A(2004)25:981
+        43      9161                    241.0000   BORNER_K(2003)37:179
+        44     17840                    241.0000   JIN_B(2007)52:855
+        45      5031                    239.0000   KING_D(2004)430:311
+        46       581                    239.0000   CRANE_D(1972):
+        47     15666                    230.0000   BRAUN_T(2006)69:169
+        48      5441                    227.0000   SMALL_H(1974)4:17
+        49      3825                    226.0000   THELWALL_M(2013)8:0064841
+        50     15702                    223.0000   MOED_H(1995)33:381
+--------------------------------------------------------
+Sum (all values):                    815666.0000
+```
+```
+1		2085.0000	HIRSCH_J(2005)102:16569	Hirsch, JE	 An index to quantify an individual's scientific research output	P NATL ACAD SCI USA	2005
+2		774.0000	SMALL_H(1973)24:265	SMALL, H	 COCITATION IN SCIENTIFIC LITERATURE - NEW MEASURE OF RELATIONSHIP BETWEEN 2 DOCUMENTS	*****	1973
+3		772.0000	ZIPF_G(1949):	Zipf, George Kingsley	 Human Behavior And The Principle Of Least Effort	*****	1949
+4		616.0000	LOTKA_A(1926)16:317	Lotka, A.J. 	 The Frequency Distribution of Scientific Productivity 	*****	1926
+5		572.0000	BRADFORD_M(1976)72:248	BRADFORD, MM	 RAPID AND SENSITIVE METHOD FOR QUANTITATION OF MICROGRAM QUANTITIES OF PROTEIN UTILIZING PRINCIPLE OF PROTEIN-DYE BINDING	*****	1976
+6		557.0000	VANECK_N(2010)84:523	van Eck, NJ	 Software survey: VOSviewer, a computer program for bibliometric mapping	SCIENTOMETRICS	2010
+7		551.0000	GARFIELD_E(1972)178:471	GARFIELD, E	 CITATION ANALYSIS AS A TOOL IN JOURNAL EVALUATION - JOURNALS CAN BE RANKED BY FREQUENCY AND IMPACT OF CITATIONS FOR SCIENCE POLICY STUDIES	*****	1972
+8		527.0000	EGGHE_L(2006)69:131	Egghe, L	 Theory and practise of the g-index	SCIENTOMETRICS	2006
+9		526.0000	PRITCHAR_A(1969)25:348	PRITCHARD, A	 STATISTICAL BIBLIOGRAPHY OR BIBLIOMETRICS	J DOC	1969
+10		495.0000	GARFIELD_E(1955)122:108	GARFIELD, E	 CITATION INDEXES FOR SCIENCE - NEW DIMENSION IN DOCUMENTATION THROUGH ASSOCIATION OF IDEAS	*****	1955
+11		476.0000	PRICE_D(1963):	Price, Derek J. 	 Little Science, Big Science and Beyond	*****	1963
+12		458.0000	PRICE_D(1965)149:510	PRICE, DJD	 NETWORKS OF SCIENTIFIC PAPERS	*****	1965
+13		447.0000	GARFIELD_E(2006)295:90	Garfield, E	 The history and meaning of the journal impact factor	*****	2006
+14		439.0000	GARFIELD_E(1979):	Garfield, Eugene  	 Citation Indexing - Its Theory and Application in Science, Technology, and Humanities 	*****	1979
+15		407.0000	SEGLEN_P(1997)314:498	Seglen, PO	 Why the impact factor of journals should not be used for evaluating research	*****	1997
+16		404.0000	CHEN_C(2006)57:359	Chen, CM	 CiteSpace II: Detecting and visualizing emerging trends and transient patterns in scientific literature	*****	2006
+17		402.0000	MOED_H(2005):	Moed, Henk F.	 Citation Analysis in Research Evaluation	*****	2005
+18		395.0000	WHITE_H(1998)49:327	White, HD	 Visualizing a discipline: An author co-citation analysis of information science, 1972-1995	J AM SOC INFORM SCI	1998
+19		380.0000	WHITE_H(1981)32:163	WHITE, HD	 AUTHOR COCITATION - A LITERATURE MEASURE OF INTELLECTUAL STRUCTURE	*****	1981
+20		376.0000	KATZ_J(1997)26:1	Katz, JS	 What is research collaboration?	*****	1997
+21		365.0000	WASSERMA_S(1994):	Wasserman, S.	 Social Network Analysis: Methods and Applications	*****	1994
+22		359.0000	KESSLER_M(1963)14:10	KESSLER, MM	 BIBLIOGRAPHIC COUPLING BETWEEN SCIENTIFIC PAPERS	AM DOC	1963
+23		355.0000	MERTON_R(1968)159:56	MERTON, RK	 MATTHEW EFFECT IN SCIENCE	*****	1968
+24		353.0000	FALAGAS_M(2008)22:338	Falagas, ME	 Comparison of PubMed, Scopus, Web of Science, and Google Scholar: strengths and weaknesses	*****	2008
+25		325.0000	BRADFORD_S(1934)137:85	Bradford, S.C.	 Sources of information on specific subjects 	*****	1934
+26		301.0000	VANRAAN_A(2006)67:491	Van Raan, AFJ	 Comparison of the Hirsch-index with standard bibliometric indicators and with peer judgment for 147 chemistry research groups	SCIENTOMETRICS	2006
+27		300.0000	NEWMAN_M(2001)98:404	Newman, MEJ	 The structure of scientific collaboration networks	*****	2001
+28		297.0000	HIRSCH_J(2007)104:19193	Hirsch, JE	 Does the h index have predictive power?	P NATL ACAD SCI USA	2007
+29		297.0000	MCCAIN_K(1990)41:433	MCCAIN, KW	 MAPPING AUTHORS IN INTELLECTUAL SPACE - A TECHNICAL OVERVIEW	*****	1990
+30		296.0000	BORGATTI_S(2002):	Borgatti, S. P.	 Ucinet 6 for Windows: Software for Social Network Analysis 	*****	2002
+31		292.0000	BARABASI_A(1999)286:509	Barabasi, AL	 Emergence of scaling in random networks	*****	1999
+32		284.0000	MEHO_L(2007)58:2105	Meho, LI	 Impact of data sources on citation counts and rankings of LIS faculty: Web of science versus scopus and google scholar	J AM SOC INF SCI TEC	2007
+33		277.0000	PRICE_D(1976)27:292	PRICE, DJD	 GENERAL THEORY OF BIBLIOMETRIC AND OTHER CUMULATIVE ADVANTAGE PROCESSES	J AM SOC INFORM SCI	1976
+34		276.0000	NEWMAN_M(2004)101:5200	Newman, MEJ	 Coauthorship networks and patterns of scientific collaboration	P NATL ACAD SCI USA	2004
+35		274.0000	FREEMAN_L(1979)1:215	FREEMAN, LC	 CENTRALITY IN SOCIAL NETWORKS CONCEPTUAL CLARIFICATION	*****	1979
+36		259.0000	BORNMANN_L(2008)64:45	Bornmann, L	 What do citation counts measure? A review of studies on citing behavior	J DOC	2008
+37		257.0000	ALONSO_S(2009)3:273	Alonso, S	 h-Index: A review focused in its variants, computation and standardization for different scientific fields	J INFORMETR	2009
+38		257.0000	NEWMAN_M(2005)46:323	Newman, MEJ	 Power laws, Pareto distributions and Zipf's law	CONTEMP PHYS	2005
+39		256.0000	WATTS_D(1998)393:440	Watts, DJ	 Collective dynamics of 'small-world' networks	*****	1998
+40		255.0000	SIMON_H(1955)42:425	SIMON, HA	 ON A CLASS OF SKEW DISTRIBUTION FUNCTIONS	*****	1955
+41		253.0000	EGGHE_L(1990):	Egghe, Leo 	 Introduction to Informetrics : quantitative methods in library, documentation and information science	*****	1990
+42		242.0000	RAMOS-RO_A(2004)25:981	Ramos-Rodriguez, AR	 Changes in the intellectual structure of strategic management research: A bibliometric study of the Strategic Management Journal, 1980-2000	STRATEGIC MANAGE J	2004
+43		241.0000	BORNER_K(2003)37:179	Borner, K	 Visualizing knowledge domains	ANNU REV INFORM SCI	2003
+44		241.0000	JIN_B(2007)52:855	Jin, BH	 The R- and AR-indices: Complementing the h-index	CHINESE SCI BULL	2007
+45		239.0000	KING_D(2004)430:311	King, DA	 The scientific impact of nations 	*****	2004
+46		239.0000	CRANE_D(1972):	Crane, Diana  	 Invisible Colleges: Diffusion of Knowledge in Scientific Communities	*****	1972
+47		230.0000	BRAUN_T(2006)69:169	Braun, T	 A Hirsch-type index for journals	SCIENTOMETRICS	2006
+48		227.0000	SMALL_H(1974)4:17	SMALL, H	 STRUCTURE OF SCIENTIFIC LITERATURES .1. IDENTIFYING AND GRAPHING SPECIALTIES	*****	1974
+49		226.0000	THELWALL_M(2013)8:0064841	Thelwall, M	 Do Altmetrics Work? Twitter and Ten Other Social Web Services	PLOS ONE	2013
+50		223.0000	MOED_H(1995)33:381	MOED, HF	 NEW BIBLIOMETRIC TOOLS FOR THE ASSESSMENT OF NATIONAL RESEARCH PERFORMANCE - DATABASE DESCRIPTION, OVERVIEW OF INDICATORS AND FIRST APPLICATIONS	SCIENTOMETRICS	1995
+```
+```
+==============================================================================
+1. Input Degree Partition of N3 (484667)
+==============================================================================
+Dimension: 484667
+The lowest value:     0
+The highest value: 2085
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0     12046    2.4854     12046    2.4854 SAID_H(2018)42:2507
+         1    393496   81.1889    405542   83.6744 ABDELAAL_A(2016)2:2015037
+         2     40958    8.4508    446500   92.1251 FLEISCHM_W(2016)68:153
+         3     13304    2.7450    459804   94.8701 CARLSON_J(2011)72:167
+         4      6473    1.3356    466277   96.2056 RATHI_V(2015)152:993
+         5      3904    0.8055    470181   97.0111 INTERNAT_C(2017):
+         6      2579    0.5321    472760   97.5433 MINISTRY_O(2017):
+         7      1845    0.3807    474605   97.9239 CAMPBELL_E(2007)356:1742
+         8      1415    0.2920    476020   98.2159 AUCKLAND_M(2012):
+         9      1145    0.2362    477165   98.4521 ZHOU_P(2014)99:695
+        10       855    0.1764    478020   98.6285 BEHRENS_H(2011)86:179
+```
+
+## Boundary network 
+`DC.clu`
+```
+==============================================================================
+2. C:\Mail.Ru Cloud\ANR HSE\ANR Projects\Scientometrics\Data\WoS2Pajek\DC.clu (484667)
+==============================================================================
+Dimension: 484667
+The lowest value:  0
+The highest value: 7
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0    461371   95.1934    461371   95.1934 ABDELAAL_A(2016)2:2015037
+         1     10582    2.1834    471953   97.3768 SAID_H(2018)42:2507
+         2      2039    0.4207    473992   97.7975 HIRSCH_J(2005)102:16569
+         3       894    0.1845    474886   97.9819 GUMPENBE_C(2012)33:174
+         4      8069    1.6649    482955   99.6468 AYAZ_S(2016)109:1511
+         5      1186    0.2447    484141   99.8915 CHENG_T(2013)52:1630
+         6       283    0.0584    484424   99.9499 VANECK_N(2009)60:1635
+         7       243    0.0501    484667  100.0000 HOU_J(2018)115:869
+ ----------------------------------------------------------------
+       Sum    484667  100.0000
+```
+Binarize partition   
+```
+==============================================================================
+3. Binarized C2 [1-*] (484667)
+==============================================================================
+Dimension: 484667
+The lowest value:  0
+The highest value: 1
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0    461371   95.1934    461371   95.1934 ABDELAAL_A(2016)2:2015037
+         1     23296    4.8066    484667  100.0000 CHENG_T(2013)52:1630
+ ----------------------------------------------------------------
+       Sum    484667  100.0000
+```
+`DC_bin.clu`     
+
+We want to take hits + works cited more than 3 times 
+Indegree partition:     
+Partition - Binarize Partition - [4-*]     
+```
+==============================================================================
+7. Binarized C1 [4-*] (484667)
+==============================================================================
+Dimension: 484667
+The lowest value:  0
+The highest value: 1
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0    459804   94.8701    459804   94.8701 ABDELAAL_A(2016)2:2015037
+         1     24863    5.1299    484667  100.0000 CHENG_T(2013)52:1630
+ ----------------------------------------------------------------
+       Sum    484667  100.0000
+```
+Partition DC
+Partition Indegree
+Partitions - Max
+```
+==============================================================================
+8. Max of C3 and C7 (484667)
+==============================================================================
+Dimension: 484667
+The lowest value:  0
+The highest value: 1
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0    442416   91.2825    442416   91.2825 ABDELAAL_A(2016)2:2015037
+         1     42251    8.7175    484667  100.0000 CHENG_T(2013)52:1630
+ ----------------------------------------------------------------
+       Sum    484667  100.0000
+```
+Intersection of 23296 (DC.clu) and 24863 (Indegree partition) is 42251    
+
+Operations - Network + Partition     
+Extract Subnetwork    
+`CiteB`
+```
+==============================================================================
+4. Cite_Bound (42251)
+==============================================================================
+Number of vertices (n): 42251
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                309844              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density1 [loops allowed]    = 0.00017357
+Density2 [no loops allowed] = 0.00017357
+Average Degree = 14.66682445
+```
+
+## SPC weights on network 
+
+   
