@@ -375,7 +375,7 @@ Main Paths - Global Search - Standart
 `Cite_Main path` + titles (saved)     
 
 ### Key Routes    
-Main Paths - Global Search - Key Routes [1-10] = 63 nodes (same) 
+Main Paths - Global Search - Key Routes [1-10] = 63 nodes (same)      
 Main Paths - Global Search - Key Routes [1-30] = 93 nodes 
 `Cite_Key routes` + titles (saved)     
 
