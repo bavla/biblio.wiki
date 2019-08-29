@@ -418,10 +418,10 @@ Extracted all and looked at them
 9 - A lot of Mumford   
 10 - 14 nodes, can look at the **titles**    
 11 - 23  nodes, can look at the **titles**     
-12 - 15 nodes, not ineteresting, a lot of cited   
-13 - not interesting, a lot of Eliazar 
-14 - a lot of Konur, not interesting 
-15 - not interesting
-16 - Svider, Eloy,... not ineteresting 
-17 - 200 nodes: too messy to draw, but we can extract the **titles** and compare with the MP and KR 
+12 - 15 nodes, not ineteresting, a lot of cited     
+13 - not interesting, a lot of Eliazar    
+14 - a lot of Konur, not interesting       
+15 - not interesting     
+16 - Svider, Eloy,... not ineteresting     
+17 - 200 nodes: too messy to draw, but we can extract the **titles** and compare with the MP and KR     
    
