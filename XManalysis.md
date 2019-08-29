@@ -293,4 +293,90 @@ Average Degree = 14.66682445
 
 ## SPC weights on network 
 
+Strong components    
+```
+==============================================================================
+11. Strong Components of N4 [>=2] (42251, comp.=15)
+==============================================================================
+Dimension: 42251
+The lowest value:   0
+The highest value: 15
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0     42218   99.9219     42218   99.9219 CHENG_T(2013)52:1630
+         1         3    0.0071     42221   99.9290 VELDEN_T(2017)111:1169
+         2         2    0.0047     42223   99.9337 ZHANG_Y(2016)105:179
+         3         2    0.0047     42225   99.9385 LANDSTRO_H(2012)41:1154
+         4         2    0.0047     42227   99.9432 PONCE_F(2010)112:223
+         5         2    0.0047     42229   99.9479 PACKER_A(2006)78:841
+         6         3    0.0071     42232   99.9550 HOLDEN_G(2005)41:1
+         7         2    0.0047     42234   99.9598 GARCIA-P_M(2009)81:779
+         8         2    0.0047     42236   99.9645 SCHUMMER_J(1997)39:125
+         9         2    0.0047     42238   99.9692 KONUR_O(2012)29:323
+        10         2    0.0047     42240   99.9740 SMITH_D(2009)61:194
+        11         2    0.0047     42242   99.9787 SCHAER_P(2013)38:282
+        12         3    0.0071     42245   99.9858 KONUR_O(2012)4:1603
+        13         2    0.0047     42247   99.9905 KONUR_O(2012)4:1935
+        14         2    0.0047     42249   99.9953 WORMELL_I(2000)48:237
+        15         2    0.0047     42251  100.0000 LI_X(2005)64:151
+ ----------------------------------------------------------------
+       Sum     42251  100.0000
+```
+`Cite_Strong comp` (saved) 
+
+Preprint transformation  
+```
+==============================================================================
+6. Preprint Transformation of N4 (42284)
+==============================================================================
+Number of vertices (n): 42284
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                309878              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density1 [loops allowed]    = 0.00017332
+Density2 [no loops allowed] = 0.00017332
+Average Degree = 14.65698609
+```
+Search path count    
+```
+==============================================================================
+7. Citation weights SPC [flow] of N6 (42284)
+==============================================================================
+Number of vertices (n): 42284
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1              0              0
+Number of lines with value#1         309878              0
+----------------------------------------------------------
+Total number of lines                309878              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+Density1 [loops allowed]    = 0.00017332
+Density2 [no loops allowed] = 0.00017332
+Average Degree = 14.65698609
+```
+`Cite_SPC weights` (saved) 
+
+### Main path    
+Main Paths - Global Search - Standart 
+63 nodes      
+`Cite_Main path` + titles (saved)     
+
+### Key Routes    
+Main Paths - Global Search - Key Routes [1-10] = 63 nodes (same) 
+Main Paths - Global Search - Key Routes [1-30] = 93 nodes 
+`Cite_Key routes` + titles (saved)     
+
    
