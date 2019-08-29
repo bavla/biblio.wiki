@@ -379,4 +379,49 @@ Main Paths - Global Search - Key Routes [1-10] = 63 nodes (same)
 Main Paths - Global Search - Key Routes [1-30] = 93 nodes 
 `Cite_Key routes` + titles (saved)     
 
+### Islands  
+
+Islands - Generate networks with islands    
+Islands - Line weights [10, 200]    
+
+```
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0     41735   98.7016     41735   98.7016         1
+         1        11    0.0260     41746   98.7277     37442
+         2        13    0.0307     41759   98.7584     42067
+         3        14    0.0331     41773   98.7915     41525
+         4        16    0.0378     41789   98.8293     41552
+         5        95    0.2247     41884   99.0540     20751
+         6        11    0.0260     41895   99.0800     35972
+         7        20    0.0473     41915   99.1273     21143
+         8        43    0.1017     41958   99.2290     37854
+         9        30    0.0709     41988   99.3000     31210
+        10        14    0.0331     42002   99.3331     35939
+        11        23    0.0544     42025   99.3875     36061
+        12        15    0.0355     42040   99.4229      3908
+        13        10    0.0236     42050   99.4466     35637
+        14        11    0.0260     42061   99.4726      1713
+        15        12    0.0284     42073   99.5010      4355
+        16        11    0.0260     42084   99.5270      1776
+        17       200    0.4730     42284  100.0000         5
+ ----------------------------------------------------------------
+       Sum     42284  100.0000
+```
+Extracted all and looked at them     
+1, 2, 3 - Works citing 1 work (in each island - separate) of Bradford     
+4 - more interesting structure for 16 nodes - **titles**     
+5 - 95 nodes, can extract the **titles**     
+6 - also 2 works of Bradford, but also others    
+7 - works of Caraveo citing himself and others    
+8 - Zhang, Zhao, Song - Corean group (43 nodes)    
+9 - A lot of Mumford   
+10 - 14 nodes, can look at the **titles**    
+11 - 23  nodes, can look at the **titles**     
+12 - 15 nodes, not ineteresting, a lot of cited   
+13 - not interesting, a lot of Eliazar 
+14 - a lot of Konur, not interesting 
+15 - not interesting
+16 - Svider, Eloy,... not ineteresting 
+17 - 200 nodes: too messy to draw, but we can extract the **titles** and compare with the MP and KR 
    
