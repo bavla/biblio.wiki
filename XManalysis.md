@@ -1,2 +1,2 @@
 [[Citations|Cite]]     
-[[WA|WA]]     
+[[Redcuded networks|Reduced]]     
