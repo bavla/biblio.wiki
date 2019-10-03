@@ -45,3 +45,6 @@ Achieved convergence tolerance: 2.132e-07
 > log(2)/log(1.090)
 [1] 8.043232
 ```
+
+The distribution from 1950 till 2013 fits the exponential model $c \cdot a^{year−1950)$, where a = 1.090, and c = 6.094.
+The obtained values show that the number of works doubles every 8 years (log(2)∕ log(1.090) = 8.043232).
