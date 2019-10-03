@@ -29,7 +29,7 @@ lines(Y,predict(model,list(x=Y-1950)),col="red",lw=2)
 
 ![Hits per year distribution](https://github.com/bavla/biblio/blob/master/xmetrics/pics/hitsYear.png)
 
-![Hits per year distribution](https://github.com/bavla/biblio/blob/master/xmetrics/pics/hitsYear.pdf)
+https://github.com/bavla/biblio/blob/master/xmetrics/pics/hitsYear.pdf
 
 ```
 > model
