@@ -27,6 +27,8 @@ model <- nls(F~c*a^(Y-1950),start=list(c=5,a=1.2))
 lines(Y,predict(model,list(x=Y-1950)),col="red",lw=2)
 ```
 
+![Hits per year distribution](https://github.com/bavla/biblio/blob/master/xmetrics/pics/hitsYear.png)
+
 
 ```
 > model
