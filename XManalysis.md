@@ -1,2 +1,3 @@
 [[Citations|Cite]]     
-[[Redcuded networks|Reduced]]     
+[[Reduced networks|Reduced]]     
+[[Journals|Journals]]     
