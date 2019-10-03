@@ -2,7 +2,6 @@
 
 ```
 setwd("C:/Users/batagelj/Documents/papers/2019/SNA/X/nets")
-# setwd("C:/Users/batagelj/Documents/papers/2019/Moskva/summer/data/Xmetrics")
 year <- read.csv("year.clu",header=FALSE,skip=2,colClasses = "character")$V1
 y <- as.integer(year) 
 f <- table(y)
@@ -12,7 +11,6 @@ F <- as.vector(ff)
 plot(yy,F,pch=16,xlab="year",ylab="freq")
 dump(c("ff"),"allYear.R")
 DC <- read.csv("DC_bin.clu",header=FALSE,skip=2,colClasses="integer")$V1
-# DC <- read.csv("DC.clu",header=FALSE,skip=2,colClasses="integer")$V1
 table(DC)
 
 yr <- y[DC==1]
