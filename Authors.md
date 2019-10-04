@@ -85,13 +85,11 @@ Transpose - select as 1st netw
 Normalize (by norm2.mcr) -- Select it as 2nd netw      
 Networks - Multiply Networks -> Cn      
 
-
-
-Collaborativeness index
+## Collaborativeness index
 move the diagonal of Cn to a vector (get loops) = total contribution (in sense of fractional approach)
 
-self-sufficiency [v] = total [v] (total contribution) / indegree [v] (author`s N of works) I had a code, rewrote it:
-
+self-sufficiency [v] = total [v] (total contribution) / indegree [v] (author`s N of works)     
+```
 select the WAr Simpl
 Network/Create Vector/Centrality/Degree/Input
 Network/2-Mode Network/Partition into 2 Modes
@@ -103,21 +101,26 @@ File/Vector/Change Label [author's total N of works]
 Vectors/Divide (First/Second)
 File/Vector/Change Label [self-sufficiency]
 collaborativeness = 1 - self-sufficiency
-
+```
+```
 select the Collaboration Cn network
 Vector/Create Constant Vector 
-   Constant [1.0000] vector (93011) - по 1.0000 
+   Constant [1.0000] vector (33919) - по 1.0000 
 select the self-sufficiency vector as Second
 Vectors/Subtract (First-Second) (1 - self-suff. = collaborativeness]
 File/Vector/Change Label [collaborativeness]
+```
 Ordering
 
 Order by Total contribution:
+```
 select the Total (self) contribution vector
 Vector/Make Permutation - те, у кого больше, оказались с самыми высокими значениями permutation, поэтому: 
 Permutation/Mirror Permutation - сделали их на первых местах 
 Operations/Network+Permutation/Reorder Network - по этому permutation изменили порядок сети 
 File/Network/Change Label: Reordered Collaboration 2 [Cn]]
+...
+select Vector Total contribution      
 Operations/Vector+Permutation/Reorder Vector - изменили порядок вектора self-contribution 
 File/Vector/Change Label [Ordered self-contribution]
 ...
