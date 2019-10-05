@@ -82,3 +82,6 @@ plot(rownames(df),s,xlab="year",ylab="numAuth",main="Number of authors",type="n"
 for (k in 1:10) points(rownames(df),df[,k],col=b[k],type="l")
 for (k in 1:10) text(1978+3*k,df[3*k,k],as.character(k-1),cex=0.7)
 ```
+![Number of authors (percentages)](https://github.com/bavla/biblio/blob/master/xmetrics/pics/NA2.png)
+
+https://github.com/bavla/biblio/blob/master/xmetrics/pics/NA2.pdf
