@@ -1,6 +1,92 @@
 # Main journals
 `WJ`     
-Remove - multiple lines - single line     
+```
+==============================================================================
+Info on 2-Mode Network 4. C:\Mail.Ru Cloud\ANR HSE\ANR Projects\Scientometrics\Data\WoS2Pajek\WJ.net [2-Mode] (526300)
+==============================================================================
+Number of vertices (n): 526300
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                498394              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines              12856              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=484667, Cols=41633
+Density [2-Mode] = 0.00002470
+Average Degree = 1.89395402
+```
+Remove - multiple lines - single line  
+```
+==============================================================================
+Info on 2-Mode Network 10. Simplification (Single Line) of N4 (526300)
+==============================================================================
+Number of vertices (n): 526300
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                485538              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=484667, Cols=41633
+Density [2-Mode] = 0.00002406
+Average Degree = 1.84509975
+```   
+Indegree partition (Partition into 2 modes - Extract 2 from 1)         
+```
+==============================================================================
+39. Extracting from C37 vertices determined by C38 [2] (41633)
+==============================================================================
+Dimension: 41633
+The lowest value:       1
+The highest value: 152762
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         1     22616   54.3223     22616   54.3223 J ORTHOP
+         2      5429   13.0401     28045   67.3624 GERIATR ORTHOP SURG
+         3      2545    6.1129     30590   73.4754 ARTHROSC TEC
+         4      1673    4.0184     32263   77.4938 CAN J AGING
+         5      1144    2.7478     33407   80.2416 INT J QUAL METH
+         6       912    2.1906     34319   82.4322 ACM T COMPUT-HUM INT
+         7       709    1.7030     35028   84.1352 QUAL REP
+         8       605    1.4532     35633   85.5884 BIOMED DIGIT LIBR
+         9       497    1.1938     36130   86.7821 IEEE T NEUR NET LEAR
+        10       411    0.9872     36541   87.7693 J INFORM LITERACY
+        11       368    0.8839     36909   88.6532 JAMA SURG
+        12       299    0.7182     37208   89.3714 J NURS REGUL
+        13       270    0.6485     37478   90.0199 J APPL DEV PSYCHOL
+        14       220    0.5284     37698   90.5484 REV BRASIL MARK
+        15       223    0.5356     37921   91.0840 PROC R SOC SER B-BIO
+        16       183    0.4396     38104   91.5236 COLL UNDERGRAD LIBR
+        17       180    0.4323     38284   91.9559 ANGLE ORTHOD
+        18       185    0.4444     38469   92.4003 WORLDV EVID-BASED NU
+        19       132    0.3171     38601   92.7173 REGEN MED
+        20       140    0.3363     38741   93.0536 J BUS FINANC LIBR
+        21       117    0.2810     38858   93.3346 ARCH IMMUNOL THER EX
+        22        98    0.2354     38956   93.5700 AUST ACAD RES LIBR
+        23        94    0.2258     39050   93.7958 J CLIN NEUROSCI
+        24       116    0.2786     39166   94.0744 DENT TRAUMATOL
+        25        86    0.2066     39252   94.2810 TER PSICOL
+        26        88    0.2114     39340   94.4923 NURS HEALTH SCI
+        27        82    0.1970     39422   94.6893 ETHICS SCI ENV POLIT
+        28        68    0.1633     39490   94.8526 COLL RES LIB NEWS
+        29        61    0.1465     39551   94.9992 PHARMACOTHERAPY
+        30        68    0.1633     39619   95.1625 AM J HEALTH-SYST PH
+        31        60    0.1441     39679   95.3066 PAIN PHYSICIAN
+        32        63    0.1513     39742   95.4579 ECON DEV Q
+        33        61    0.1465     39803   95.6044 J NURS SCHOLARSHIP
+        34        52    0.1249     39855   95.7293 CAMBRIDGE J ECON
+        35        52    0.1249     39907   95.8543 J HIGH EDUC POLICY M
+        36        56    0.1345     39963   95.9888 J PLAST RECONSTR AES
+```
 Indegree + 50     
 ```
 ==============================================================================
@@ -70,6 +156,47 @@ Sum (all values):                    485538.0000
 
 `WJr`      
 Remove - multiple lines - single line     
+```
+==============================================================================
+Info on 2-Mode Network 11. Simplification (Single Line) of N6 (29412)
+==============================================================================
+Number of vertices (n): 29412
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                 24167              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=23296, Cols=6116
+Density [2-Mode] = 0.00016962
+Average Degree = 1.64334285
+```
+Indegree partition (2-mode partition - Extract) 
+```
+==============================================================================
+44. Extracting from C41 vertices determined by C42 [2] (6116)
+==============================================================================
+Dimension: 6116
+The lowest value:     1
+The highest value: 2576
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         1      3474   56.8018      3474   56.8018 AM J SPORT MED
+         2      1092   17.8548      4566   74.6566 J PLAST RECONSTR AES
+         3       502    8.2080      5068   82.8646 J HAND SURG-AM
+         4       276    4.5128      5344   87.3774 RHEUMATOLOGY
+         5       161    2.6324      5505   90.0098 INT ORTHOP
+         6       127    2.0765      5632   92.0863 ANN SURG
+         7        86    1.4061      5718   93.4925 AM J PREV MED
+         8        59    0.9647      5777   94.4572 J SURG RES
+         9        54    0.8829      5831   95.3401 J DENT RES
+```
 Indegree + 50    
 ```
 ==============================================================================
