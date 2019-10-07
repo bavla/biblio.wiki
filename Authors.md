@@ -126,9 +126,36 @@ Frequency distribution of cluster values:
  ----------------------------------------------------------------
        Sum     23296  100.0000
 ```
-
-
-
+Extreme cases: 
+```
+        20         5    0.0215     23281   99.9356 COCOZZA_S(2016)58:1233
+        21         1    0.0043     23282   99.9399 AGARWAL_A(2016)18:296
+        22         2    0.0086     23284   99.9485 HODGES_B(2019)41:249
+        23         1    0.0043     23285   99.9528 ALTVATER_N(2005)63:463
+        24         2    0.0086     23287   99.9614 AGUILAR_F(2017)15:4784
+        26         1    0.0043     23288   99.9657 TRAN_B(2018)15:ijerph15071456
+        30         1    0.0043     23289   99.9700 LENEINDR_N(2007)795:47
+        32         1    0.0043     23290   99.9742 ROBINSON_O(2018)126:EHP2862
+        34         2    0.0086     23292   99.9828 LONGO_G(2009)19:1
+        37         3    0.0129     23295   99.9957 YEUNG_A(2018)36:345
+        50         1    0.0043     23296  100.0000 YEUNG_A(2019)37:103
+```
+```
+COCOZZA_S(2016)58:1233	293582	Cocozza, S  Is advanced neuroimaging for neuroradiologists? A systematic review of the scientific literature of the last decade NEURORADIOLOGY	2016
+* AGARWAL_A(2016)18:296	359944	Agarwal, A	 Bibliometrics: tracking research impact by selecting the appropriate metrics	ASIAN J ANDROL	2016
+HODGES_B(2019)41:249	1083064	Hodges, B	 Assessment of professionalism: From where have we come - to where are we going? An update from the Ottawa Consensus Group on the assessment of professionalism	MED TEACH	2019
+* ALTVATER_N(2005)63:463	1558717	Altvater-Mackensen, N	 Science and technology in the region: The output of regional science and technology, its strengths and its leading institutions	SCIENTOMETRICS	2005
+AGUILAR_F(2017)15:4784	1854276	Aguilar, F	 Statement on the validity of the conclusions of a mouse carcinogenicity study on sucralose (E 955) performed by the Ramazzini Institute	EFSA J	2017
+TRAN_B(2018)15:ijerph15071456	42728	Tran, BX	 A Bibliometric Analysis of the Global Research Trend in Child Maltreatment	INT J ENV RES PUB HE	2018
+LENEINDR_N(2007)795:47	2078326	Le Neindre, N	 Yield scaling, size hierarchy and fluctuations of observables in fragmentation of excited heavy nuclei	NUCL PHYS A	2007
+ROBINSON_O(2018)126:EHP2862	1817269	Robinson, O	 The Urban Exposome during Pregnancy and Its Socioeconomic Determinants	ENVIRON HEALTH PERSP	2018
+*LONGO_G(2009)19:1	853253	Longo, G	 Editors' note: bibliometrics and the curators of orthodoxy	MATH STRUCT COMP SCI	2009
+YEUNG_A(2018)36:345	115780	Yeung, AWK	 Dietary natural products and their potential to influence health and disease including animal model studies	ANIM SCI PAP REP	2018
+YEUNG_A(2019)37:103	1110894	Yeung, AWK	 Resveratrol, a popular dietary supplement for human and animal health: Quantitative research literature analysis - a review	ANIM SCI PAP REP	2019
+```
+https://www.ncbi.nlm.nih.gov/pubmed/26806079
+https://link.springer.com/article/10.1007/s11192-005-0225-z
+https://www.researchgate.net/publication/279798888_Editors'_note_bibliometrics_and_the_curators_of_orthodoxy
 
 ## Second collaboration network - collaborativeness 
 
