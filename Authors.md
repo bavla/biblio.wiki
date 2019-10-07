@@ -153,9 +153,9 @@ ROBINSON_O(2018)126:EHP2862	1817269	Robinson, O	 The Urban Exposome during Pregn
 YEUNG_A(2018)36:345	115780	Yeung, AWK	 Dietary natural products and their potential to influence health and disease including animal model studies	ANIM SCI PAP REP	2018
 YEUNG_A(2019)37:103	1110894	Yeung, AWK	 Resveratrol, a popular dietary supplement for human and animal health: Quantitative research literature analysis - a review	ANIM SCI PAP REP	2019
 ```
-https://www.ncbi.nlm.nih.gov/pubmed/26806079
-https://link.springer.com/article/10.1007/s11192-005-0225-z
-https://www.researchgate.net/publication/279798888_Editors'_note_bibliometrics_and_the_curators_of_orthodoxy
+https://www.ncbi.nlm.nih.gov/pubmed/26806079     
+https://link.springer.com/article/10.1007/s11192-005-0225-z      
+https://www.researchgate.net/publication/279798888_Editors'_note_bibliometrics_and_the_curators_of_orthodoxy      
 
 ## Second collaboration network - collaborativeness 
 
