@@ -85,3 +85,13 @@ for (k in 1:10) text(1978+3*k,df[3*k,k],as.character(k-1),cex=0.7)
 ![Number of authors (percentages)](https://github.com/bavla/biblio/blob/master/xmetrics/pics/NA2.png)
 
 https://github.com/bavla/biblio/blob/master/xmetrics/pics/NA2.pdf
+
+## Dataframe
+
+https://raw.githubusercontent.com/bavla/biblio/master/xmetrics/analysis/NumAuth.Rdata
+
+```
+> df <- dget(file='NumAuth.Rdata')
+> df
+```
+
