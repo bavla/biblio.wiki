@@ -423,5 +423,85 @@ Extracted all and looked at them
 14 - a lot of Konur, not interesting       
 15 - not interesting     
 16 - Svider, Eloy,... not ineteresting     
-17 - 200 nodes: too messy to draw, but we can extract the **titles** and compare with the MP and KR     
+17 - 200 nodes: too messy to draw, but we can extract the **titles** and compare with the MP and KR    
+
+## Numbers for different sources in the Final table 
+```
+jasist	42
+j informetr	33
+scientometrics	29
+j doc	15
+j inform sci	10
+annu rev inform sci	7
+inform process manag	7
+soc stud sci	6
+libr trends	5
+aslib j inform manag	4
+book	4
+czech j phys	3
+online inform rev	3
+prof inform	3
+asist mon ser	2
+biometrika	2
+embo rep	2
+front neurosci-switz	2
+libr quart	2
+libri	2
+pro int conf sci inf	2
+am sociol rev	1
+anim sci pap rep	1
+chinese sci bull	1
+communication theory	1
+curr contents	1
+decis support syst	1
+econ j	1
+econometrica	1
+eur j org chem	1
+front hum neurosci	1
+front mol neurosci	1
+front pharmacol	1
+harvard rev psychiat	1
+j data info sci	1
+libr inform sci res	1
+manage sci	1
+math comput model	1
+mis quart	1
+molecules	1
+nature	1
+oper res quart	1
+p am soc inform sci	1
+p natl acad sci usa	1
+peerj comput sci	1
+plos one	1
+res evaluat	1
+science	1
+soc indic res	1
+soc sci inform	1
+sum 214 
+```
+%
+```
+jasist	19,6
+j informetr	15,4
+scientometrics	13,6
+j doc	7,0
+j inform sci	4,7
+annu rev inform sci	3,3
+inform process manag	3,3
+soc stud sci	2,8
+libr trends	2,3
+aslib j inform manag	1,9
+book	1,9
+czech j phys	1,4
+online inform rev	1,4
+prof inform	1,4
+asist mon ser	0,9
+biometrika	0,9
+embo rep	0,9
+front neurosci-switz	0,9
+libr quart	0,9
+libri	0,9
+pro int conf sci inf	0,9
+other j 	13,6
+```
    
