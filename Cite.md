@@ -427,11 +427,11 @@ Extracted all and looked at them
 
 ## Numbers for different sources in the Final table 
 ```
-jasist	42
+j am soc inform sci	39
 j informetr	33
 scientometrics	29
-j doc	15
 j inform sci	10
+j doc	15
 annu rev inform sci	7
 inform process manag	7
 soc stud sci	6
@@ -472,24 +472,26 @@ oper res quart	1
 p am soc inform sci	1
 p natl acad sci usa	1
 peerj comput sci	1
+phil trans r soc b 	1
 plos one	1
 res evaluat	1
 science	1
 soc indic res	1
 soc sci inform	1
-sum 214 
+
+sum 212 
 ```
 %
 ```
-jasist	19,6
-j informetr	15,4
-scientometrics	13,6
-j doc	7,0
+j informetr	15,6
+scientometrics	13,7
+j am soc inform sci	18,4
 j inform sci	4,7
+j doc	7,1
 annu rev inform sci	3,3
 inform process manag	3,3
 soc stud sci	2,8
-libr trends	2,3
+libr trends	2,4
 aslib j inform manag	1,9
 book	1,9
 czech j phys	1,4
@@ -502,6 +504,6 @@ front neurosci-switz	0,9
 libr quart	0,9
 libri	0,9
 pro int conf sci inf	0,9
-other j 	13,6
+other	14,2 (30)
 ```
    
