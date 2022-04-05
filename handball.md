@@ -2,6 +2,7 @@
 
 We searched with a query "handball" in WoS and Scopus.
 
+## Scopus to WoS
 ```
 MacDougall, J.D., Ward, G.R., Sale, D.G., Biochemical adaptation of human skeletal muscle to heavy resistance training and immobilization (1977) J. Appl. Physiol., 43, pp. 700-703; 
 Mikkelsen, F., Olesen, M.N., (1976) Handbold 82–8884, , (Traening af skudstyrken). Stockholm: Trygg-Hansa; 
@@ -21,7 +22,9 @@ Viru, A., Plasma hormones and physical exercise (1992) International Journal of 
 Guillet, E., Sarrazin, P., (1999) Using survival analysis to determine the moments and the rates of dropout in sport: The example of the female handball, , Unpublished manuscript, University of Grenoble 1, France. (In French.);
 Sarrazin, P., Vallerand, R., Guillet, E., Pelletier, L., Cury, F., Motivation and dropout in female handballers: A 21-month prospective study Eur J Soc Psychol., , in press;
 ```
-
+Observing the selected references we guess the following patterns:
+  - articles/papers: **AU**s **TI** (**PY**) **J9**, **VL** (**IS**), pp. **BP**-**EP**;
+  - books, theses, reports, etc. **AU**s (**PY**)  **TI**, , publisher
 ```
 ```
 
