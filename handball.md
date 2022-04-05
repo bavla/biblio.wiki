@@ -2,7 +2,7 @@
 
 We searched with a query "handball" in WoS and Scopus.
 
-´´´
+```
 MacDougall, J.D., Ward, G.R., Sale, D.G., Biochemical adaptation of human skeletal muscle to heavy resistance training and immobilization (1977) J. Appl. Physiol., 43, pp. 700-703; 
 Mikkelsen, F., Olesen, M.N., (1976) Handbold 82–8884, , (Traening af skudstyrken). Stockholm: Trygg-Hansa; 
 Conover, W.J., (1980) Practical Nonparametric Statistics. 2nd Edn., , New York: John Wiley and Sons;
@@ -20,5 +20,10 @@ Vogt, L., Bernhardt, M., Döring, K., Pfeifer, K., Banzer, W., Inline-Skating in
 Viru, A., Plasma hormones and physical exercise (1992) International Journal of Sports Medicine, 13 (3), pp. 201-209;
 Guillet, E., Sarrazin, P., (1999) Using survival analysis to determine the moments and the rates of dropout in sport: The example of the female handball, , Unpublished manuscript, University of Grenoble 1, France. (In French.);
 Sarrazin, P., Vallerand, R., Guillet, E., Pelletier, L., Cury, F., Motivation and dropout in female handballers: A 21-month prospective study Eur J Soc Psychol., , in press;
+```
 
-´´´
+```
+```
+
+```
+```
