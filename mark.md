@@ -8,7 +8,7 @@ The highest value: 252
 
 Frequency distribution of cluster values:
 
-///
+```
 
    Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
  ----------------------------------------------------------------
@@ -110,4 +110,4 @@ Frequency distribution of cluster values:
        231         1    0.0011     87782   99.9989 GOROSTIA_E(2005)26:225
        252         1    0.0011     87783  100.0000 OLSEN_O(2004)32:1002
 
-///
+```
