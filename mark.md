@@ -326,3 +326,20 @@ str 75 - teorija SPC uteži
 Izračun SPC uteži: 
 * Network/Acyclic Networks/Create Weighted Network/Traversal Weights/Normalization of Weights/Normalize-Flow[ON]
 * Network/Acyclic Networks/Create Weighted Network/Traversal Weights/Search Path Count (SPC)
+
+Izračun glavne poti:
+* Network/Acyclic Networks/Create(Sub)Network/Main Paths/Global Search/standard
+* Macro/Play -> izberem macro LAYERS
+
+Izračun kritične poti:
+* Network/Acyclic Networks/Create(Sub)Network/CPM
+* Macro/Play -> izberem macro LAYERS
+
+Otoki (str.54)
+* Network/Create Partition/Islands/Generate
+* Network/Create Partition/Islands/Line weight
+
+* za izpise podatkov o vozliščih poomrežij - https://github.com/bavla/biblio/blob/master/code/description.R
+* leta člankov - https://github.com/bavla/SocNet/wiki/Pyear
+* povežem članke z imeni in poiščem članke iz main patha
+
