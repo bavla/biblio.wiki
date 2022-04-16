@@ -320,3 +320,9 @@ Highest values:
 --------------------------------------------------------
 Sum (all values):                    138545.0000
 ```
+
+str 75 - teorija SPC uteži
+
+Izračun SPC uteži: 
+* Network/Acyclic Networks/Create Weighted Network/Traversal Weights/Normalization of Weights/Normalize-Flow[ON]
+* Network/Acyclic Networks/Create Weighted Network/Traversal Weights/Search Path Count (SPC)
