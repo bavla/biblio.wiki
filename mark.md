@@ -343,3 +343,79 @@ Otoki (str.54)
 * leta člankov - https://github.com/bavla/SocNet/wiki/Pyear
 * povežem članke z imeni in poiščem članke iz main patha
 
+Dela in avtorji
+* za vsa dela izračunat izhodne stopnje in izračunat največje
+* vector output degree
+
+Extract omrežja
+* pogledam v vektorju katere želim izločiti
+* operations/network + partition
+* partition/copy to vector - prekoira števila za velikosti vozlišč
+* draw/netwrok + first vector
+
+20 z največ citati
+ Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1     40310                    104.0000   ZAREMSKI_J(2019)54:1030
+         2      9021                     47.0000   RENSTROM_P(2008)42:394
+         3     18372                     45.0000   DUMITRIU_D(2013):211
+         4      8916                     33.0000   GRIFFIN_L(2006)34:1512
+         5     58319                     32.0000   DIAS_E(2021)59:1294
+         6     41686                     31.0000   HORNSTRU_T(2019)119:561
+         7      6702                     29.0000   JUNGE_A(2006)34:565
+         8      2812                     29.0000   ALVAREZ_R(2000)82:117
+         9     38131                     29.0000   HERMASSI_S(2018)58:778
+        10     20933                     28.0000   CHATZINI_A(2014)28:1981
+        11     17883                     28.0000   ENGEBRET_L(2013)47:407
+        12     47787                     27.0000   KOLBERG_K(2020)59:369
+        13     46333                     27.0000   HORNSTRU_T(2020)30:281
+        14     21690                     27.0000   GABRIELL_L(2014)114:1143
+        15     37777                     27.0000   HORNSTRU_T(2018)7:139
+        16     57070                     26.0000   YABE_Y(2021)46:1154
+        17     46311                     26.0000   STEFFEN_K(2020)54:168
+        18     45733                     26.0000   UPHAM_K(2020)17:230
+        19     33563                     26.0000   DURMIC_T(2017)243:311
+        20     32401                     25.0000   FIESELER_G(2017)57:985
+
+Avtorji z največjim številom del
+*računamo input degreeje v 2-mode networku
+
+ Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1     87841                    360.0000   ANON_
+         2     87843                    357.0000   ANON
+         3     96220                    250.0000   HERMASSI_S
+         4     88916                    237.0000   BAHR_R
+         5     88935                    232.0000   MYKLEBUS_G
+         6     94924                    199.0000   BUCHHEIT_M
+         7     94384                    190.0000   GÃcÂ³MEZ_M
+         8     93767                    188.0000   MYER_G
+         9     90215                    185.0000   GABBETT_T
+        10     88274                    178.0000   ENGEBRET_L
+        11     89349                    175.0000   HEWETT_T
+        12     95973                    164.0000   ANGUERA_M
+        13     93910                    164.0000   BAKER_J
+        14     93327                    163.0000   DAVIDS_K
+        15     89187                    152.0000   WILLIAMS_A
+        16     90772                    149.0000   VULETA_D
+        17     94633                    148.0000   WAGNER_H
+        18     90127                    148.0000   MALINA_R
+        19    151982                    148.0000   UNKNOWN
+        20     89171                    147.0000   SHEPHARD_R
+
+
+Sodelovanje med avtorji (soavtorstvo)
+*transponiram 2-mode
+*da se izognemo avtorstvu s samim s sabo, izločimo loope - iščemo strogo soavtorstvo
+*povezavni prerez, ločiš na določenem pragu 
+**npr. pri nas pri 35 - create new network/transform/remove/lines with value/lower than (poljubno število)
+**odstranimo izolirne točke, torej tiste s stopnjami 0 - network/create partition/degree/all -> operations/extract/netowrk+partition
+**narišemo barvne  komponente - netwprk/partition components/weak
+
+Sooavtorstvo S-sredice
+*ustvarimo s-sredico - network/create vector/generalized core/core
+*naredimo vozliščni prerez pri pragu 140 (iščemo vrednosti od 143 dalje) - vektor predelam v partition vector/make partition/by intervals/vstavim 140 oz. vrednosti, katero želim
+*prava skupina je skupina 2 - operations/network+partition/extract/skupina 2
+
+
+
