@@ -321,21 +321,20 @@ Highest values:
 Sum (all values):                    138545.0000
 ```
 
-str 75 - teorija SPC uteži
-
-Izračun SPC uteži: 
+### Izračun SPC uteži: 
+* str 75 - teorija SPC uteži
 * Network/Acyclic Networks/Create Weighted Network/Traversal Weights/Normalization of Weights/Normalize-Flow[ON]
 * Network/Acyclic Networks/Create Weighted Network/Traversal Weights/Search Path Count (SPC)
 
-Izračun glavne poti:
+### Izračun glavne poti:
 * Network/Acyclic Networks/Create(Sub)Network/Main Paths/Global Search/standard
 * Macro/Play -> izberem macro LAYERS
 
-Izračun kritične poti:
+### Izračun kritične poti:
 * Network/Acyclic Networks/Create(Sub)Network/CPM
 * Macro/Play -> izberem macro LAYERS
 
-Otoki (str.54)
+### Otoki (str.54)
 * Network/Create Partition/Islands/Generate
 * Network/Create Partition/Islands/Line weight
 
@@ -343,17 +342,18 @@ Otoki (str.54)
 * leta člankov - https://github.com/bavla/SocNet/wiki/Pyear
 * povežem članke z imeni in poiščem članke iz main patha
 
-Dela in avtorji
+### Dela in avtorji
 * za vsa dela izračunat izhodne stopnje in izračunat največje
 * vector output degree
 
-Extract omrežja
+### Extract omrežja
 * pogledam v vektorju katere želim izločiti
 * operations/network + partition
 * partition/copy to vector - prekoira števila za velikosti vozlišč
 * draw/netwrok + first vector
 
-20 z največ citati
+### 20 z največ citati
+```
  Rank    Vertex                       Value   Id
 --------------------------------------------------------
          1     40310                    104.0000   ZAREMSKI_J(2019)54:1030
@@ -376,9 +376,11 @@ Extract omrežja
         18     45733                     26.0000   UPHAM_K(2020)17:230
         19     33563                     26.0000   DURMIC_T(2017)243:311
         20     32401                     25.0000   FIESELER_G(2017)57:985
+```
 
-Avtorji z največjim številom del
+### 20 avtorjev z največjim številom del
 * računamo input degreeje v 2-mode networku
+```
 
  Rank    Vertex                       Value   Id
 --------------------------------------------------------
@@ -402,9 +404,9 @@ Avtorji z največjim številom del
         18     90127                    148.0000   MALINA_R
         19    151982                    148.0000   UNKNOWN
         20     89171                    147.0000   SHEPHARD_R
+```
 
-
-### Sodelovanje med avtorji (soavtorstvo) ###
+### Sodelovanje med avtorji (soavtorstvo)
 * transponiram 2-mode
 * da se izognemo avtorstvu s samim s sabo, izločimo loope - iščemo strogo soavtorstvo
 * povezavni prerez, ločiš na določenem pragu 
