@@ -338,21 +338,22 @@ Sum (all values):                    138545.0000
 * Network/Create Partition/Islands/Generate
 * Network/Create Partition/Islands/Line weight
 
-* za izpise podatkov o vozliščih poomrežij - https://github.com/bavla/biblio/blob/master/code/description.R
+* za izpise podatkov o vozliščih podomrežij - https://github.com/bavla/biblio/blob/master/code/description.R
 * leta člankov - https://github.com/bavla/SocNet/wiki/Pyear
-* povežem članke z imeni in poiščem članke iz main patha
+* povežem članke z imeni in poiščem članke iz main patha, ko dela description.R
 
 ### Dela in avtorji
 * za vsa dela izračunat izhodne stopnje in izračunat največje
 * vector output degree
 
-### Extract omrežja
+### Extract omrežja - navodila
 * pogledam v vektorju katere želim izločiti
 * operations/network + partition
-* partition/copy to vector - prekoira števila za velikosti vozlišč
+* partition/copy to vector - prekopira števila za velikosti vozlišč
 * draw/netwrok + first vector
 
 ### 20 z največ citati
+* Izračunamo output degreeje (izhodne stopnje) v 2-mode networku
 ```
  Rank    Vertex                       Value   Id
 --------------------------------------------------------
@@ -377,9 +378,13 @@ Sum (all values):                    138545.0000
         19     33563                     26.0000   DURMIC_T(2017)243:311
         20     32401                     25.0000   FIESELER_G(2017)57:985
 ```
+### Slika - 39 ljudi, ki je citiralo največ ostalih člankov
+![image](https://user-images.githubusercontent.com/88282373/165858310-4c457a1d-f704-42b3-b1be-28c8b78c35f7.png)
+
+
 
 ### 20 avtorjev z največjim številom del
-* računamo input degreeje v 2-mode networku
+* računamo input degreeje (vhodne stopnje) v 2-mode networku
 ```
 
  Rank    Vertex                       Value   Id
