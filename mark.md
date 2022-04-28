@@ -408,9 +408,9 @@ Avtorji z največjim številom del
 * transponiram 2-mode
 * da se izognemo avtorstvu s samim s sabo, izločimo loope - iščemo strogo soavtorstvo
 * povezavni prerez, ločiš na določenem pragu 
-** npr. pri nas pri 35 - create new network/transform/remove/lines with value/lower than (poljubno število)
-** odstranimo izolirne točke, torej tiste s stopnjami 0 - network/create partition/degree/all -> operations/extract/netowrk+partition
-** narišemo barvne  komponente - netwprk/partition components/weak
+* * npr. pri nas pri 35 - create new network/transform/remove/lines with value/lower than (poljubno število)
+* * odstranimo izolirne točke, torej tiste s stopnjami 0 - network/create partition/degree/all -> operations/extract/netowrk+partition
+* * narišemo barvne  komponente - netwprk/partition components/weak
 
 Sooavtorstvo S-sredice
 * ustvarimo s-sredico - network/create vector/generalized core/core
