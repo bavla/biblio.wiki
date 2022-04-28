@@ -378,7 +378,7 @@ Extract omrežja
         20     32401                     25.0000   FIESELER_G(2017)57:985
 
 Avtorji z največjim številom del
-*računamo input degreeje v 2-mode networku
+* računamo input degreeje v 2-mode networku
 
  Rank    Vertex                       Value   Id
 --------------------------------------------------------
@@ -405,17 +405,17 @@ Avtorji z največjim številom del
 
 
 Sodelovanje med avtorji (soavtorstvo)
-*transponiram 2-mode
-*da se izognemo avtorstvu s samim s sabo, izločimo loope - iščemo strogo soavtorstvo
-*povezavni prerez, ločiš na določenem pragu 
-**npr. pri nas pri 35 - create new network/transform/remove/lines with value/lower than (poljubno število)
-**odstranimo izolirne točke, torej tiste s stopnjami 0 - network/create partition/degree/all -> operations/extract/netowrk+partition
-**narišemo barvne  komponente - netwprk/partition components/weak
+* transponiram 2-mode
+* da se izognemo avtorstvu s samim s sabo, izločimo loope - iščemo strogo soavtorstvo
+* povezavni prerez, ločiš na določenem pragu 
+** npr. pri nas pri 35 - create new network/transform/remove/lines with value/lower than (poljubno število)
+** odstranimo izolirne točke, torej tiste s stopnjami 0 - network/create partition/degree/all -> operations/extract/netowrk+partition
+** narišemo barvne  komponente - netwprk/partition components/weak
 
 Sooavtorstvo S-sredice
-*ustvarimo s-sredico - network/create vector/generalized core/core
-*naredimo vozliščni prerez pri pragu 140 (iščemo vrednosti od 143 dalje) - vektor predelam v partition vector/make partition/by intervals/vstavim 140 oz. vrednosti, katero želim
-*prava skupina je skupina 2 - operations/network+partition/extract/skupina 2
+* ustvarimo s-sredico - network/create vector/generalized core/core
+* naredimo vozliščni prerez pri pragu 140 (iščemo vrednosti od 143 dalje) - vektor predelam v partition vector/make partition/by intervals/vstavim 140 oz. vrednosti, katero želim
+* prava skupina je skupina 2 - operations/network+partition/extract/skupina 2
 
 
 
