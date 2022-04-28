@@ -352,7 +352,7 @@ Sum (all values):                    138545.0000
 * partition/copy to vector - prekopira števila za velikosti vozlišč
 * draw/netwrok + first vector
 
-### 20 z največ citati
+### 20 avtorjev, ki je citiralo največ del
 * Izračunamo output degreeje (izhodne stopnje) v 2-mode networku
 ```
  Rank    Vertex                       Value   Id
@@ -378,10 +378,8 @@ Sum (all values):                    138545.0000
         19     33563                     26.0000   DURMIC_T(2017)243:311
         20     32401                     25.0000   FIESELER_G(2017)57:985
 ```
-### Slika - 39 ljudi, ki je citiralo največ ostalih člankov
+### Slika - 39 avtorjev, ki je citiralo največ ostalih člankov
 ![image](https://user-images.githubusercontent.com/88282373/165858310-4c457a1d-f704-42b3-b1be-28c8b78c35f7.png)
-
-
 
 ### 20 avtorjev z največjim številom del
 * računamo input degreeje (vhodne stopnje) v 2-mode networku
@@ -410,19 +408,30 @@ Sum (all values):                    138545.0000
         19    151982                    148.0000   UNKNOWN
         20     89171                    147.0000   SHEPHARD_R
 ```
+### Slika - 28 avtorjev z največjim številom del, ki so bila citirana
+![image](https://user-images.githubusercontent.com/88282373/165859287-7aa1b3ba-8ba8-4af8-bc98-9e36c61557f4.png)
+
 
 ### Sodelovanje med avtorji (soavtorstvo)
+* tukaj gre za soavtorstva z vrednostmi največjih uteži na povezavah
 * transponiram 2-mode
-* da se izognemo avtorstvu s samim s sabo, izločimo loope - iščemo strogo soavtorstvo
+* da se izognemo avtorstvu s samim s sabo, izločimo loope - iščemo strogo soavtorstvo (poimenoval sem strogo soavtorstvo)
 * povezavni prerez, ločiš na določenem pragu 
   * npr. pri nas pri 35 - create new network/transform/remove/lines with value/lower than (poljubno število)
-  * odstranimo izolirne točke, torej tiste s stopnjami 0 - network/create partition/degree/all -> operations/extract/netowrk+partition
-  * narišemo barvne  komponente - netwprk/partition components/weak
+  * odstranimo izolirne točke, torej tiste s stopnjami 0 - network/create partition/degree/all -> operations/network+partition/extract -> določimo od koliko do koliko želimo točk v komponentah (1-*)
+  * narišemo barvne komponente - network/partition components/weak
 
-Sooavtorstvo S-sredice
-* ustvarimo s-sredico - network/create vector/generalized core/core
-* naredimo vozliščni prerez pri pragu 140 (iščemo vrednosti od 143 dalje) - vektor predelam v partition vector/make partition/by intervals/vstavim 140 oz. vrednosti, katero želim
+### Sodelovanje med avtorji (soavtorstvo) - soavtorstva z največjimi utežmi na povezavah
+![image](https://user-images.githubusercontent.com/88282373/165862515-31cb6b9b-1178-4246-b920-d262376ea4e2.png)
+
+Sooavtorstvo S-sredice (strogo soavtorstvo)
+* tukaj gre za seštevek uteži soavtorstev na vseh povezavah med avtorji
+* ustvarimo s-sredico - network/create vector/generalized core/sum/all
+* naredimo vozliščni prerez pri pragu 140 (iščemo vrednosti od 143 dalje, ker je to število, vozlišč, ki ga iščemo) - vektor predelam v partition vector/make partition/by intervals/selected treshold/vstavim 140 oz. vrednosti, katero želim
 * prava skupina je skupina 2 - operations/network+partition/extract/skupina 2
+
+### Sooavtorstvo S-sredice - sooavtorstva z največjim seštevkom uteži (nastaneta 2 komponenti)
+![image](https://user-images.githubusercontent.com/88282373/165863203-25819f42-0f01-47ed-a3e3-5badacb706aa.png)
 
 
 
