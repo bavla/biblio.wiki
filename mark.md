@@ -404,7 +404,7 @@ Avtorji z največjim številom del
         20     89171                    147.0000   SHEPHARD_R
 
 
-Sodelovanje med avtorji (soavtorstvo)
+### Sodelovanje med avtorji (soavtorstvo) ###
 * transponiram 2-mode
 * da se izognemo avtorstvu s samim s sabo, izločimo loope - iščemo strogo soavtorstvo
 * povezavni prerez, ločiš na določenem pragu 
