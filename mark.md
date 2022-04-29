@@ -339,8 +339,33 @@ Sum (all values):                    138545.0000
 * Network/Create Partition/Islands/Line weight
 
 * za izpise podatkov o vozliščih podomrežij - https://github.com/bavla/biblio/blob/master/code/description.R
-* leta člankov - https://github.com/bavla/SocNet/wiki/Pyear
-* povežem članke z imeni in poiščem članke iz main patha, ko dela description.R
+* povežem članke z imeni in poiščem članke iz main patha, to dela description.R
+
+### Izdaje člankov po letih (1950-2022) - https://github.com/bavla/SocNet/wiki/Pyear
+```
+setwd("C:/Users/markb/OneDrive/Vlado/Pajek/Prvi rezultati")
+Y <- read.csv("./Year.clu",header=FALSE,skip=2)$V1
+t <- table(Y)
+
+length(Y)
+
+y <- as.numeric(Y)
+y[is.na(y)] <- 0
+t <- table(y)
+x <- as.numeric(names(t))
+
+t[142]
+t[214] #poiščem iskane letnice za graf
+
+plot(t[142:214]) #prvi graf
+
+freq <- t[142:214] #določim y koordinate
+year <- x[142:214] #določim x koordinate
+plot(year,freq, type="b",
+     cex=1,main="Publications per year", pch=19,
+     xlab="Leto izdaje", ylab = "Št. izdanih člankov")
+```
+![Clanki po letih](https://user-images.githubusercontent.com/88282373/165969196-4e4c2c0b-17e2-4677-b2c7-0c70ee250406.png)
 
 ### Dela in avtorji
 * za vsa dela izračunat izhodne stopnje in izračunat največje
