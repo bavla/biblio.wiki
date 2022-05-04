@@ -458,5 +458,79 @@ Sooavtorstvo S-sredice (strogo soavtorstvo)
 ### Sooavtorstvo S-sredice - sooavtorstva z največjim seštevkom uteži (nastaneta 2 komponenti)
 ![image](https://user-images.githubusercontent.com/88282373/165863203-25819f42-0f01-47ed-a3e3-5badacb706aa.png)
 
+### Normalizacija (normalizirano transponirano x normalizirano) - n(WA)t x n(WA)
+* Prebereš omrežje WA
+* Na tem omrežju uporabiš macro norm2, ki normalizira omrežje s številom avtorjev macro/play/norm2.mcr
+* Iračun omrežja soavtorstev: 1. najprej transforniramo normalizirano omrežje netwrok/2-mode transpose, 2. izbrerem noprmalizirano omrežje kot drugo omrežje 3. množim normalizirano in transfonirano omrežje networks/multiply networks
+* network/create new networks/transform/arcs to edges/bidirected only/sum all values
+* odstranimo vrednosti na diagonalah network/create new network/remove/loops
+* 
+
+### Neumanova normalizacija - n(WA)t x n`(WA)
+* tu izločimo vse diagonale in vrednosti matrike so tu normalizirane, da so seštevki še vedno 1
+* Prebereš omrežje WA
+* Na tem omrežju uporabiš macro norm2, ki normalizira omrežje s številom avtorjev macro/play/norm2p.mcr
+* Iračun omrežja soavtorstev: 1. najprej transforniramo normalizirano omrežje netwrok/2-mode transpose, 2. izbrerem noprmalizirano omrežje kot drugo omrežje 3. množim normalizirano in transfonirano omrežje networks/multiply networks
+* network/create new networks/transform/arcs to edges/bidirected only/sum all values
+* odstranimo vrednosti na diagonalah network/create new network/remove/loops
+* tabela vrednosti največjih 20 povezav - strogo soavtorstvo/+20
+
+```
+The highest values of lines: 
+
+      Rank           Line                          Value    Line-Id
+-------------------------------------------------------------------
+         1         2989-6599                    12.78854    VULETA_D-MILANOVI_D
+         2         5984-6635                    11.77098    MYER_G-FORD_K
+         3         1566-5984                    11.60755    HEWETT_T-MYER_G
+         4         2937-6260                    10.73333    SMITH_R-SMOLL_F
+         5        24286-24287                    9.72143    POBAR_M-IVASIC-K_M
+         6         5544-8279                     8.87143    DAVIDS_K-ARAÃcÂšJ_D
+         7         6571-11025                    8.45887    HAGEMANN_N-LOFFING_F
+         8        14648-15076                    7.63571    WALDÃcÂ©_M-HÃcÂ¤GGL_M
+         9         5689-7558                     7.63333    SCHORER_J-WATTIE_N
+        10         1436-1583                     7.61429    NOYES_F-BARBER-W_S
+        11         7714-8437                     7.57082    SCHWESIG_R-HERMASSI_S
+        12         8436-8437                     7.46062    CHELLY_M-HERMASSI_S
+        13         3446-11932                    7.30238    BALAGUER_I-CASTILLO_I
+        14         3528-3529                     7.21429    VANDENTI_R-ETTEMA_G
+        15         4051-6752                     6.96147    AAGAARD_P-MICHALSI_L
+        16          120-5393                     6.89048    MOHR_M-KRUSTRUP_P
+        17         2683-4174                     6.55225    JUNGE_A-DVORAK_J
+        18         9392-14175                    6.41319    OLMEDILL_A-ORTEGA_E
+        19         2960-6752                     6.35649    MADSEN_K-MICHALSI_L
+        20        17793-17796                    6.30952    KARIMI_A-NAVIDBAK_M
+```
+
+### Otoki splošni
+* network/partition/islands/line weights
+* partition/canonical partition/with decreasing line weights
+* pogledam največje in jih extractam pod operations
+
+### Izbor največji skupin (otokov) z največjimi utežmi (najbolj aktivni)
+* izmed največjih povezav izberem par, ki sodeluje - nekega avtorja (VULETA_D) - št. 2989
+* pod lupo pri razbitjih pogledam kateremu otoku pripada avtor (v našem primeru VULETA_D - vidimo, da je otok 11
+![image](https://user-images.githubusercontent.com/88282373/166728991-7626d3a8-8121-4239-b817-3c5dbdb17b3f.png)
+
+### Otoki - simple islands
+* network/partition/islands/line weights
+* partition/canonical partition/with decreasing line weights
+* pogledam največje in jih extractam pod operations
+
+### Izbor največji skupin (otokov) z največjimi utežmi (najbolj aktivni)
+* izmed največjih povezav izberem par, ki sodeluje - nekega avtorja (VULETA_D) - št. 2989
+* pod lupo pri razbitjih pogledam kateremu otoku pripada avtor (v našem primeru VULETA_D - vidimo, da je otok 11
+
+### Otok z največjo povezavo - Simple islands
+![image](https://user-images.githubusercontent.com/88282373/166733990-ac06fe03-02e2-4a2d-ab58-c552244edcb8.png)
+
+### Matrika avtorjev in ključnih besed
+* potrebujemo omrežje AK, zato omrežje WA transponiramo in ga množimo z omrežjem WK
+* potavimo enice na naš željeni otok, torej 8 - Vuleta, vse ostalo je 0
+* WK x KW
+* info -> največjih 100 besed
+
+tf-idf - https://en.wikipedia.org/wiki/Tf%E2%80%93idf
+
 
 
