@@ -106,7 +106,7 @@ Resulting file is `ExtraWoS.txt`.
   
 I (at first) collected other articles in Bibtex format and thought I will transform them. But the right format is **RIS** (**RefMan** in Google Scholar). Extra 59 descriptions in RIS were collected.     
 Then I merged the files and converted to WoS format: 
-```
+```R
 files <- dir()
 files
 if (is.element(el = "CompleteRIS.txt", set = files) == TRUE) file.remove("CompleteRIS.txt")
