@@ -531,6 +531,11 @@ The highest values of lines:
 * info -> največjih 100 besed
 
 tf-idf - https://en.wikipedia.org/wiki/Tf%E2%80%93idf
+* https://github.com/bavla/SocNet/wiki/TfIdfY - koda r
+* shrinking - http://vladowiki.fmf.uni-lj.si/doku.php?id=ru:dm:sn:jeq
 
+Moramo izračunat Cite*WJ, da bi določili vektor wIndegJ.vec.
+* Za to moramo spremenit Cite v dvovrstno omrežje network/create new network/transform/1-mode to 2-mode
+In Pajek we computed the 2-mode network Cite*WJnc and determined the vector wIndegJ.vec with weighted indegrees for journals.
 
 
