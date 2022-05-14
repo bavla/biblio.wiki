@@ -602,5 +602,28 @@ for(r in 1:nr){
 close(jour)
 ```
 
+```
+ Tso    Fso
+1    ***** 158889	 21  J NUTR     27	 41  SPINE.      9     61  MEMORY      5
+2    QUEST    196	 22    PM R     26	 42     PMR      9     62    WJSS      5
+3     KNEE    187	 23  NEURON     24	 43  KRONOS      9     63    HAND      5
+4    RETOS    133	 24   STAPS     22	 44     AJR      9     64   YOUNG      5
+5      BMJ    130	 25  J ANAT     20	 45   JAPMA      8     65    HERZ      5
+6     AJSM    129	 26  AVANTE     19	 46   WSPAJ      8     66   OMEGA      5
+7     BONE    120	 27    CMAJ     17	 47    LNCS      8     67   BMSFA      5
+8    SPINE    111	 28   SPORT     16	 48    CELL      8     68  CLINIC      5
+9   LANCET    107	 29   RES Q     15	 49    WORK      7     69  CHANCE      5
+10  NATURE    106	 30   HEART     13	 50    HOMO      7     70     WMJ      5
+11    JAMA    106	 31  CORTEX     12	 51  J PAIN      7     71  MOTRI.      4
+12  MOTRIZ    105	 32    CVIU     12	 52  RT MED      7     72  MO MED      4
+13  SPORTS     87	 33  NSCA J     12	 53  STROKE      6     73   JAMA.      4
+14     CPD     57	 34   CHEST     12	 54  IJERPH      5     74     CCD      4
+15    PAIN     36	 35   JOSPT     12	 55    RAMA      5     75  CITIES      4
+16   SLEEP     30	 36  RES. Q     12	 56   SIVIP      5     76  HEART.      4
+17   BRAIN     29	 37   PEERJ     10	 57    JCSP      5     77  THORAX      4
+18    PM&R     28	 38  CRANIO     10	 58   RIPED      5     78   BLOOD      4
+19  APUNTS     28	 39  J UROL     10	 59    MLTJ      5     79   KINES      4
+20  INJURY     28	 40    RBNE      9	 60  KYKLOS      5     80  REVIEW      4
+								       81   JEZIK      4
 
-
+```
