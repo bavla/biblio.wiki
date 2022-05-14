@@ -536,6 +536,71 @@ tf-idf - https://en.wikipedia.org/wiki/Tf%E2%80%93idf
 
 Moramo izračunat Cite*WJ, da bi določili vektor wIndegJ.vec.
 * Za to moramo spremenit Cite v dvovrstno omrežje network/create new network/transform/1-mode to 2-mode
-In Pajek we computed the 2-mode network Cite*WJnc and determined the vector wIndegJ.vec with weighted indegrees for journals.
+* In Pajek we computed the 2-mode network Cite*WJnc and determined the vector wIndegJ.vec with weighted indegrees for journals.
+
+### Koda za ustvarjanje txt fila
+
+```
+wdir <- "C:/Users/markb/OneDrive/Vlado/Pajek/Prvi rezultati/Journal"
+
+setwd(wdir)
+jt <- 102989; jf <- 87783
+nj <- jt-jf
+A <- read.table("WJ.net",skip=jf+2,nrows=nj,stringsAsFactors=FALSE)
+
+head(A) #probamo zajeti vse revije
+tail(A)
+dim(A)
+min(A$V1)
+max(A$V1)
+
+V <- A$V1; T <- A$V2
+firstCh <- function(x) ifelse(nchar(x)>0,substr(x,1,1),"€")
+twoCh <- function(x) substr(x,1,2)
+firstChs <- function(x) paste(firstCh(strsplit(x," ")[[1]]),collapse="")
+twoChs <- function(x) paste(twoCh(strsplit(x," ")[[1]]),collapse="")
+K1 <- sapply(T,firstChs); K2 <- sapply(T,twoChs)
+J <- data.frame(i=1:length(T),V,one=K1,two=K2)
+head(J)
+dim(J) #pogledam koliko razlicnih revij je
+
+K <- paste(K1,K2,sep=":"); k <- order(K)
+K1o <- c(as.vector(K1[k]),"sentinel"); K2o <- as.character(K2[k])
+Ino <- V[k]; To <- as.character(T[k]); Ko <- c(K[k],"sentinel")
+nr <- nj+1
+
+Ko[1:50]
+F <- read.table("windeg.vec",skip=1,stringsAsFactors=FALSE)$V1
+tail(F)
+length(F)
+w <- F[87784:102989]
+t <- table(w)
+t
+m <- which(w>=200)
+length(m)
+m
+
+code <- new.env(hash=TRUE,parent=emptyenv())
+for(r in 1:nj){
+  if(!exists(K[r],env=code,inherits=FALSE)) assign(K[r],list(i=0,n=0),env=code)
+  L <- get(K[r],env=code,inherits=FALSE)
+  if(L$n < F[r]){L$i <- r; L$n <- F[r]; assign(K[r],L,env=code)} 
+}
+
+L$i <- nr; L$n <- 0; assign("sentinel",L,env=code)
+jour <- file("journalKord.txt","w")
+key <- "****"; list <- FALSE
+for(r in 1:nr){
+  L <- get(Ko[r],env=code,inherits=FALSE)
+  if(Ko[r]==key){
+    if(L$n >= 75){
+      cat(r-1,Ino[r-1],K1o[r-1],K2o[r-1],To[r-1],"\n",file=jour); list <- TRUE}
+  } else {
+    if(list) cat(r-1,Ino[r-1],K1o[r-1],K2o[r-1],To[r-1],"\n",file=jour)
+    list <- FALSE; key <- Ko[r]}
+}
+close(jour)
+```
+
 
 
