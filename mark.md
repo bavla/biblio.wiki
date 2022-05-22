@@ -627,3 +627,71 @@ close(jour)
 								       81   JEZIK      4
 
 ```
+Prej sem ročno identificiral časopise v Excelu - Izvozna datoteka shranjena kot CSV
+
+### Ustvarjanje razbitja časopisov
+
+```
+wdir <- "C:/Users/markb/OneDrive/Vlado/Pajek/Prvi rezultati/Journal"
+
+setwd(wdir)
+jt <- 102989; jf <- 87783
+nj <- jt-jf
+D <- read.table("kopija12.csv",sep=";",stringsAsFactors=FALSE, header = TRUE)
+
+head(D)
+D <- D[,1:5]
+names(D) <- c("i","node","f","code","name")
+jouC <- file("journals.clu","w")
+clu <- 1:nj; key <- "****" 
+
+for(r in 1:nrow(D)) if(D$code[r]==key) clu[D$node[r]-jf] <- jClass else 
+  +   {key <- D$code[r]; jClass <- D$node[r] - jf}
+
+clu[1:20]
+a <- 88170-jf
+b <- 88340-jf
+c <- 87988-jf
+clu[c(a,b,c)]
+
+cat(paste("*vertices ",nj,sep=""),clu,sep="\n",file=jouC)
+close(jouC)
+```
+
+### Postopek v Pajku za pridobitev skrčenega omrežja
+
+* Preberemo WJ 
+* Preberemo journals.clu - ustvarjeno razbitje (to je samo razbitje časopisov!) -> dopolnimo do razibtja dvovrstnega omrežja WJ
+* Partition/create identity/vnesemo število jf (88730)
+* Združimo obe razbitji - kot prvo izberem identity, kot drugo pa razbitje journals.clu
+* Operations/Fuse
+* Opravim še skrčitev - operations/network+partition/shrink
+
+### Revije v katerih se najpogosteje objavlja
+
+* Izračunam vhodne stopnje
+
+```
+Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         2     87878                   1691.0000   #AM J SPORTS MED
+         3     88584                   1584.0000   #J STRENGTH CONDIT RES
+         4     87898                   1360.0000   #BR J SPORTS MED
+         5     87958                   1303.0000   #JOURNAL OF SPORTS SCIENCES
+         6     87882                   1133.0000   #MED SCI SPORTS EXERC
+         7     88072                    906.0000   #SPORTS MED
+         8     87917                    721.0000   #INT J SPORTS MED
+         9     88157                    665.0000   #SCAND J MED SCI SPORTS
+        10     87908                    563.0000   #EUR J APPL PHYSIOL
+        11     87995                    424.0000   #CLIN SPORTS MED
+        12     88103                    406.0000   #J BONE JOINT SURG AM
+        13     87787                    379.0000   #J. APPL. PHYSIOL.
+        14     89081                    375.0000   #J ATHLETIC TRAINING
+        15     87881                    356.0000   #J SPORTS MED PHYS FITNESS
+        16     89198                    350.0000   #PSYCHOLOGY OF SPORT AND EXERCISE
+        17     88921                    341.0000   #J SCI MED SPORT
+        18     89773                    314.0000   #JOURNAL OF HUMAN KINETICS
+        19     87973                    309.0000   #J. BIOMECH
+        20     89972                    290.0000   #REVISTA DE PSICOLOGÃcÂ­A DEL DEPORTE
+```
+
