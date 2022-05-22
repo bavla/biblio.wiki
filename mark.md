@@ -695,3 +695,22 @@ Rank    Vertex                       Value   Id
         20     89972                    290.0000   #REVISTA DE PSICOLOGÃcÂ­A DEL DEPORTE
 ```
 
+Ustvarjanje povezave med časopisi in ključnimi besedami
+* WJshrink in WK preberem
+* transfoniram WK - 2-mode netwrok/transpose
+* zmnožim transponirani WK in WJshrink - tako dobim dvovrstno omrežje KJ
+
+### Knam omrežje
+* transponirani WK (KW) shranimo na datoteko brez koordinat - Options/read-write/ne shranimo koordinat
+* V datoteki zbrišem odvečne vrstice in zbrišem prvo številko pod vertices in dodam *arcs
+
+### Povezovanje revij s najbolj pogostimi besedami znotraj njih
+* Izberem omrežje JK
+* Moramo ugotoviti številko posamezne revije network/info/vertex label -> vertex number/vnesem ime revije, katere številko hočem
+* Ustvarim cluster/empty cluster/vanj vnesem izbrano številko
+* Cluster/make partition/vnesem število vseh revij (to najdem na infu omrežja JK)
+* Razbitje še predelam v vektor partition/copy to vector
+* Transponiram omrežje JK v KJ
+* Operations/network and vector/zmnožim
+* Izberem Knam -> izberem info vektorja in število največih revij za katere želim videti najbolj pogoste besede
+
