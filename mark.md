@@ -714,3 +714,4 @@ Ustvarjanje povezave med časopisi in ključnimi besedami
 * Operations/network and vector/zmnožim
 * Izberem Knam -> izberem info vektorja in število največih revij za katere želim videti najbolj pogoste besede
 
+Naloga - ugotoviti kateri časopisi se kako povezujejo s članki oz. tematiko , ki na katero naj bi se navezovali
