@@ -726,5 +726,49 @@ Za naredit:
 * analiza citiranj in glavna pot
 * key-routes in opis key-rouites, prebrati poveztke za vsebinsko analizo
 
+#### Hits
+* Load WJ file in razbitje DCorg
+* Pogledamo kako velik je J v WJ (14848)
+* Na tej velikosti smo naredili razbitje Partition/create constant/izberemo 1ice
+* Izberi DC kot prvo razbitje in konstanto kot drugo razbitje -> združimo obe razbitji Partitions/Fuse partitions
+* Izvlečemo ven cimfre ostale kot 0 in 4. Operations/Extract/izberem
+* Omrežje sem poimenoval WJhits
+* to smo naredili, da odgovorimo na vprašanje, kje so članki o rokometu objavljeni -> zanima nas 20 največjih input degreejev
+
+#### Kje so članki o rokometu največkrat objavljeni?
+```
+Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1      4581                   3426.0000   *****
+         2      5381                    118.0000   #J STRENGTH CONDIT RES
+         3      4675                     84.0000   #AM J SPORTS MED
+         4      4954                     76.0000   #SCAND J MED SCI SPORTS
+         5      6570                     75.0000   #JOURNAL OF HUMAN KINETICS
+         6      4695                     66.0000   #BR J SPORTS MED
+         7      4755                     62.0000   #JOURNAL OF SPORTS SCIENCES
+         8     10330                     58.0000   #INT J ENVIRON RES PUBLIC HEALTH
+         9      4678                     56.0000   #J SPORTS MED PHYS FITNESS
+        10      4679                     48.0000   #MED SCI SPORTS EXERC
+        11     13913                     43.0000   E-BALONMANO COM
+        12     16471                     40.0000   PROCD SOC BEHV
+        13      4714                     38.0000   #INT J SPORTS MED
+        14      8609                     36.0000   #PLOS ONE
+        15      5618                     34.0000   #PERCEPT. MOTOR SKILLS
+        16      4915                     33.0000   #SPORTVERLETZ SPORTSCHADEN
+        17      8277                     31.0000   #INT J PERFORM ANAL SPORT
+        18     16508                     31.0000   KNEE SURG SPORT TR A
+        19      5424                     30.0000   #RES Q EXERC SPORT
+        20     15825                     28.0000   INT J SPORT PHYSIOL
+        21      5878                     28.0000   #J ATHLETIC TRAINING
+        22      6193                     27.0000   #SPORTS BIOMECHANICS
+        23      9745                     27.0000   #INT J SPORTS SCI COACHING
+        24      8091                     26.0000   J HUM SPORT EXERC
+        25      6201                     26.0000   #JOURNAL OF SPORTS SCIENCE AND MEDICINE
+        26     10063                     26.0000   FRONT PSYCHOL
+        27      5572                     25.0000   #KINEZIOLOGIJA
+        28     16480                     25.0000   RETOS-NUEV TEND EDUC
+        29      6769                     24.0000   #REVISTA DE PSICOLOGÃƒcÃ‚Â­A DEL DEPORTE
+        30      6338                     24.0000   #PHYS. THER. SPORT
+```
 
 
