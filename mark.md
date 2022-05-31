@@ -715,3 +715,16 @@ Ustvarjanje povezave med časopisi in ključnimi besedami
 * Izberem Knam -> izberem info vektorja in število največih revij za katere želim videti najbolj pogoste besede
 
 Naloga - ugotoviti kateri časopisi se kako povezujejo s članki oz. tematiko , ki na katero naj bi se navezovali
+
+Za naredit:
+* Greš na WoS. Potrebno je pogledati članke, ki imajo ključne besede "handball", "netwrok analysis", "bibliographic*" or "scientometric*" or "bibliometric*". Mora biti oboje. 
+* Če je premalo tega v rokometu grem "handball", "netwrok analysis", "bibliographic*" or "scientometric*" or "bibliometric*"
+* Grafični pregled števila člankov po letih
+* Zbiranje podatkov - opis, čiščenje podatkov
+* pomembni članki, revije in ključne besede (oni so dali 30 najbolj pomembnih člankov, 30 najbolj pomembnih revij)
+* ključne besede (na kratko najbolj pomembne)
+* analiza citiranj in glavna pot
+* key-routes in opis key-rouites, prebrati poveztke za vsebinsko analizo
+
+
+
