@@ -786,5 +786,7 @@ Rank    Vertex                       Value   Id
 * 12. slide - glavna pot
 * 13. slide - main routes
 * 14. slide - otoki
+* 15. slide - komentar in opažanja
+* 16. slide - zaključki
 
 
