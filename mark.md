@@ -771,4 +771,20 @@ Rank    Vertex                       Value   Id
         30      6338                     24.0000   #PHYS. THER. SPORT
 ```
 
+#### Predstavitev
+* 1. slide - motivacija za nalogo, uvod
+* 2. slide - vprašanja za nalogo. 
+* 3. slide - podatki: WoS in Scopus, iskanje na "handball", prekrivanje, velikost podatkovja
+* 4. slide - problemi pri podatkih in čiščenje podatkov - prekrivanje
+* 5. slide - osnovne statistike, letna porazdelitev objav na temo handball v Wos in Scopus
+* 6. slide - najpomembnejša dela s področja
+* 7. slide - največkrat objavljene revije
+* 8. slide - najpomembnejši avtorji
+* 9. slide - najpomembnejše ključne besede
+* 10. slide - oblaki ključnih besed za 4 najpomembnejše revije
+* 11. slide - omrežje sklicevanj in metoda SPC
+* 12. slide - glavna pot
+* 13. slide - main routes
+* 14. slide - otoki
+
 
