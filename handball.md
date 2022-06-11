@@ -32,3 +32,16 @@ Observing the selected references we guess the following patterns:
 
 ```
 ```
+http://zvon.org/other/elisp/Output/SEC525.html
+https://www.geeksforgeeks.org/transliterating-non-ascii-characters-with-python/
+https://www.researchgate.net/publication/260030714_Information_management_and_improvement_of_citation_indices
+https://www.nlm.nih.gov/research/umls/new_users/online_learning/LEX_003.html
+https://cdr.lib.unc.edu/downloads/kw52jc52z?locale=en
+http://programminghistorian.org/en/lessons/transliterating
+https://direct.mit.edu/qss/article/2/1/20/97574/Large-scale-comparison-of-bibliographic-data
+https://www.academia.edu/8090744/Using_Lexical_Tools_to_Convert_Unicode_Characters_to_ASCII
+https://pythonguides.com/remove-non-ascii-characters-python/
+https://www.codegrepper.com/code-examples/python/python+detect+non+ascii
+https://www.programcreek.com/python/?CodeExample=remove+non+ascii
+https://www.delftstack.com/howto/python/python-unicode-to-string/
+
