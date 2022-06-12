@@ -34,8 +34,9 @@ Observing the selected references we guess the following patterns:
 ```
 ## non-ASCII to ASCII
 
-  - http://zvon.org/other/elisp/Output/SEC525.html
   - https://www.geeksforgeeks.org/transliterating-non-ascii-characters-with-python/
+  - https://packaging.python.org/en/latest/tutorials/installing-packages/
+  - http://zvon.org/other/elisp/Output/SEC525.html
   - https://www.researchgate.net/publication/260030714_Information_management_and_improvement_of_citation_indices
   - https://www.nlm.nih.gov/research/umls/new_users/online_learning/LEX_003.html
   - https://cdr.lib.unc.edu/downloads/kw52jc52z?locale=en
