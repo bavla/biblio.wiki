@@ -4,12 +4,13 @@
 * po WoSu iskali keywords "handball"
 * s programom WoS2Pajek predelali v omrežje
 
+### Inormacije o ustvarjenih datotekah
 ```
 number of works      =  56408
 number of authors    =  33779
 number of journals   =  6798
 number of keywords   =  14952
-number of records    =  2886
+number of records    =  2886 -> št. zadetkov
 number of duplicates =  0
 clean WoS data  : clean.WoS
 works + titles  : titles.csv
