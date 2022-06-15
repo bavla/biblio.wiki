@@ -26,3 +26,35 @@ works X keywords network: C:/Users/vlado/work2/mark/WoS\WK.net
 works X authors  network: C:/Users/vlado/work2/mark/WoS\WA.net
 finished: Sat Jun 11 04:30:01 2022
 ```
+
+## Dopolnjevanje omrežja
+
+Omrežje dopolnimo tako, da podatkom iz WoS dodamo opise končnih (cited-only) del, na katerih se druga dela zelo pogosto sklicujejo.
+Podatke o posameznem končnem delu poiščemo na Googlu in dodamo naslednje podatke
+```
+PT J
+AU Priimek1, Z
+   Priimek2, Z
+   Priimek3, Z
+   Priimek4, Z
+TI Naslov
+SO Revija
+LA English
+DT Article
+DE geslo1; geslo2; geslo3; geslo4
+PY leto
+VL knjiga
+IS zvezek
+BP prvastran
+EP zadnjastran
+ER
+```
+Na primer za delo <t>HEWETT_T(2005)33:492</t>
+```
+```
+
+```
+```
+
+```
+```
