@@ -4,6 +4,7 @@
 * po WoSu iskali keywords "handball"
 * s programom WoS2Pajek predelali v omrežje
 
+```
 number of works      =  56408
 number of authors    =  33779
 number of journals   =  6798
@@ -23,3 +24,4 @@ works X journals network: C:/Users/vlado/work2/mark/WoS\WJ.net
 works X keywords network: C:/Users/vlado/work2/mark/WoS\WK.net
 works X authors  network: C:/Users/vlado/work2/mark/WoS\WA.net
 finished: Sat Jun 11 04:30:01 2022
+```
