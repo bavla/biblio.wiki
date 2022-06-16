@@ -48,3 +48,178 @@ Density [loops allowed] = 0.00003274
 Average Degree = 3.69408595
 ```
 
+### Dopolnjevanje omrežja
+
+Omrežje dopolnimo tako, da podatkom iz WoS dodamo opise končnih (cited-only) del, na katerih se druga dela zelo pogosto sklicujejo. Podatke o posameznem končnem delu poiščemo na Googlu in dodamo naslednje podatke
+
+```
+PT J
+AU Priimek1, Z
+   Priimek2, Z
+   Priimek3, Z
+   Priimek4, Z
+TI Naslov
+SO Revija
+LA English
+DT Article
+DE geslo1; geslo2; geslo3; geslo4
+PY leto
+VL knjiga
+IS zvezek
+BP prvastran
+EP zadnjastran
+ER
+```
+
+Na primer za delo HEWETT_T(2005)33:492
+
+```
+** HEWETT_T(2005)33:492
+** https://pubmed.ncbi.nlm.nih.gov/15722287/
+PT J
+AU Hewett, T E
+   Myer, G D
+   Ford, K R 
+   Heidt, R S Jr
+   Colosimo, A J 
+   McLean, S G 
+   van den Bogert, A J 
+   Paterno, M V 
+   Succop, P 
+TI Biomechanical measures of neuromuscular control and valgus loading of the knee predict anterior cruciate 
+   ligament injury risk in female athletes: a prospective study
+SO Am J Sports Med
+LA English
+DT Article
+DE Adolescent; Anterior Cruciate Ligament; Injuries; Basketball; Biomechanical Phenomena; methods; Epidemiologic Methods;
+   Female; Humans; Kinesis; Knee Injuries; etiology; Knee Injuries; physiopathology; Knee Joint; physiopathology; Rotation;
+   Rupture; etiology; Sex Factors; Soccer; Task Performance and Analysis; Weight-Bearing
+PY 2005
+VL 33
+IS 4
+BP 492
+EP 501
+ER
+```
+Z ** so označene komentarske vrstice - program WoS2Pajek jih preskoči.
+
+Do seznama končnih del za dopolnitev pridemo takole:
+
+* določimo vektor vhodnih stopenj v omrežju Cite. Ta pove koliko je sklicev na posamezno delo
+* iz tega vektorja izrežemo končna vozlišča
+* izrežemo še podomrežje končnih vozlišč - usklajenost s podvektorjem za izpis/prikaz
+* z gumbom Info za podvektor prikažemo 300 vozlišč z največjo vrednostjo
+
+# Navodila
+
+```
+preberi omrežje Cite
+preberi razbitje DC
+Network/Create Vector/Centrality/Degree/Input
+Operations/Vector+Partition/Extract Subvector [0]
+Operations/Network+Partition/Extract/Subnetwork Induced by Union [0]
+Info Vector [+300]
+```
+
+Dobimo naslednjo tabelo
+
+```
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1      1730                    269.0000   HEWETT_T(2005)33:492
+         2       319                    215.0000   [No title captured]
+         3      1597                    193.0000   HEWETT_T(1999)27:699
+         4      1722                    174.0000   BODEN_B(2000)23:573
+         5      1601                    155.0000   MANDELBA_B(2005)33:1003
+         6       283                    140.0000   COHEN_J(1988)2ND ED.:
+         7      1015                    130.0000   ARENDT_E(1995)23:694
+         8      3895                    126.0000   HEWETT_T(1996)24:765
+         9       286                    126.0000   HOPKINS_W(2009)41:3
+        10      1595                    111.0000   CARAFFA_A(1996)4:19
+        11     11292                    105.0000   MARKOLF_K(1995)13:930
+        12      1728                    102.0000   FORD_K(2003)35:1745
+        13     11832                     92.0000   AGEL_J(2005)33:524
+        14      3646                     82.0000   GRIFFIN_L(2000)8:141
+        15     11149                     81.0000   HEIDT_R(2000)28:659
+        16      1733                     77.0000   MALINZAK_R(2001)16:438
+        17      5926                     77.0000   MYER_G(2005)19:51
+        18      4720                     75.0000   SODERMAN_K(2000)8:356
+        19       413                     72.0000   VANMECHE_W(1992)14:82
+        20     14756                     64.0000   CHAPPELL_J(2002)30:261
+        21      1535                     61.0000   VANDEN_T(2007)23:12
+        22      1262                     60.0000   LOHMANDE_L(2007)35:1756
+        23     11287                     54.0000   BODEN_B(2009)37:252
+        24       282                     50.0000   BOSCO_C(1983)50:273
+        25     18098                     50.0000   COCHRANE_J(2007)10:96
+        26     17471                     50.0000   DEMORAT_G(2004)32:477
+        27      2142                     50.0000   HOPKINS_W(2000)30:1
+        28      2474                     49.0000   MYER_G(2007)8:39
+        29     16687                     49.0000   MCLEAN_S(2004)36:1008
+        30        75                     48.0000   VANDEN_T(2004)91:413
+        31      1527                     47.0000   HOFF_J(1995)9:255
+        32      1526                     47.0000   FLECKSMI_S(1992)6:120
+        33      1970                     46.0000   MCLEAN_S(2005)20:863
+        34      6721                     46.0000   ZAZULAK_B(2007)35:1123
+        35     11837                     46.0000   HOOTMAN_J(2007)42:311
+        36      1224                     46.0000   SIBILA_M(2004)36:58
+        37     18774                     46.0000   GROOD_E(1983)105:136
+        38     16456                     46.0000   MCLEAN_S(2004)19:828
+        39     14657                     45.0000   HEWETT_T(2004)86A:1601
+        40     26885                     45.0000   LOHMANDE_L(2004)50:3145
+        41      1964                     44.0000   BESIER_T(2001)33:1176
+        42      1534                     44.0000   VANDEN_T(2003)97:731
+        43      1533                     44.0000   VANDEN_T(2004)3:211
+        44      1215                     44.0000   KRUSTRUP_P(2003)35:697
+        45     14668                     43.0000   MYER_G(2006)20:345
+        46     11301                     43.0000   WALDEN_M(2012)344:e3042
+        47      6868                     42.0000   MCNAIR_P(1990)103:537
+        48      1965                     41.0000   BESIER_T(2001)33:1168
+        49      8375                     41.0000   WALDEN_M(2015)49:094573
+        50      1614                     40.0000   VANDEN_T(2003)96:423
+        51     11841                     40.0000   PATERNO_M(2004)34:305
+        52      1974                     39.0000   ALENTORN_E(2009)17:705
+        53      1958                     39.0000   KIANI_A(2010)170:43
+        54      6852                     39.0000   ARENDT_E(1999)34:86
+        55      1536                     39.0000   VANDEN_T(2006)103:503
+        56     11288                     38.0000   FLEMING_B(2001)34:163
+        57     11151                     38.0000   HUSTON_L(1996)24:427
+        58      5382                     38.0000   SHEPPARD_J(2006)24:919
+        59      1227                     37.0000   VANDEN_T(2004)18:388
+        60     18777                     37.0000   MARKOLF_K(1990)72A:557
+        61     18480                     37.0000   LI_G(1999)32:395
+        62      1448                     36.0000   VANDEN_T(2009)27:949
+        63      7606                     35.0000   FAUL_F(2007)39:175
+        64     14677                     35.0000   UHORCHAK_J(2003)31:831
+        65      6214                     35.0000   FOSTER_C(2001)15:109
+        66       820                     34.0000   MALINA_R(2004):
+        67      7763                     33.0000   VERHAGEN_E(2004)32:1385
+        68     12653                     33.0000   CHAPPELL_J(2005)33:1022
+        69      1538                     33.0000   VANMUIJE_A(1991)2:103
+        70      3008                     33.0000   LANDIS_J(1977)33:159
+        71      2848                     33.0000   NICHOLLS_J(1989):
+        72      2610                     33.0000   SASSI_R(2009)23:1644
+        73      1238                     33.0000   FINCH_C(2006)9:3
+        74       178                     32.0000   BURKHART_S(2003)19:404
+        75      2472                     32.0000   MIRWALD_R(2002)34:689
+        76     19714                     32.0000   YU_B(2006)21:297
+        77     18483                     32.0000   QUATMAN_C(2009)43:328
+        78      2099                     32.0000   SPENCER_M(2005)35:1025
+        79     16487                     32.0000   SHIN_C(2011)43:1484
+        80      3604                     31.0000   HEWETT_T(2010)5:234
+        81       894                     31.0000   WILK_K(2011)39:329
+        82      1210                     31.0000   DELAMARC_P(1987)8:55
+        83       295                     31.0000   ZAPARTID_I(2009)2:22
+        84      4714                     31.0000   LEPHART_S(2002):162
+        85      4429                     31.0000   DECKER_M(2003)18:662
+        86     16467                     31.0000   PADUA_D(2009)37:1996
+        87      3602                     30.0000   CHAPPELL_J(2007)35:235
+        88      1715                     30.0000   AAGAARD_P(2002)93:1318
+        89      6858                     30.0000   ETTLINGE_C(1995)23:531
+        90      6496                     30.0000   MYER_G(2004)39:352
+        91     11838                     30.0000   IRMISCHE_B(2004)18:703
+        92      4571                     30.0000   WEIR_J(2005)19:231
+        93      4393                     30.0000   WU_G(2002)35:543
+        94     16454                     30.0000   MCLEAN_S(2007)39:502
+        95     16396                     30.0000   CERULLI_G(2003)11:307
+        96      1605                     29.0000   DELLO_I(2015)29:835
+```
