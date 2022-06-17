@@ -258,3 +258,20 @@ Z dopolnjenimi podatki ustvarimo nove različice omrežij in dobimo novo tabelo 
         23      1587                     29.0000   DELLO_I(2015)29:835
         24     11776                     29.0000   KERNOZEK_T(2005)37:1003
 ```
+Nekaj del je novih in je potrebno dodati njihove opise. Za nekaj del pa je potrebno popraviti njihove opise tako, da dajo pričakovano ime kratko ime. Kar nekaj imen del vsebuje prvega avtorja VANDEN_T. Ta izhaja iz van den Tillaar, Roland. Opise "popravimo" tako, da
+```
+AU Van Den Tillaar, R
+```
+zamenjamo z
+```
+** AU Van Den Tillaar, R
+AU VANDEN, T
+```
+
+
+```
+```
+
+
+```
+```
