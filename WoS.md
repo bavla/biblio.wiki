@@ -223,3 +223,38 @@ Dobimo naslednjo tabelo
         95     16396                     30.0000   CERULLI_G(2003)11:307
         96      1605                     29.0000   DELLO_I(2015)29:835
 ```
+Za pridobivanje manjkajočih opisov se izkaže za učinkovito naslednja pot:
+  - ker je večina opisov na PubMed, poiščem povezavo z Googlom
+  - nato grem v WoS in poiščem opis z ustrezno številko s PubMed
+  - najdeni zadetek shranim v Marked list
+  - na koncu vse zadetke iz Marked list izvozim na datoteko
+
+Z dopolnjenimi podatki ustvarimo nove različice omrežij in dobimo novo tabelo končnih del 
+```
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1       315                    227.0000   [No title captured]
+         2       281                    140.0000   COHEN_J(1988)2ND ED.:
+         3      3609                     94.0000   GRIFFIN_L(2000)8:141
+         4      1521                     61.0000   VANDEN_T(2007)23:12
+         5        75                     48.0000   VANDEN_T(2004)91:413
+         6      1513                     47.0000   FLECKSMI_S(1992)6:120
+         7      1520                     44.0000   VANDEN_T(2003)97:731
+         8      1519                     44.0000   VANDEN_T(2004)3:211
+         9     11091                     41.0000   FERRETTI_A(1992)20:203
+        10      8321                     41.0000   WALDEN_M(2015)49:094573
+        11      1596                     40.0000   VANDEN_T(2003)96:423
+        12      1522                     39.0000   VANDEN_T(2006)103:503
+        13     22224                     39.0000   MALONE_T(1993)2:36
+        14      1216                     37.0000   VANDEN_T(2004)18:388
+        15      1435                     36.0000   VANDEN_T(2009)27:949
+        16     18952                     35.0000   WOJTYS_E(1998)26:614
+        17     26803                     32.0000   MCLEAN_S(1999)31:959
+        18     14586                     31.0000   BERNS_G(1992)10:167
+        19     26266                     30.0000   RENSTROM_P(1986)14:83
+        20     18685                     30.0000   BELL_A(1990)23:617
+        21     16809                     30.0000   LINDENFE_T(1994)22:364
+        22      8393                     30.0000   KNAPIK_J(1991)19:76
+        23      1587                     29.0000   DELLO_I(2015)29:835
+        24     11776                     29.0000   KERNOZEK_T(2005)37:1003
+```
