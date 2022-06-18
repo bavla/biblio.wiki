@@ -92,7 +92,15 @@ ER
 ```
 Z ** so označene komentarske vrstice - program WoS2Pajek jih preskoči.
 
-Seznam kandidatov za dopolnjevanje ustvarimo takole:
+
+
+Do seznama končnih del za dopolnitev pridemo takole:
+
+* določimo vektor vhodnih stopenj v omrežju Cite. Ta pove koliko je sklicev na posamezno delo
+* iz tega vektorja izrežemo končna vozlišča
+* izrežemo še podomrežje končnih vozlišč - usklajenost s podvektorjem za izpis/prikaz
+* z gumbom Info za podvektor prikažemo 300 vozlišč z največjo vrednostjo
+
 ```
 preberi omrežje Cite
 preberi razbitje DC
@@ -214,14 +222,6 @@ Za pridobivanje manjkajočih opisov se izkaže za učinkovito naslednja pot:
 
 
 
-
-
-Do seznama končnih del za dopolnitev pridemo takole:
-
-* določimo vektor vhodnih stopenj v omrežju Cite. Ta pove koliko je sklicev na posamezno delo
-* iz tega vektorja izrežemo končna vozlišča
-* izrežemo še podomrežje končnih vozlišč - usklajenost s podvektorjem za izpis/prikaz
-* z gumbom Info za podvektor prikažemo 300 vozlišč z največjo vrednostjo
 
 ## Drugo dopolnjevanje
 
