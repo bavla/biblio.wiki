@@ -267,9 +267,17 @@ zamenjamo z
 ** AU Van Den Tillaar, R
 AU VANDEN, T
 ```
-
+Ponovno ustvarimo omrežja za dopolnjene podatke. Skoraj pri koncu smo:
 
 ```
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1       313                    227.0000   [No title captured]
+         2     11073                     31.0000   GRAY_J(1985)6:314
+         3      4664                     30.0000   ZELISKO_J(1982)10:297
+         4     17258                     30.0000   BJORDAL_J(1997)25:341
+         5     16361                     29.0000   MEYER_E(2008)41:3377
+...
 ```
 
 
