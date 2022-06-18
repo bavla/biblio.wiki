@@ -254,7 +254,7 @@ Z dopolnjenimi podatki ustvarimo nove različice omrežij in dobimo novo tabelo 
         23      1587                     29.0000   DELLO_I(2015)29:835
         24     11776                     29.0000   KERNOZEK_T(2005)37:1003
 ```
-Nekaj del je novih in je potrebno dodati njihove opise. Za nekaj del pa je potrebno popraviti njihove opise tako, da dajo pričakovano ime kratko ime. Kar nekaj imen del vsebuje prvega avtorja VANDEN_T. Ta izhaja iz van den Tillaar, Roland. Opise "popravimo" tako, da
+Nekaj del je novih in je potrebno dodati njihove opise. Za nekaj del pa je potrebno popraviti njihove opise tako, da dajo pričakovano kratko ime. Kar nekaj imen del vsebuje prvega avtorja VANDEN_T. Ta izhaja iz van den Tillaar, Roland. Opise "popravimo" tako, da
 ```
 AU Van Den Tillaar, R
 ```
@@ -264,7 +264,6 @@ zamenjamo z
 AU VANDEN, T
 ```
 Ponovno ustvarimo omrežja za dopolnjene podatke. Skoraj pri koncu smo:
-
 ```
       Rank    Vertex                       Value   Id
 --------------------------------------------------------
@@ -275,7 +274,69 @@ Ponovno ustvarimo omrežja za dopolnjene podatke. Skoraj pri koncu smo:
          5     16361                     29.0000   MEYER_E(2008)41:3377
 ...
 ```
+## Tretje dopolnjevanje
 
+Vsa tri dela najdemo na PubMed in nato v WoS. Ponovno z WoS2Pajek ustvarimo dopolnjena omrežja in dobimo tabelo
 
 ```
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1       313                    227.0000   [No title captured]
+         2     16359                     29.0000   MEYER_E(2008)41:3377
+         3      1576                     29.0000   DELLO_I(2015)29:835
+```
+Iz poročila programa WoS2Pajek izvemo
+```
+>>> 
+========= RESTART: C:\Users\vlado\work2\mark\Sco2WoS\WoS2Pajek15.pyw =========
+
+*** WoS2Pajek 1.5 
+by V. Batagelj, February 23, 2017 / March 23, 2007
+
+WoS2Pajek parameters
+WoS  dir:  C:\Users\vlado\work2\mark\Sco2WoS
+ML   dir:  c:\Python27\Lib\site-packages\MontyLingua-2.1\Python
+Proj dir:  C:/Users/vlado/work2/mark/Sco2WoS
+WoS file:  C:/Users/vlado/work2/mark/Sco2WoS/handball2.WOS
+MaxNum  :  200000
+step    :  250
+ISI name:  False
+clean   :  True
+keywords:  [True, True, True, True]
+titles  :  True
+index   :  True
+
+****** MontyLingua v.2.1 ******
+...
+started: Sat Jun 18 03:32:19 2022
+
+>>>  Handball data from WoS
+...
+2992 : BERNS_G(1992)10:167  -  2022-06-18 03:34:27.426000
+>>> End of processing of WoS file
+number of works      =  57422
+number of authors    =  34271
+number of journals   =  6862
+number of keywords   =  15129
+number of records    =  2992
+number of duplicates =  8
+clean WoS data  : clean.WoS
+works + titles  : titles.csv
+works index file: vtxIndex.txt
+
+*** FILES:
+year of publication partition: C:/Users/vlado/work2/mark/Sco2WoS\Year.clu
+described / cited only partition: C:/Users/vlado/work2/mark/Sco2WoS\DC.clu
+number of pages vector: C:/Users/vlado/work2/mark/Sco2WoS\NP.vec
+citation network: C:/Users/vlado/work2/mark/Sco2WoS\Cite.net
+works X journals network: C:/Users/vlado/work2/mark/Sco2WoS\WJ.net
+works X keywords network: C:/Users/vlado/work2/mark/Sco2WoS\WK.net
+works X authors  network: C:/Users/vlado/work2/mark/Sco2WoS\WA.net
+finished: Sat Jun 18 03:34:29 2022
+time used:  0:02:10.210000
+***
+```
+
+```
+
 ```
