@@ -48,14 +48,13 @@ Density [loops allowed] = 0.00003274
 Average Degree = 3.69408595
 ```
 
-### Dopolnjevanje omrežja
+### Prvo dopolnjevanje podatkov
 
-Omrežje dopolnimo tako, da podatkom iz WoS dodamo opise končnih (cited-only) del, na katerih se druga dela zelo pogosto sklicujejo. Podatke o posameznem končnem delu poiščemo na Googlu in dodamo naslednje podatke
-
+Omrežje dopolnimo tako, da podatkom iz WoS dodamo opise končnih (cited-only) del, na katerih se druga dela zelo pogosto sklicujejo. Podatke o posameznem končnem delu poiščemo v WoSu in shranimo pripadajoči zapis. Če ga tam ne najdemo, ga poiščemo na Googlu in dodamo naslednje podatke
 ```
 PT J
 AU Priimek1, Z
-   Priimek2, Z
+   Priimek2, Z 
    Priimek3, Z
    Priimek4, Z
 TI Naslov
@@ -70,48 +69,30 @@ BP prvastran
 EP zadnjastran
 ER
 ```
-
-Na primer za delo HEWETT_T(2005)33:492
+Na primer za delo ZAPARTID_I(2009)2:22
 
 ```
-** HEWETT_T(2005)33:492
-** https://pubmed.ncbi.nlm.nih.gov/15722287/
+** 83 ZAPARTID_I(2009)2:22
+** https://opensportssciencesjournal.com/contents/volumes/V2/TOSSJ-2-22/TOSSJ-2-22.pdf
 PT J
-AU Hewett, T E
-   Myer, G D
-   Ford, K R 
-   Heidt, R S Jr
-   Colosimo, A J 
-   McLean, S G 
-   van den Bogert, A J 
-   Paterno, M V 
-   Succop, P 
-TI Biomechanical measures of neuromuscular control and valgus loading of the knee predict anterior cruciate 
-   ligament injury risk in female athletes: a prospective study
-SO Am J Sports Med
+AU Zapartidis, Ilias
+   Vareltzis, Ioannis  
+   Gouvali, Marina  
+   Kororos, Panagiotis 
+TI Physical Fitness and Anthropometric Characteristics in Different Levels of Young Team Handball Players
+SO The Open Sports Sciences Journal
 LA English
 DT Article
-DE Adolescent; Anterior Cruciate Ligament; Injuries; Basketball; Biomechanical Phenomena; methods; Epidemiologic Methods;
-   Female; Humans; Kinesis; Knee Injuries; etiology; Knee Injuries; physiopathology; Knee Joint; physiopathology; Rotation;
-   Rupture; etiology; Sex Factors; Soccer; Task Performance and Analysis; Weight-Bearing
-PY 2005
-VL 33
-IS 4
-BP 492
-EP 501
+DE compare physical fitness; anthropometric characteristics; Greek national team; male; female; young handball players; stature ; hand spread; arm span; ball velocity 
+PY 2009
+VL 2
+BP 22
+EP 28
 ER
 ```
 Z ** so označene komentarske vrstice - program WoS2Pajek jih preskoči.
 
-Do seznama končnih del za dopolnitev pridemo takole:
-
-* določimo vektor vhodnih stopenj v omrežju Cite. Ta pove koliko je sklicev na posamezno delo
-* iz tega vektorja izrežemo končna vozlišča
-* izrežemo še podomrežje končnih vozlišč - usklajenost s podvektorjem za izpis/prikaz
-* z gumbom Info za podvektor prikažemo 300 vozlišč z največjo vrednostjo
-
-# Navodila
-
+Seznam kandidatov za dopolnjevanje ustvarimo takole:
 ```
 preberi omrežje Cite
 preberi razbitje DC
@@ -223,11 +204,26 @@ Dobimo naslednjo tabelo
         95     16396                     30.0000   CERULLI_G(2003)11:307
         96      1605                     29.0000   DELLO_I(2015)29:835
 ```
+Odločimo se, da bomo podatke dopolnili z opisi končnih del z vsaj 30 sklici nanje.
+
 Za pridobivanje manjkajočih opisov se izkaže za učinkovito naslednja pot:
   - ker je večina opisov na PubMed, poiščem povezavo z Googlom
   - nato grem v WoS in poiščem opis z ustrezno številko s PubMed
   - najdeni zadetek shranim v Marked list
   - na koncu vse zadetke iz Marked list izvozim na datoteko
+
+
+
+
+
+Do seznama končnih del za dopolnitev pridemo takole:
+
+* določimo vektor vhodnih stopenj v omrežju Cite. Ta pove koliko je sklicev na posamezno delo
+* iz tega vektorja izrežemo končna vozlišča
+* izrežemo še podomrežje končnih vozlišč - usklajenost s podvektorjem za izpis/prikaz
+* z gumbom Info za podvektor prikažemo 300 vozlišč z največjo vrednostjo
+
+## Drugo dopolnjevanje
 
 Z dopolnjenimi podatki ustvarimo nove različice omrežij in dobimo novo tabelo končnih del 
 ```
