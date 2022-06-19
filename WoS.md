@@ -344,6 +344,9 @@ time used:  0:02:10.210000
 > firstChs <- function(x) paste(firstCh(strsplit(x," ")[[1]]),collapse="")
 > twoChs <- function(x) paste(twoCh(strsplit(x," ")[[1]]),collapse="")
 > s <- "INT J HIST SPORT"
+> strsplit(s," ")
+[[1]]
+[1] "INT"   "J"     "HIST"  "SPORT"
 > firstChs(s)
 [1] "IJHS"
 > twoChs(s)
