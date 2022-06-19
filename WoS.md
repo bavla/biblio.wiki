@@ -341,9 +341,9 @@ time used:  0:02:10.210000
 V seznamu virov se posamezni časopis pojavlja zapisan (pogosto okrajšano) na več načinov. Na primer Collegium Antropologicum ***
 Kako razpoznati vse pojavitve imena nekega časopisa kot primerke istega časopisa?
 
-Precej verjetno je, da je eno-značna koda sestavljena iz prvih črk besed, ki sestavljajo ime, enaka za vse primerke. Notranje razlikovanje lahko vnesemo z dvo-značno kodo sestavljeno iz po prvih dveh črk vsake besede (oziroma prve črke, če je beseda enočrkovna - npr. J kot okrajšava za Journal.
+Precej verjetno je, da je eno-značna koda sestavljena iz prvih črk besed, ki sestavljajo ime, enaka za vse primerke. Notranje razlikovanje lahko vnesemo z dvo-značno kodo sestavljeno iz po prvih dveh črk vsake besede (oziroma prve črke, če je beseda enočrkovna - npr. J kot okrajšava za Journal).
 
-Imena časopisov nato uredimo po obeh kodah in s pregledom tako dobljenih skupin odločimo katera imena pripadajo istemu časopisu. Pri večjih množicah časopisov se lahko odločimo, da se bomo posvetili le dovolj pomembnim skupinam, na katere je dovolj sklicev.
+Imena časopisov nato uredimo po obeh kodah in s pregledom tako dobljenih skupin "ročno" odločimo katera imena pripadajo istemu časopisu. Pri večjih množicah časopisov se lahko odločimo, da se bomo posvetili le dovolj pomembnim skupinam, na katere je dovolj sklicev.
 
 Pri določanju kod nam bodo prišle prav naslednje funkcije
 ```
