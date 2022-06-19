@@ -339,5 +339,34 @@ time used:  0:02:10.210000
 ## Identifikacija časopisov
  
 ```
+> firstCh <- function(x) ifelse(nchar(x)>0,substr(x,1,1),"€")
+> twoCh <- function(x) substr(x,1,2)
+> firstChs <- function(x) paste(firstCh(strsplit(x," ")[[1]]),collapse="")
+> twoChs <- function(x) paste(twoCh(strsplit(x," ")[[1]]),collapse="")
+> s <- "INT J HIST SPORT"
+> firstChs(s)
+[1] "IJHS"
+> twoChs(s)
+[1] "INJHISP"
+>
+```
+
+```
+
+```
+
+```
+
+```
+
+```
+
+```
+
+```
+
+```
+
+```
 
 ```
