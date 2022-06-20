@@ -361,11 +361,83 @@ Pri določanju kod nam bodo prišle prav naslednje funkcije
 [1] "INJHISP"
 >
 ```
-
+Ustvarjanje razpredelnice s kandidati za ročno prepoznavo imen istega časopisa sem na novo sprogramiral.
 ```
+# ERjournal.R : Entity Recognition / journals
+# http://vladowiki.fmf.uni-lj.si/doku.php?id=ru:dm:sn:jeq
+# https://github.com/bavla/biblio/wiki/mark#%C4%8Casopisi
+# https://github.com/bavla/biblio/wiki/kodiranje-revij-(journals)
+# https://github.com/bavla/biblio/wiki/WoS#identifikacija-%C4%8Dasopisov
 
+# wdir <- "C:/Users/markb/OneDrive/Vlado/Pajek/Novi fajli/Journal"
+wdir <- "C:/Users/vlado/work2/mark/Sco2WoS/satur30"
+
+# one- and two- character code functions
+firstCh <- function(x) ifelse(nchar(x)>0,substr(x,1,1),"€")
+twoCh <- function(x) substr(x,1,2)
+firstChs <- function(x) paste(firstCh(strsplit(x," ")[[1]]),collapse="")
+twoChs <- function(x) paste(twoCh(strsplit(x," ")[[1]]),collapse="")
+
+setwd(wdir)
+# in Pajek input WJ.net and from Info
+jt <- 64284  # num of vertices in WJ
+jf <- 57422  # num of rows/works in WJ
+nj <- jt-jf  # num of columns/journals in WJ
+
+# read journal labels
+# skip the first two lines + jf row-labels +  *****
+A <- read.table("WJ.net",skip=jf+3,nrows=nj-1,stringsAsFactors=FALSE) 
+head(A) 
+tail(A)
+dim(A)
+min(A$V1)  # first node:journal
+max(A$V1)  # last node:journal
+
+V <- A$V1  # node:journal IDs
+T <- A$V2  # journal labelj
+K1 <- sapply(T,firstChs)   # one-character codes
+K2 <- sapply(T,twoChs)     # two-character codes
+
+# reorder journals with respect to their (one,two)-codes
+K <- paste(K1,K2,sep=":"); k <- order(K)
+nr <- length(k)
+
+head(T)
+head(Ko)
+To[1]
+
+# read weighted indegrees computed in Pajek from Cite*WJ
+F <- read.table("widegWciJ.vec",skip=1,stringsAsFactors=FALSE)$V1
+tail(F)
+length(F)
+w <- F[(jf+2):jt]
+
+# reordered journals data frame
+Jo <- data.frame(i=k,v=V[k],f=w[k],one=K1[k],two=K2[k],T=T[k])
+row.names(Jo) <- 1:nrow(Jo)
+write.csv(Jo,file="Jo.csv")
+
+# identify multiple codes classes and compute sums of their frequencies
+C <- S <- rep(0,nr)
+ena <- ""; dva <- ""; c <- 0
+for(i in 1:nr){
+  if((Jo$one[i]==ena)&&(Jo$two[i]==dva)) {
+    if(C[i-1]==0) {c <- c+1; C[i-1] <- c; S[c] <- Jo$f[i-1]}
+    C[i] <- c; S[c] <- S[c] + Jo$f[i]
+  } else {ena <- Jo$one[i]; dva <- Jo$two[i]}
+}
+
+# exclude classes with the sum bellow a given threshold
+OK <- rep(FALSE,nr)
+for(i in 1:nr) {
+  j <- C[i]
+  if(j>0) if(S[j]>=20) {OK[i] <- TRUE}
+}
+J <- Jo[OK,]
+dim(J)
+write.csv(J,file="Journals20.csv")
 ```
-
+Razpredelnico  Journals20.csv  moramo "ročno" pregledati.
 ```
 
 ```
