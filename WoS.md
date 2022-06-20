@@ -394,7 +394,7 @@ min(A$V1)  # first node:journal
 max(A$V1)  # last node:journal
 
 V <- A$V1  # node:journal IDs
-T <- A$V2  # journal labelj
+T <- A$V2  # journal label
 K1 <- sapply(T,firstChs)   # one-character codes
 K2 <- sapply(T,twoChs)     # two-character codes
 
@@ -403,8 +403,6 @@ K <- paste(K1,K2,sep=":"); k <- order(K)
 nr <- length(k)
 
 head(T)
-head(Ko)
-To[1]
 
 # read weighted indegrees computed in Pajek from Cite*WJ
 F <- read.table("widegWciJ.vec",skip=1,stringsAsFactors=FALSE)$V1
