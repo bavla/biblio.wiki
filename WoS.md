@@ -336,6 +336,76 @@ finished: Sat Jun 18 03:34:29 2022
 time used:  0:02:10.210000
 ***
 ```
+
+
+## Okleščena omrežja
+
+Dela, ki so citirana manj kot k-krat ne štejejmo kot pomembna, zato jih izločimo. Torej ohranimo zadetke in končna dela, na katera obstaja vsaj k sklicov
+To opisuje ustvarjeno razbitje OK.
+
+Postopek
+* Prebremo omrežje CiteS
+* Preberemo razbitje DC, ki določa zadetke
+* Določimo vektor vhodnih stopenj za CiteS
+* Izberemo k, v našem primeru smo see odločili za k=2
+* Vektor vhodnih stopenj predelamo v razbitje glede na k-1
+Vector/make partition/by intervals/selected threshold[k-1]
+Dobimo razbitje z razredoma 1 in 2, 2 označuje ustrezna vozlišča
+* Predelamo ga v dvojiško razbitje
+Partition/Binarize partition[2]
+* V dvojiško razbitje predelamo še razbitje DC
+Partition/Binarize partition[1-*]
+* obe razbitji združimo v OK
+partitions/max(first, second)
+* preimenujemo razbitje v OK
+
+### CiteR
+* Izberemo CiteS
+* Izrežemo z razbitjem OK
+Operations/Network+partition/extract[1-*]
+* Shrani kot CiteR
+
+### WAr
+* najprej iz WA izločimo večkratne povezave in poimenujemo omrežje WAn
+* v info WAn pogledamo število stolpcev (avtorjev)
+* ustvarimo konstantno razbitje za avtorje
+partition/create constant partition/[Dimensions = 34271(število stolpcev), Constant = 1]
+* združimo razbitji OK in konstantno
+izberi OK kot prvo in konstantno kot drugo
+partitions/Fuse
+* izrežemo podomrežje WAr
+operations/netwrok + partition/extract/[1-*]
+* shranimo omrežje WAr kot omrežje
+
+### WJr
+* najprej iz WJ izločimo večkratne povezave in poimenujemo omrežje WJn
+* v info WJn pogledamo število stolpcev (avtorjev)
+* ustvarimo konstantno razbitje za avtorje
+partition/create constant partition/[Dimensions = 6862(število stolpcev), Constant = 1]
+* združimo razbitji OK in konstantno
+izberi OK kot prvo in konstantno kot drugo
+partitions/Fuse
+* izrežemo podomrežje WJr
+operations/netwrok + partition/extract/[1-*]
+* shranimo omrežje WJr kot omrežje
+
+### WJr
+* najprej iz WK izločimo večkratne povezave in poimenujemo omrežje WKn
+* v info WKn pogledamo število stolpcev (avtorjev)
+* ustvarimo konstantno razbitje za avtorje
+partition/create constant partition/[Dimensions = 15129(število stolpcev), Constant = 1]
+* združimo razbitji OK in konstantno
+izberi OK kot prvo in konstantno kot drugo
+partitions/Fuse
+* izrežemo podomrežje WKr
+operations/netwrok + partition/extract/[1-*]
+* shranimo omrežje WKr kot omrežje
+
+
+
+
+
+
 ## Identifikacija časopisov
 
 V seznamu virov se posamezni časopis pojavlja zapisan (pogosto okrajšano) na več načinov. Na primer Collegium Antropologicum ***
