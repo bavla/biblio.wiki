@@ -587,7 +587,7 @@ jouC <- file("revije.clu","w")
 cat(paste("*vertices ",nj,sep=""),clu,sep="\n",file=jouC)
 close(jouC)
 ```
-
+Uporabimo https://github.com/bavla/biblio/wiki/mark#postopek-v-pajku-za-pridobitev-skr%C4%8Denega-omre%C5%BEja za krčenje omrežja
 
 
 
