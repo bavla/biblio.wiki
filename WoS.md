@@ -589,7 +589,7 @@ close(jouC)
 ```
 Uporabimo https://github.com/bavla/biblio/wiki/mark#postopek-v-pajku-za-pridobitev-skr%C4%8Denega-omre%C5%BEja za krčenje omrežja
 
-### Največkrat citirane revije (najvišje vhodne stopnje)
+### Največkrat citirane revije (najvišje vhodne stopnje WJshrink)
 ```
 Rank    Vertex                       Value   Id
 --------------------------------------------------------
@@ -645,12 +645,252 @@ Rank    Vertex                       Value   Id
         50     57757                    124.0000   #J APPL BIOMECH
 ```
 
+### Največkrat citirane revije (najvišje vhodne stopnje WJrshrink)
+```
+Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1     15936                   2334.0000   *****
+         2     15986                    791.0000   #AM J SPORTS MED
+         3     16033                    781.0000   J STRENGTH COND RES
+         4     16001                    491.0000   #J SPORT SCI
+         5     15985                    487.0000   #BR J SPORTS MED
+         6     16030                    404.0000   #MED SCI SPORT EXER
+         7     15998                    370.0000   #SPORTS MED
+         8     16003                    290.0000   #SCAND J MED SCI SPOR
+         9     15992                    241.0000   #INT J SPORTS MED
+        10     16279                    194.0000   #J ATHL TRAINING
+        11     16063                    177.0000   J SCI MED SPORT
+        12     15990                    168.0000   #J SPORT MED PHYS FIT
+        13     16014                    159.0000   #J ORTHOP SPORT PHYS
+        14     16121                    155.0000   #J BIOMECH
+        15     16241                    153.0000   #J SPORT EXERCISE PSY
+        16     15965                    143.0000   #EUR J APPL PHYSIOL
+        17     16035                    136.0000   INT J SPORT PHYSIOL
+        18     16099                    133.0000   KNEE SURG SPORT TR A
+        19     16059                    131.0000   #J HUM KINET
+        20     16322                    117.0000   PSYCHOL SPORT EXERC
+        21     15996                    117.0000   #J SPORT SCI MED
+        22     15999                    115.0000   #RES Q EXERCISE SPORT
+        23     16010                    104.0000   PERCEPT MOTOR SKILL
+        24     16047                    102.0000   CLIN J SPORT MED
+        25     16028                     98.0000   J APPL PHYSIOL
+        26     16222                     95.0000   #EUR J SPORT SCI
+        27     16122                     92.0000   #CLIN BIOMECH
+        28     16135                     88.0000   J BONE JOINT SURG AM
+        29     16008                     82.0000   #REV PSICOLOGIA DEPOR
+        30     16067                     79.0000   #INT J SPORTS PSYCHOL
+        31     16050                     71.0000   INT J PERF ANAL SPOR
+        32     16463                     70.0000   #J ORTHOPAED RES
+        33     16270                     67.0000   #J APPL BIOMECH
+        34     16096                     67.0000   #COLLEGIUM ANTROPOL
+        35     16086                     67.0000   #J APPL SPORT PSYCHOL
+        36     16159                     66.0000   PHYS THER SPORT
+        37     16443                     66.0000   J SPORT REHABIL
+        38     15994                     61.0000   #INT J SPORTS SCI COA
+        39     16094                     60.0000   #SPORT PSYCHOL
+        40     16578                     60.0000   INT J ENV RES PUB HE
+        41     15981                     59.0000   E-BALONMANO COM
+        42     16153                     56.0000   #HUM MOVEMENT SCI
+        43     16058                     56.0000   EUR J APPL PHYSIOL O
+        44     16013                     56.0000   #ARTHROSCOPY
+        45     16243                     55.0000   #SPORT BIOMECH
+        46     16286                     52.0000   STRENGTH COND J
+        47     16124                     51.0000   #SPORTVERLETZ SPORTSC
+        48     16281                     49.0000   INT J SPORTS PHYS TH
+        49     16023                     48.0000   SPORTS HEALTH
+        50     16465                     48.0000   #J ELECTROMYOGR KINES
 ```
 
+### Najbolj aktivni avtorji
+```
+Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1     17559                     93.0000   HEWETT_T
+         2     17029                     81.0000   MYER_G
+         3     17049                     79.0000   BAHR_R
+         4     16364                     66.0000   MYKLEBUS_G
+         5     16789                     54.0000   HERMASSI_S
+         6     16565                     47.0000   BUCHHEIT_M
+         7     17658                     46.0000   FORD_K
+         8     16910                     44.0000   SCHWESIG_R
+         9     16437                     43.0000   CHELLY_M
+        10     17889                     40.0000   KROSSHAU_T
+        11     17490                     38.0000   GABBETT_T
+        12     21519                     37.0000   SHULTZ_S
+        13     16323                     36.0000   ENGEBRET_L
+        14     16211                     36.0000   KRUSTRUP_P
+        15     16188                     33.0000   WAGNER_H
+        16     19777                     33.0000   SHEPHARD_R
+        17     16000                     31.0000   MENEZES_R
+        18     17650                     31.0000   AAGAARD_P
+        19     25109                     30.0000   GARRETT_W
+        20     15989                     29.0000   VANDEN_T
+        21     18801                     28.0000   IBANEZ_S
+        22     17321                     28.0000   STEFFEN_K
+        23     21808                     27.0000   BEYNNON_B
+        24     17924                     27.0000   WILLIAMS_A
+        25     16948                     27.0000   YOUNG_W
+        26     16931                     27.0000   GONZALEZ_J
+        27     16431                     27.0000   BAKER_J
+        28     16064                     26.0000   MALINA_R
+        29     15938                     26.0000   [ANONYMO
+        30     18764                     26.0000   SCHORER_J
+        31     19012                     25.0000   GOMEZ-LO_M
+        32     16566                     25.0000   CASTAGNA_C
+        33     16141                     24.0000   MICHALSI_L
+        34     19353                     24.0000   YU_B
+        35     18744                     24.0000   LOTURCO_I
+        36     18327                     24.0000   CHAMARI_K
+        37     16419                     24.0000   BENCKE_J
+        38     19252                     23.0000   COOLS_A
+        39     17891                     23.0000   MCLEAN_S
+        40     17593                     23.0000   DUDA_J
+        41     17130                     23.0000   VULETA_D
+        42     19335                     22.0000   PADUA_D
+        43     16197                     21.0000   BOSCO_C
+        44     20866                     21.0000   SOUISSI_N
+        45     18693                     21.0000   ABERNETH_B
+        46     18685                     21.0000   BEHM_D
+        47     16939                     21.0000   KRAEMER_W
+        48     16934                     21.0000   HAKKINEN_K
+        49     16854                     21.0000   KRISTIAN_E
+        50     16302                     20.0000   HASTIE_P
 ```
 
+
+### Največkrat citirana dela
+```
+Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1       499                    303.0000   OLSEN_O(2004)32:1002
+         2      1180                    280.0000   HEWETT_T(2005)33:492
+         3       228                    278.0000   MYKLEBUS_G(2003)13:71
+         4      1047                    209.0000   HEWETT_T(1999)27:699
+         5       492                    197.0000   KOGA_H(2010)38:2218
+         6      1173                    190.0000   BODEN_B(2000)23:573
+         7      1988                    186.0000   KROSSHAU_T(2007)35:359
+         8       139                    185.0000   GOROSTIA_E(2005)26:225
+         9       167                    168.0000   [No title captured]
+        10      1051                    160.0000   MANDELBA_B(2005)33:1003
+        11       683                    153.0000   ARENDT_E(1995)23:694
+        12      2521                    142.0000   HEWETT_T(1996)24:765
+        13       145                    141.0000   KARCHER_C(2014)44:797
+        14       134                    140.0000   COHEN_J(1988)2ND ED.:
+        15       309                    126.0000   MYKLEBUS_G(1998)8:149
+        16       141                    126.0000   HOPKINS_W(2009)41:3
+        17       695                    124.0000   OLSEN_O(2005)330:449
+        18      6123                    123.0000   MARKOLF_K(1995)13:930
+        19        87                    123.0000   GOROSTIA_E(2006)38:357
+        20      1046                    123.0000   CARAFFA_A(1996)4:19
+        21       125                    121.0000   POVOAS_S(2012)26:3365
+        22      1178                    111.0000   FORD_K(2003)35:1745
+        23       128                    106.0000   WAGNER_H(2014)13:808
+        24       697                    100.0000   PETERSEN_W(2005)125:614
+        25      6346                     95.0000   AGEL_J(2005)33:524
+        26       720                     94.0000   WEDDERKO_N(1999)9:41
+        27      2375                     94.0000   GRIFFIN_L(2000)8:141
+        28      1182                     94.0000   MALINZAK_R(2001)16:438
+        29       524                     94.0000   MICHALSI_L(2013)34:590
+        30       484                     88.0000   GRANADOS_C(2007)28:860
+        31      6046                     86.0000   HEIDT_R(2000)28:659
+        32      3617                     82.0000   MYER_G(2005)19:51
+        33      2943                     79.0000   SODERMAN_K(2000)8:356
+        34       191                     78.0000   SEIL_R(1998)26:681
+        35       431                     77.0000   MARQUES_M(2006)20:563
+        36      3960                     76.0000   HEWETT_T(2009)43:417
+        37      7488                     76.0000   CHAPPELL_J(2002)30:261
+        38       230                     74.0000   VANMECHE_W(1992)14:82
+        39       330                     72.0000   CHAOUACH_A(2009)27:151
+        40       433                     70.0000   MARQUES_M(2007)2:414
+        41      1315                     67.0000   GILCHRIS_J(2008)36:1476
+        42      1985                     66.0000   GRIFFIN_L(2006)34:1512
+        43       318                     66.0000   RENSTROM_P(2008)42:394
+        44      3739                     65.0000   HEWETT_T(2006)34:490
+        45      7448                     63.0000   PFEIFFER_R(2006)88A:1769
+        46       839                     62.0000   LOHMANDE_L(2007)35:1756
+        47       516                     62.0000   WAGNER_H(2011)10:73
+        48      1015                     61.0000   VANDEN_T(2007)23:12
+        49       310                     61.0000   MYKLEBUS_G(1997)7:289
+        50       308                     61.0000   MOLLER_M(2012)46:531
 ```
 
+### Število sooavtorjev
 ```
+ 0     1     2     3     4     5     6     7     8     9    10    11    12    13    15    16    17    19    20    21 
+ 1  13145   404   580   574   469   355   180    99    57    30    18    10     5     1     1     1     1     1     1 
+   23    30 
+    1     1 
+```
+
+### Dela z največjim številom soavtorjev
+```
+ Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1      1985                     30.0000   GRIFFIN_L(2006)34:1512
+         2     12642                     23.0000   ZHANG_J(2021)8:690528
+         3     13651                     21.0000   MAGNUSSE_R(2010)18:98
+         4       318                     20.0000   RENSTROM_P(2008)42:394
+         5      2375                     19.0000   GRIFFIN_L(2000)8:141
+         6      9402                     17.0000   OGASAWAR_I(2021)18:ijerph18189865
+         7     15142                     16.0000   DIAS_E(2021)59:1294
+         8      7600                     15.0000   KISS_O(2021)16:0249923
+         9     14864                     13.0000   DURMIC_T(2017)243:311
+        10     14840                     13.0000   UPHAM_K(2020)17:230
+```
+
+Največkrat uporabljeni keywordi (WKr)
+```
+Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1     15944                   2888.0000   handball
+         2     16015                   2213.0000   study
+         3     15994                   2033.0000   player
+         4     15946                   1803.0000   sport
+         5     15996                   1799.0000   result
+         6     16104                   1651.0000   team
+         7     16222                   1490.0000   use
+         8     16234                   1392.0000   performance
+         9     16200                   1208.0000   athlete
+        10     16168                   1197.0000   0
+        11     16099                   1142.0000   analysis
+        12     16088                   1114.0000   difference
+        13     16041                   1089.0000   training
+        14     16006                   1072.0000   1
+        15     16243                   1062.0000   test
+        16     16515                   1036.0000   2
+        17     16114                   1031.0000   injury
+        18     16178                   1026.0000   method
+        19     16044                   1014.0000   aim
+        20     16165                    994.0000   female
+        21     16155                    993.0000   conclusion
+        22     16203                    984.0000   p
+        23     16280                    974.0000   significant
+        24     15943                    940.0000   year
+        25     16059                    916.0000   group
+        26     16507                    914.0000   effect
+        27     16537                    900.0000   3
+        28     16043                    891.0000   age
+        29     16326                    881.0000   male
+        30     16247                    868.0000   elite
+        31     16252                    867.0000   level
+        32     16157                    848.0000   compare
+        33     16251                    824.0000   physical
+        34     15993                    817.0000   measure
+        35     16463                    806.0000   time
+        36     16169                    805.0000   perform
+        37     16122                    797.0000   different
+        38     16221                    782.0000   increase
+        39     16500                    772.0000   <
+        40     16275                    750.0000   soccer
+        41     16213                    747.0000   high
+        42     16529                    722.0000   risk
+        43     16332                    713.0000   5
+        44     16186                    699.0000   lower
+        45     16156                    697.0000   control
+        46     16293                    689.0000   4
+        47     16037                    680.0000   purpose
+        48     16488                    673.0000   strength
+        49     16458                    666.0000   6
+        50     16531                    663.0000   datum
 
 ```
