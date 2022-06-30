@@ -563,7 +563,7 @@ s
 wdir <- "C:/Users/markb/OneDrive/Vlado/Pajek/Novi fajli/Journal"
 
 setwd(wdir)
-jt <- 64284; jf <- 57422
+jt <- 64284; jf <- 57422 #preberemo iz WJ.net
 nj <- jt-jf
 D <- read.table("jpurnal2020.csv", sep=";", stringsAsFactors = FALSE, header = TRUE)
 tail(D)
@@ -587,6 +587,7 @@ jouC <- file("revije.clu","w")
 cat(paste("*vertices ",nj,sep=""),clu,sep="\n",file=jouC)
 close(jouC)
 ```
+
 
 
 
