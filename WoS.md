@@ -506,9 +506,58 @@ dim(J)
 write.csv(J,file="Journals20.csv")
 ```
 Razpredelnico  Journals20.csv  moramo "ročno" pregledati.
-```
 
 ```
+wdir <- "C:/Users/markb/OneDrive/Vlado/Pajek/Novi fajli/Journal"
+
+setwd(wdir)
+
+d <- read.csv("Jpurnal202.csv", header = TRUE, sep = ";")
+
+dim(d)
+head(d)
+
+
+dt <- d$T
+head(dt)
+
+l <- nchar(dt)
+
+s <- d[l<=5,]
+head(s)
+dim(s)
+
+s
+```
+```
+4        52  150 57573   1   A  AP1  APAQ                      Adapted Physical Activity Quarterly (APAQ)        
+7        55 2493 59916   1   A  AP4  APES                                                            Apes        
+9        57 4039 61462   2   A  AP6 APMIS  Acta Pathologica, Microbiologica, et Immunologica Scandinavica        
+17       65 5420 62843   1   A  AR6 ARBOR                                                           Arbor        
+83      823  766 58189 110   B  BO1  BONE                                                            Bone        
+107    1105 4867 62290   5   C  CL5  CLIN                                                         Clinics        
+115    1113 4683 62106   1   C  CO7  CORR                      Clinical Orthopaedics and Related Research        
+209    2335 4265 61688   2   H  HA6  HAND                                                            HAND        
+215    2341 1760 59183  12   H  HE4 HEART                                                           Heart        
+216    2342 3004 60427   4   H  HE5  HERZ                                                            Herz        
+232    2529 3692 61115   1   I  IN7   INT                                                               *        
+391    4275 6681 64104   1   L  LA8  LAIT                           Le Lait, Dairy Science and Technology        
+403    4372 3989 61412   0   M  ME7 MECKA                                                               *        
+459    4700 4888 62311   2   N NE18  NEWS                                                The News Journal        
+479    4888 4519 61942   1   O  OR3 ORBIT                                                           Orbit        
+487    5010  510 57933  29   P  PA1  PAIN                                                            PAIN        
+489    5012 1759 59182   2   P  PA3  PACE                    Pacing and Clinical Electrophysiology (PACE)        
+496    5019 1786 59209   2   P  PE4 PEERJ                                                           PeerJ        
+569    5520   73 57496  48   R  RE1 RETOS                                                           Retos        
+576    5527 3294 60717   1   R  RE8 REDIE           REDIE: Revista Electrónica de Investigación Educativa        
+579    5530 5282 62705   1   R RE11  REMA                                                            RÉMA        
+615    5964  217 57640  92   S  SP1 SPINE                                               The Spine Journal        
+624    5972 1880 59303   1   S  SP9  SPSR                               The Soviet and Post Soviet Review        
+626    5974 2906 60329   4   S SP11 SPORT                                               The Sport Journal        
+634    5983 1965 59388  13   S  ST3 STAPS                                                           Staps
+```
+
+
 
 ```
 
