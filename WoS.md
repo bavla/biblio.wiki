@@ -589,7 +589,61 @@ close(jouC)
 ```
 Uporabimo https://github.com/bavla/biblio/wiki/mark#postopek-v-pajku-za-pridobitev-skr%C4%8Denega-omre%C5%BEja za krčenje omrežja
 
-
+### Največkrat citirane revije (najvišje vhodne stopnje)
+```
+Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1     57423                  14142.0000   *****
+         2     57520                   1601.0000   J STRENGTH COND RES
+         3     57473                   1445.0000   #AM J SPORTS MED
+         4     57472                   1095.0000   #BR J SPORTS MED
+         5     57488                   1054.0000   #J SPORT SCI
+         6     57517                   1010.0000   #MED SCI SPORT EXER
+         7     57485                    749.0000   #SPORTS MED
+         8     57479                    588.0000   #INT J SPORTS MED
+         9     57490                    576.0000   #SCAND J MED SCI SPOR
+        10     57477                    427.0000   #J SPORT MED PHYS FIT
+        11     57550                    420.0000   J SCI MED SPORT
+        12     57452                    419.0000   #EUR J APPL PHYSIOL
+        13     57515                    416.0000   J APPL PHYSIOL
+        14     57766                    407.0000   #J ATHL TRAINING
+        15     57608                    358.0000   #J BIOMECH
+        16     57501                    345.0000   #J ORTHOP SPORT PHYS
+        17     57586                    328.0000   KNEE SURG SPORT TR A
+        18     57497                    319.0000   PERCEPT MOTOR SKILL
+        19     57728                    315.0000   #J SPORT EXERCISE PSY
+        20     57522                    306.0000   INT J SPORT PHYSIOL
+        21     57486                    292.0000   #RES Q EXERCISE SPORT
+        22     57809                    282.0000   PSYCHOL SPORT EXERC
+        23     57622                    271.0000   J BONE JOINT SURG AM
+        24     57483                    254.0000   #J SPORT SCI MED
+        25     57546                    253.0000   #J HUM KINET
+        26     57534                    249.0000   CLIN J SPORT MED
+        27     57709                    214.0000   #EUR J SPORT SCI
+        28     57495                    205.0000   #REV PSICOLOGIA DEPOR
+        29     57500                    197.0000   #ARTHROSCOPY
+        30     57609                    196.0000   #CLIN BIOMECH
+        31     57554                    184.0000   #INT J SPORTS PSYCHOL
+        32     57545                    168.0000   EUR J APPL PHYSIOL O
+        33     57747                    163.0000   J PERS SOC PSYCHOL
+        34     57573                    163.0000   #J APPL SPORT PSYCHOL
+        35     57581                    161.0000   #SPORT PSYCHOL
+        36     57537                    160.0000   INT J PERF ANAL SPOR
+        37     57640                    159.0000   #HUM MOVEMENT SCI
+        38     57759                    158.0000   GAIT POSTURE
+        39     57773                    157.0000   STRENGTH COND J
+        40     57595                    155.0000   #CLIN SPORT MED
+        41     57481                    149.0000   #INT J SPORTS SCI COA
+        42     58472                    148.0000   #J PHYSIOL-LONDON
+        43     57930                    141.0000   J SPORT REHABIL
+        44     57588                    139.0000   #PHYS SPORTSMED
+        45     57950                    138.0000   #J ORTHOPAED RES
+        46     57646                    137.0000   PHYS THER SPORT
+        47     57589                    137.0000   #ARCH PHYS MED REHAB
+        48     57952                    136.0000   #J ELECTROMYOGR KINES
+        49     57668                    131.0000   #EXP BRAIN RES
+        50     57757                    124.0000   #J APPL BIOMECH
+```
 
 ```
 
