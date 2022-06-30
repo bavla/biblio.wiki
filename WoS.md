@@ -556,10 +556,39 @@ s
 626    5974 2906 60329   4   S SP11 SPORT                                               The Sport Journal        
 634    5983 1965 59388  13   S  ST3 STAPS                                                           Staps
 ```
-
-
+### Krčenje omrežja
 
 ```
+#končno razbitje časopisov
+wdir <- "C:/Users/markb/OneDrive/Vlado/Pajek/Novi fajli/Journal"
+
+setwd(wdir)
+jt <- 64284; jf <- 57422
+nj <- jt-jf
+D <- read.table("jpurnal2020.csv", sep=";", stringsAsFactors = FALSE, header = TRUE)
+tail(D)
+
+head(D)
+f <- D[,c(2,3,4,6,7)]
+head(f)
+names(f) <- c("i","node","f","code","name")
+head(f)
+
+clu <- 1:nj; key <- "****" 
+
+for(r in 1:nrow(f)) if(f$code[r]==key) clu[f$node[r]-jf] <- jClass else 
+  +   {key <- f$code[r]; jClass <- f$node[r] - jf}
+
+clu[1:20]
+length(table(clu))
+length(clu)
+jouC <- file("revije.clu","w")
+
+cat(paste("*vertices ",nj,sep=""),clu,sep="\n",file=jouC)
+close(jouC)
+```
+
+
 
 ```
 
