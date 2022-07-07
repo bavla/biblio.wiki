@@ -894,3 +894,18 @@ Rank    Vertex                       Value   Id
         50     16531                    663.0000   datum
 
 ```
+
+### Main Path
+
+* Ker nimamo krepkih komponent, nam CiteR omrežja ni treba pretvarjati z uporabo transformacije preprint
+* V naslednjem koraku an omrežju CiteR izračunamo SPC uteži (https://github.com/bavla/biblio/wiki/mark#izra%C4%8Dun-spc-ute%C5%BEi)
+* 
+### SPC
+![Main path iz inkscapa](https://user-images.githubusercontent.com/88282373/177826725-5c8e4c8e-12e5-45b2-9624-59132e74a9f4.svg)
+
+
+### CPM
+![image](https://user-images.githubusercontent.com/88282373/177820957-a992692d-333f-454e-b44d-7b96da5fa5d6.png)
+
+
+* 
