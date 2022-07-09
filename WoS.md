@@ -1,5 +1,7 @@
 # Analiza WoS
 
+https://github.com/bavla/biblio/tree/master/Pajek/R
+
 ### Uvod
 * po WoSu iskali keywords "handball"
 * s programom WoS2Pajek predelali v omrežje
