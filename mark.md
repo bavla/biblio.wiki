@@ -365,7 +365,7 @@ plot(year,freq, type="b",
      cex=1,main="Publications per year", pch=19,
      xlab="Leto izdaje", ylab = "Št. izdanih člankov")
 ```
-![Clanki po letih](https://user-images.githubusercontent.com/88282373/165969196-4e4c2c0b-17e2-4677-b2c7-0c70ee250406.png)
+![image](https://user-images.githubusercontent.com/88282373/178280120-b9dbd4a3-61eb-4cf7-8024-cad57d700ca9.png)
 
 ### Dela in avtorji
 * za vsa dela izračunat izhodne stopnje in izračunat največje
