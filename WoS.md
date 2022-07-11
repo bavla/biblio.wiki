@@ -911,3 +911,8 @@ Rank    Vertex                       Value   Id
 
 ### Program za ustvarjanje cvja s net filom
 * https://github.com/bavla/biblio/tree/master/Pajek/R
+
+### Otoki
+
+* na CiteR izračunam SPC
+* Network/create partition/islands/generate network with islands[ON]
