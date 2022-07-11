@@ -823,7 +823,7 @@ Rank    Vertex                       Value   Id
    23    30 
     1     1 
 ```
-![image](https://user-images.githubusercontent.com/88282373/178274465-aa6bad4c-57dc-4bd3-b155-286fc5e7e7cd.png)
+![image](https://user-images.githubusercontent.com/88282373/178280501-4a2a19b5-b241-4de2-b9bf-b1715794ee0b.png)
 
 
 ### Dela z največjim številom soavtorjev
