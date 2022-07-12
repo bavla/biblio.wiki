@@ -920,7 +920,7 @@ Rank    Vertex                       Value   Id
 * Network/create partition/islands/generate network with islands[ON]
 
 ### Izdaje po letih (hits + citations)
-![image](https://user-images.githubusercontent.com/88282373/178505952-f9a5857b-ff04-4acc-bf6b-dd555467dfb7.png)
+![image](https://user-images.githubusercontent.com/88282373/178507528-f93ae84c-7b20-427f-934b-79e864777bac.png)
 
 ### Izdaje po letih (hits)
 ![image](https://user-images.githubusercontent.com/88282373/178507340-306e9f5a-f042-488f-98fa-2f06c8590e1f.png)
