@@ -918,3 +918,10 @@ Rank    Vertex                       Value   Id
 
 * na CiteR izračunam SPC
 * Network/create partition/islands/generate network with islands[ON]
+
+### Izdaje po letih (hits + citations)
+![image](https://user-images.githubusercontent.com/88282373/178505952-f9a5857b-ff04-4acc-bf6b-dd555467dfb7.png)
+
+### Izdaje po letih (hits)
+
+
