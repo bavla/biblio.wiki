@@ -923,5 +923,7 @@ Rank    Vertex                       Value   Id
 ![image](https://user-images.githubusercontent.com/88282373/178505952-f9a5857b-ff04-4acc-bf6b-dd555467dfb7.png)
 
 ### Izdaje po letih (hits)
+![image](https://user-images.githubusercontent.com/88282373/178507340-306e9f5a-f042-488f-98fa-2f06c8590e1f.png)
+
 
 
