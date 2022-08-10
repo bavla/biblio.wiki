@@ -4,6 +4,10 @@ https://en.wikipedia.org/wiki/Cosine_similarity
 
 https://link.springer.com/article/10.1007/s11192-012-0940-1
 
+From the matching matrix/network Co:
+
+S[u,v] = Co[u,v]/sqrt(Co[u,u]*Co[v,v])
+
 ## Standard Salton cosine index
 
 If all diagonal entries of the matching matrix/network Co are positive the Salton matrix can be computed as follows:
