@@ -1,5 +1,8 @@
 # Salton cosine index
 
+https://en.wikipedia.org/wiki/Cosine_similarity
+
+
 ## Standard Salton cosine index
 
 If all diagonal entries of the matching matrix/network Co are positive the Salton matrix can be computed as follows:
