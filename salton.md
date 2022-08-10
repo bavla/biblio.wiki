@@ -1,6 +1,6 @@
 # Salton cosine index
 
-D = diag(1/max(1,sqrt(diag(N,v)))
+D = diag(1/max(1,sqrt(Co[v,v]))
 
 S = D * Co * D
 
