@@ -2,6 +2,7 @@
 
 https://en.wikipedia.org/wiki/Cosine_similarity
 
+https://www.sciencedirect.com/science/article/pii/S0378873321000630
 
 ## Standard Salton cosine index
 
