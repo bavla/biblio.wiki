@@ -20,13 +20,22 @@ n is the number of nodes in the network Co.
 ```
 select/read projection network Co
 Network/Create Vector/Get loops = V1
-Vector/Transform/Absolute+Sqrt
+Vector/Transform/Absolute+Sqrt = V2
 Vector/Transform/Invert = V3; D = diag(V3)
+select V1
+File/Vector/Dispose
+select V2
+File/Vector/Dispose
 Operations/Network+Vector/Vector#Network/Output = D * Co
 Operations/Network+Vector/Vector#Network/Input = (D * Co) * D 
+File/Network/Change label [Salton]
+select V3
+File/Vector/Dispose
+select D * Co
+File/Network/Dispose
 ```
 
-## Salton cosine index from coappearance matrix with isolates
+## Salton cosine index from co-appearance matrix with isolates
 
 In a network with isolates (works without an author in WA network) the corresponding rows and columns in the matrix Co are null. To avoid the division by zero we define
 
