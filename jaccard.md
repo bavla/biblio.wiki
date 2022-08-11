@@ -17,7 +17,6 @@ select B
 Operations/Network+Vector/Vector#Network/Input = S2
 select B
 File/Network/Dispose
-select D
 File/Vector/Dispose
 select S1 as First
 select S2 as Second
@@ -33,8 +32,8 @@ select S3
 File/Network/Dispose
 select Co as First
 select S4 as Second
-Networks/Cross-intersection/Subtract = J
-File/Network/Relabel [Jaccard]
+Networks/Cross-intersection/Divide = J
+File/Network/Change label [Jaccard]
 select S4
 File/Network/Dispose
 ```
