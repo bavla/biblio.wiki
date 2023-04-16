@@ -2,9 +2,10 @@
 * [Handball](https://github.com/bavla/biblio/wiki/handball/mark)
 * [WoS](https://github.com/bavla/biblio/wiki/WoS)
 * [Scopus 2 Wos](https://github.com/bavla/biblio/tree/master/Scopus2WoS)
+
 https://github.com/bavla/SocNet/wiki
 
-We searched with a query "handball" in WoS and Scopus.
+We searched with the query "handball" in WoS and Scopus.
 
 ## Scopus to WoS
 ```
