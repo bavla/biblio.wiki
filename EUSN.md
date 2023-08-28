@@ -94,5 +94,90 @@ Izdelava tabele
         60     0.090000000	18.200000000      20.0000   SCHUURMA_A
 '''
 
+### Razporejeni glede na dejanski prispevek
+'''
+  Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1         2                     41.4948   DUCKWORT_A
+         2         6                     40.9333   BERNETT_H
+         3         1                     38.9955   KRIEGER_J
+         4        11                     33.8373   GROSSET_Y
+         5         3                     29.8794   [ANONYMO
+         6        28                     26.0000   PFISTER_G
+         7        12                     25.5278   GUTTMANN_A
+         8        25                     25.4500   MILLERMA_G
+         9        23                     24.7778   LUCAS_J
+        10        30                     24.4444   RAIOLA_G
+        11        27                     22.4623   OWEN_D
+        12        18                     22.0845   KREBS_H
+        13        39                     20.8333   BENCTEUX_P
+        14        43                     20.3333   CINAR_C
+        15        46                     20.2500   OOMMEN_A
+        16        44                     20.2000   FOX_E
+        17        20                     20.0000   KRUGER_A
+        18        14                     19.9294   HEIMERZH_P
+        19        49                     19.4762   SANAL_H
+        20        57                     19.2000   CRISTINA_H
+        21         7                     18.9079   BOLLING_H
+        22        32                     18.3381   KOC_H
+        23        60                     18.2000   KUNST-_G
+        24        64                     18.1250   ESTRIGA_M
+        25        36                     17.9742   AYDOS_L
+        26        47                     17.7833   OZGONUL_E
+        27        15                     17.1202   HERZOG_M
+        28        86                     17.0000   BIENER_K
+        29        84                     17.0000   PHILIPSE_H
+        30        26                     16.7429   NIELSEN_N
+        31        73                     16.5000   GARGANTA_J
+        32         4                     16.3885   BERG-SOR_I
+        33        88                     16.2500   JACKSON_D
+        34        21                     15.9667   LARGE_D
+        35        35                     15.6429   AYCAN_K
+        36        40                     15.4857   BILGE_M
+        37        92                     15.2000   KOPLAN_J
+        38       100                     15.1250   MALIA_J
+        39       111                     15.0000   CASTRO_F
+        40        70                     14.8333   FEU
+        41        17                     14.6242   KEYS_B
+        42        53                     14.5833   UZ_A
+        43        90                     14.3333   JORGENSE_U
+        44       123                     14.0000   KJONNIKS_L
+        45       118                     14.0000   GONZALEZ_M
+        46       117                     14.0000   GARCIA-A_A
+        47        52                     13.8667   SONMEZ_G
+        48        38                     13.8444   BALDI_S
+        49        74                     13.7833   GRECO_P
+        50        67                     13.7500   AQUINO_R
+        51        58                     13.5262   NARCIS_N
+        52        71                     13.5000   FLICK_U
+        53        42                     13.3512   CARROLL_C
+        54        41                     13.2667   BRIAN_S
+        55         5                     13.2639   BERLIN_O
+        56       158                     13.0000   MURACHOV_J
+        57        83                     12.8338   VANGALEN_W
+        58         8                     12.7663   BRICHFOR_M
+        59        62                     12.7500   TROFIN_E
+        60       125                     12.7500   LARA_D
+        61        85                     12.6861   ANDRENSA_A
+        62        24                     12.4679   MANDELL_R
+        63        94                     12.4500   MAEHLUM_S
+        64        79                     12.4000   PURDY_L
+        65        87                     12.3333   CHAN_K
+        66        50                     12.3095   SCHUURMA_A
+        67       127                     12.2361   LOHSE_K
+        68        98                     12.0333   WOLF_G
+        69       182                     12.0000   CARR_A
+        70       176                     12.0000   BAILEY_S
+        71       175                     12.0000   ASHWORTH_A
+        72       163                     12.0000   REINOLD_M
+        73       106                     11.6583   BEBETSOS_G
+        74        34                     11.6190   ARINC_K
+        75       114                     11.5333   DEVIS_J
+        76        54                     11.5026   VANDEN_T
+        77       183                     11.5000   COOPER_R
+        78        78                     11.3861   MESQUITA_I
+        79         9                     11.2774   CHAPPELE_E
+        80        69                     11.1917   BUNKER_D
+
 
 
