@@ -7,3 +7,4 @@
   * [mark](https://github.com/bavla/biblio/wiki/mark)
   * [WoS](https://github.com/bavla/biblio/wiki/WoS)
   * [EUSN2023](https://github.com/bavla/biblio/wiki/EUSN)
+  * [Kazalo](https://github.com/bavla/biblio/wiki/kazalo)
