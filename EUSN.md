@@ -180,4 +180,110 @@ Izdelava tabele
         80        69                     11.1917   BUNKER_D
 
 
+### PS sredice
+* izberem omrežje sodelovanja
+* Network/Create Vector/Generalized Core/Sum/All
+* Pogledamo info vectorja in vidimo glede na kateri threshold vzamemo avtorje - Vector/Make partition/By intervals/Selected threeshold/stevilo
+* Izberemo izlocene enote - Operations/Netwrok + Partition/Extract/Subnetwork
+* Dobili smo sredično razbitje
+* Uporabim začeten weighted degree vector in partition od vektorja - Operations/Vector + partition/Extract subvector/2
+* Izločim zanke
+* narišem omrežje - Draw/Network + First partition + First vector
+
+![Sodelovanja 95](https://github.com/bavla/biblio/assets/88282373/ba41cc59-8c95-458c-b9e2-f370775539b0)
+
+Stroga normalizacija
+* osnovno omrežje -> norm2p
+* izberem Transponiranega normaliziranega in storgo normaliziranega
+* zmnožim omrežji
+* zbrišem zanke
+
+### Stroge sredice vrednosti
+'''
+   Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1        54                     10.0000
+         2      1570                     10.0000
+         3      1723                      9.5016
+         4      1624                      9.5016
+         5      1094                      9.5016
+         6      1693                      5.6667
+         7      1692                      5.6667
+         8       502                      4.8823
+         9       975                      4.8823
+        10      3842                      4.8823
+        11       854                      4.8823
+        12       357                      4.6667
+        13      1294                      4.6667
+        14      1954                      4.5864
+        15      1114                      4.5864
+        16       429                      4.5096
+        17      6375                      4.0000
+        18      6374                      4.0000
+        19       921                      3.9333
+        20      5297                      3.9333
+        21       919                      3.8238
+        22       496                      3.7476
+        23      2829                      3.7476
+        24       388                      3.6870
+        25      1715                      3.6667
+        26       206                      3.6667
+        27      6571                      3.6667
+        28      1386                      3.6000
+        29       564                      3.6000
+        30      2189                      3.2667
+        31      1507                      3.2437
+        32      1451                      3.1667
+        33      1432                      3.1667
+        34     19068                      3.1333
+        35      3764                      3.0000
+        36      3319                      3.0000
+        37      5496                      3.0000
+        38      2281                      3.0000
+        39       973                      3.0000
+        40      5376                      3.0000
+        41      4490                      3.0000
+        42      1099                      3.0000
+        43      1690                      3.0000
+        44       286                      3.0000
+        45      3982                      2.9333
+        46     20209                      2.9333
+        47      3171                      2.7643
+        48      5337                      2.7643
+        49      2538                      2.7643
+        50      8441                      2.7643
+        51       484                      2.7244
+        52       442                      2.7244
+        53      3418                      2.7067
+        54      9174                      2.7067
+        55       367                      2.6667
+        56        78                      2.6667
+        57      4706                      2.6667
+        58       814                      2.6667
+        59       513                      2.6667
+        60      9826                      2.6667
+        61      2681                      2.6667
+        62      2680                      2.6667
+        63      2679                      2.6667
+        64       253                      2.6619
+        65      1677                      2.6619
+        66      2487                      2.6619
+        67      2046                      2.6333
+        68       243                      2.6333
+        69      2068                      2.6333
+        70       432                      2.6048
+        71       476                      2.6000
+        72       474                      2.6000
+        73       910                      2.6000
+        74      1540                      2.6000
+        75       380                      2.6000
+        76      1195                      2.6000
+        77      1903                      2.5619
+        78      2065                      2.5619
+        79      2064                      2.5619
+        80      1095                      2.5333
+'''
+
+
+
 
