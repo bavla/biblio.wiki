@@ -285,6 +285,61 @@ Stroga normalizacija
 
 '''
 
+### Avtorji, ki so skupaj napisali največ del
+* izberem WAr in transporniran WAr (Network/2-mode network/Transpose 2-mode)
+* zmnožim omrežji Netwroks/Multiply networks
+* pogledam info omrežja, da vidim od katere vrednosti naprej je malo sooavtorstev, ki jih bi lažje prikazal
+* izvržem zanke
+* npr. 10x soavtorstev, izvlečem vrednosti višje od 10 - Network/Create new network/Transform/Remove/Lines with values/Lower than/10
+* Partition/Degree/All 
+* Izvržem tiste, ki imajo degree 0, Operations/Netwrok + Partition/Extract/1./1-*
+* Network/Create New network/Components/Weak
+* Spremenim usmerjene v neusmerjene povezave -> narišem omrežje, označim povezave s števili
+![Soavtorstva vec10](https://github.com/bavla/biblio/assets/88282373/18a6f119-46d5-4f50-bc07-bf934a0a4e3c)
+
+* izločim določeno omrežje
+* na info partiiona pogledam katetero je razbitje, ki ga želim izločit
+* Operations/Extract/Številka razbitja
+![Soavtorstva razbitje 90](https://github.com/bavla/biblio/assets/88282373/0cb87cbe-0a02-4f29-973e-a7262b5666ab)
+
+### Otoki
+* izberem omrežje strogih soavtorstem, dam v neusmerjene povezave
+* vklopimo stikalo - Netwrok/Create Partition/Islands/Generate network with islands
+* Generiram otoke - Netwrok/Create Partition/Islands/Line weights (izbral sem 5 in 30)
+* Uredim otoke po velikosti - Partition/Canopnical Partition/With decreased frequencies
+* Izločim samostojna vozliščac - Operations/Network + partitions/Extract
+
+* indetificiram določenega avtorja - Network/Info/Vertex Label -> Vertex Number, s tem dobim na katerem mestu je določen avtor
+* pogledam kateremu otoku pripada avtor - lupa in pogledam stevilko
+
+### Normalizacija
+* preberem omrezje WKr
+* info, pogledam stevilo vrstic
+* pozenem macro norma2.mcr - vnesem stevilo vrstic
+
+Kako dobim Cn
+* transponiram normalizirano omrežje - Netwrok/Two Mode/Transpose Two mode
+* izbrem transponirano in normalizirano omrežje
+* pomnožim omrežji - Networks/Multiply Networks
+* Pri ustvarjanju omrežij moram odstraniti loope in simetrizirat (z vsoto) - ostalo enako kot pri prejsnjem omrezju
+
+### Kaywords - Prerez 100
+* lower than
+* degree
+* extract
+![keywords - cut100](https://github.com/bavla/biblio/assets/88282373/f0151d70-fd13-4cd6-8fba-f890cc0f80a2)
+
+### Keywords - otoki
+* Naredim otoke kot prej
+* Pogledam kje je handball in ga odstranim, da vidim povezave z ostalimi točkami
+
+### Keywords - sredice
+* Vector/Generalized core/Sum/All
+
+
+
+
+
 
 
 
