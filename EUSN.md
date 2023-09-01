@@ -312,6 +312,25 @@ Stroga normalizacija
 * indetificiram določenega avtorja - Network/Info/Vertex Label -> Vertex Number, s tem dobim na katerem mestu je določen avtor
 * pogledam kateremu otoku pripada avtor - lupa in pogledam stevilko
 
+#### Zanimivi otoki
+![otok 58](https://github.com/bavla/biblio/assets/88282373/2fa01a42-0e54-46f8-bd98-c418e6916605)
+* Glavni avtor: Dinko Vuleta - https://www.kif.unizg.hr/djelatnici/dinko.vuleta
+* Področje raziskovanja: Kineziologija v povezavi z rokometom
+
+![Otok 1](https://github.com/bavla/biblio/assets/88282373/bf548419-5409-4fd8-a688-a558f72093d7)
+* Glavni avtor: Timothy E. Hewett - https://www.researchgate.net/profile/Timothy-Hewett
+* Področje raziskovanja: Športna medicina
+* Glavna soavtorja: Gregory D. Myer (https://scholar.google.com/citations?user=dxI8iXEAAAAJ&hl=en), Kevin R. Ford (https://scholar.google.com/citations?user=xL2RzG0AAAAJ&hl=en)
+
+![Otok 14](https://github.com/bavla/biblio/assets/88282373/034fd549-e783-4bd3-806c-0784b32b5baf)
+* Glavni avtor: Gonzalez-Badillo JJ - https://scholar.google.es/citations?user=xmX0Wq4AAAAJ&hl=es
+* Področje raziskovanja: Strength Training, Sport science
+
+![Otok 7](https://github.com/bavla/biblio/assets/88282373/2558483b-cd92-4f7c-bfc6-962ce5617151)
+* Glavna avtorja: Wolf Petersen - https://scholar.google.si/citations?user=74X8-xUAAAAJ&hl=sl&oi=sra, Thore Zantop
+* Področje raziskovanja: Ortopedija, Poškodbe v športu
+
+
 ### Postopek Keywords 
 Normalizacija
 * preberem omrezje WKr
