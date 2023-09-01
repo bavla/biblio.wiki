@@ -29,7 +29,7 @@ Izdelava tabele
 * Še 2x ponovim za Weighted dgeree in soeldoivalnost
 
 ### Avtorji glede na sodelovanje produktivnost
-'''
+```
  	Rank    Sodelovalnost	Weighted degree  Degree   Id
 --------------------------------------------------------
          1     0.580693670	38.995488722      93.0000   KRIEGER_J
@@ -92,10 +92,10 @@ Izdelava tabele
         58     0.323690476	13.526190476      20.0000   SONMEZ_G
         59     0.545654762	9.086904762       20.0000   SEVIM_Y
         60     0.090000000	18.200000000      20.0000   SCHUURMA_A
-'''
+```
 
 ### Razporejeni glede na dejanski prispevek
-'''
+```
   Rank    Vertex                       Value   Id
 --------------------------------------------------------
          1         2                     41.4948   DUCKWORT_A
@@ -178,7 +178,7 @@ Izdelava tabele
         78        78                     11.3861   MESQUITA_I
         79         9                     11.2774   CHAPPELE_E
         80        69                     11.1917   BUNKER_D
-
+```
 
 ### PS sredice
 * izberem omrežje sodelovanja
@@ -199,7 +199,7 @@ Stroga normalizacija
 * zbrišem zanke
 
 ### Stroge sredice vrednosti
-'''
+```
  Rank    Vertex                       Value   Id
 --------------------------------------------------------
          1        54                     10.0000   VANDEN_T
@@ -283,7 +283,7 @@ Stroga normalizacija
         79      2064                      2.5619   CAMACHO-_M
         80      1095                      2.5333   PETUSHEK_E
 
-'''
+```
 
 ### Avtorji, ki so skupaj napisali največ del
 * izberem WAr in transporniran WAr (Network/2-mode network/Transpose 2-mode)
