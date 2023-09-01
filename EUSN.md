@@ -440,7 +440,139 @@ Kako dobim Cn
         60      exercise	                    6.3127        603
 ```
 
+#### Otoki keywords 3-50
+![keywords otoki](https://github.com/bavla/biblio/assets/88282373/e6ae22ae-52d8-4ce9-b80b-ef7d8d6204cb)
 
+#### Otoki keywords brez top 3
+![otoki keywords brez top3](https://github.com/bavla/biblio/assets/88282373/a454a1ea-c8b3-4446-af1c-bce2a1e3159f)
+
+#### Ustvarjanje omrežja AK - WAr(t) x WKr
+* Preberem WAr in ga normaliziriam -> transponiram
+* kot drugo izberem normalizirano WKr in ju pomnožim -> nAK
+
+#### 
+* izberem razbitje na otoke
+* izberem otok, ki ga želim pogledat
+* Partition/Binarize Pertition/Številka otoka
+* To je zdaj samo rabitje mnozice A
+* Izberem omrežje nAK -> Določim velikost K-ja na Info/Netwrok/Columns -> kopiram
+* Partition/Create Constant Partition/Številka columns od prej in 1
+* Izdelava razbitja SLO -> Kot prvo partition binarized izbranega otoka, kot drugo Constant partition -> Parititons/Fuse partitions
+* Ustvarimo podomrežje -> izberem omrežje nAK in razibtje SLO -> Operations/Network + Partition/Extract/1-* -> dobimo podomrežje ki pripada avotrjem iz otoka
+* Na tem omrežju izračunam weighted indegree
+* Iz tega podomrežja naredimo razbitje 2-mode na A in K -> Network/2-mode/Partition into 2-modes
+* Operations/Vector + Parititon/Extract/2
+* Izberem omrežje nKK (zato, da so vidna imena) -> info vektorja
+
+```
+ Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1         9                      0.3594   handball
+         2       331                      0.2505   play
+         3       153                      0.2420   difference
+         4       351                      0.2160   position
+         5       164                      0.1872   analysis
+         6        59                      0.1848   player
+         7       169                      0.1844   team
+         8       345                      0.1780   significant
+         9        61                      0.1594   result
+        10       287                      0.1573   use
+        11       308                      0.1396   test
+        12       299                      0.1380   performance
+        13       826                      0.1362   statistically
+        14        80                      0.1354   study
+        15       346                      0.1316   variable
+        16       316                      0.1288   physical
+        17       447                      0.1247   activity
+        18        31                      0.1199   body
+        19       528                      0.1166   time
+        20       268                      0.1102   p
+        21       109                      0.1101   aim
+        22       391                      0.1077   male
+        23      1174                      0.1052   composition
+        24        62                      0.1051   determine
+        25       469                      0.1048   research
+        26        69                      0.1032   +
+        27       230                      0.1029   female
+        28      1014                      0.0986   relate
+        29       386                      0.0980   sample
+        30       318                      0.0967   rate
+        31       363                      0.0963   fitness
+        32       317                      0.0952   level
+        33       124                      0.0942   group
+        34       312                      0.0929   elite
+        35       187                      0.0907   different
+        36       488                      0.0903   characteristic
+        37       812                      0.0889   obtain
+        38       332                      0.0858   competition
+        39       244                      0.0852   movement
+        40       602                      0.0848   3
+        41       233                      0.0839   0
+        42      1504                      0.0816   technical
+        43       580                      0.0811   2
+        44       504                      0.0801   shot
+        45       434                      0.0785   assess
+        46       559                      0.0781   01
+        47         8                      0.0771   year
+        48       108                      0.0770   age
+        49       652                      0.0766   average
+        50       342                      0.0765   match
+```
+
+```
+ Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1       179                      0.7972   injury
+         2       575                      0.7032   knee
+         3       230                      0.6789   female
+         4       773                      0.6685   ligament
+         5       755                      0.6628   cruciate
+         6       594                      0.6429   risk
+         7      1166                      0.6128   acl
+         8       767                      0.5981   anterior
+         9       169                      0.5776   team
+        10         9                      0.5731   handball
+        11       265                      0.5687   athlete
+        12       591                      0.5457   prevention
+        13       555                      0.5121   neuromuscular
+        14       221                      0.4751   control
+        15        59                      0.4323   player
+        16       278                      0.4173   high
+        17       106                      0.4117   training
+        18       164                      0.3820   analysis
+        19       286                      0.3728   increase
+        20        80                      0.3568   study
+        21       340                      0.3381   soccer
+        22       953                      0.3295   basketball
+        23       153                      0.3169   difference
+        24       659                      0.3151   factor
+        25      4227                      0.2971   landing
+        26       794                      0.2960   biomechanic
+        27       287                      0.2886   use
+        28        61                      0.2859   result
+        29        11                      0.2841   sport
+        30       572                      0.2788   effect
+        31       578                      0.2607   abduction
+        32       455                      0.2585   program
+        33       220                      0.2539   conclusion
+        34      1086                      0.2537   demonstrate
+        35       692                      0.2537   force
+        36       517                      0.2425   mechanism
+        37       102                      0.2416   purpose
+        38       186                      0.2403   design
+        39        71                      0.2370   1
+        40       532                      0.2365   joint
+        41      1406                      0.2324   reduce
+        42       268                      0.2295   p
+        43      1138                      0.2249   greater
+        44       580                      0.2234   2
+        45      1409                      0.2219   intervention
+        46       251                      0.2218   lower
+        47       602                      0.2170   3
+        48        87                      0.2163   decrease
+        49        58                      0.2162   measure
+        50       147                      0.2131   school
+```
 
 
 
