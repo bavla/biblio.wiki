@@ -27,6 +27,7 @@ Izdelava tabele
 * za obratni vrstni red (padajoči) izberem - Permutation/Mirror Permutation (naredi padajoče)
 * izberem spet Degree in permutacijo - Operations/Vector + Permutation/Reorder Vector
 * Še 2x ponovim za Weighted dgeree in soeldoivalnost
+* wdeg naredim samo da skopiram, ker gre za permautacijo na tem vektorju, za deg naredim izvoz prvih 60 vrednosti iz TextPada
 
 ### Avtorji glede na sodelovanje produktivnost
 ```
@@ -355,6 +356,91 @@ Kako dobim Cn
 
 ### Keywords - sredice
 * Vector/Generalized core/Sum/All
+
+#### Keywords pojavljanje v člankih
+* Narejeni postopki: https://github.com/bavla/SocNet/wiki/CoauthKeys
+* Članek: Towards a systematic description of the field using keywords analysis: main topics in social networks
+
+* izbira omrežja WKr
+* razbitje na obe množici W in K - Network/Two-mode network/Partition
+* normaliziram omrežje - info/št. vrstic, macro/play/norm2
+* transfoniram normalizirano omrežje
+* izberem transponirano in normalitzirano omrežje in ju pomnozim - Networks/Multiply Networks
+* To je zdaj omrežje nKK
+* izberemo normalizirno omrežje in izračunam vektor vhodnih stopenj - Vector/Degree/input
+* ven poberem Keywords del - Operations/Vector + Partition/Extract/2
+* isto naredimo z weighted degree, razlika weighted degree
+* Naredimo permutacijo za Wdeg - izberem Wdeg - Vector/Make permutation -> Permutation/Mirror Permutation -> shraqnim vektor degree.vec
+* Izberem Vektor extracted degree (navaden) - Operations/Vector + Permutation/Reorder
+* Nredim info +60 za wdeg extracted in skopiram v text pad
+* uvozim degree.vec in prvih 60 vrednosti skopiram zraven wdeg
+
+```
+      Rank    Vertex                            Weighted degree| Degree
+--------------------------------------------------------
+         1      handball	                   53.3204        2888
+         2      player	                   	   27.7675        2033
+         3      study	                   	   24.8481        2213
+         4      team		                   22.8018        1651
+         5      sport	                   	   21.3032        1803
+         6      result	                           19.2120        1799
+         7      performance	                   16.3606        1392
+         8      use		                   15.8454        1490
+         9      injury	                  	   13.9686        1031
+        10      athlete	                   	   13.2078        1208
+        11      female	                   	   12.7995        994
+        12      training	                   12.7945        1089
+        13      analysis	                   12.7104        1142
+        14      difference	                   11.8686        1114
+        15      effect	                  	   11.2906        914
+        16      test		                   11.0310        1062
+        17      0		                   11.0190        1197
+        18      aim		                   10.8468        1014
+        19      method	                  	   10.4889        1026
+        20      elite	                   	   10.4638        868
+        21      1		                    9.9580        1072
+        22      significant	                    9.9273        974
+        23      2		                    9.8773        1036
+        24      male		                    9.5901        881
+        25      year		                    9.5155        940
+        26      level	                   	    9.3332        867
+        27      group	                    	    9.2978        916
+        28      p		                    9.2891        984
+        29      conclusion	                    9.1859        993
+        30      different	                    9.1122        797
+        31      age		                    8.8219        891
+        32      physical	                    8.7570        824
+        33      time		                    8.7093        806
+        34      compare	                   	    8.4776        848
+        35      measure	                  	    8.4689        817
+        36      3		                    8.4367        900
+        37      perform	                  	    8.2012        805
+        38      soccer	                  	    8.0059        750
+        39      increase	                    7.7239        782
+        40      game		                    7.5818        576
+        41      basketball	                    7.4941        660
+        42      strength	                    7.4579        673
+        43      high		                    7.4281        747
+        44      risk		                    7.3647        722
+        45      knee		                    7.2260        660
+        46      ligament	                    7.2181        630
+        47      control	                   	    7.1534        697
+        48      <		                    7.1079        772
+        49      purpose	                   	    7.1067        680
+        50      play		                    7.0790        606
+        51      analyse	                  	    7.0070        627
+        52      lower	                   	    6.9895        699
+        53      datum	                    	    6.9334        663
+        54      cruciate	                    6.7918        597
+        55      factor	                    	    6.7799        625
+        56      base		                    6.6291        614
+        57      throw	                    	    6.5802        477
+        58      jump		                    6.5124        615
+        59      5		                    6.4979        713
+        60      exercise	                    6.3127        603
+```
+
+
 
 
 
