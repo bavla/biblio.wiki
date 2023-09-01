@@ -312,7 +312,8 @@ Stroga normalizacija
 * indetificiram določenega avtorja - Network/Info/Vertex Label -> Vertex Number, s tem dobim na katerem mestu je določen avtor
 * pogledam kateremu otoku pripada avtor - lupa in pogledam stevilko
 
-### Normalizacija
+### Postopek Keywords 
+Normalizacija
 * preberem omrezje WKr
 * info, pogledam stevilo vrstic
 * pozenem macro norma2.mcr - vnesem stevilo vrstic
