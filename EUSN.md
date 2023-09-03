@@ -707,11 +707,141 @@ Kako dobim Cn
 
 #### Island 2
 ![Island 2](https://github.com/bavla/biblio/assets/88282373/9fbd679c-b202-40d4-825c-8cfb943f41e3)
+```
+  Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1         9                      1.2197   handball
+         2       179                      1.1737   injury
+         3       169                      0.8883   team
+         4        59                      0.7427   player
+         5        80                      0.6459   study
+         6        11                      0.5922   sport
+         7       230                      0.5858   female
+         8       575                      0.5624   knee
+         9       773                      0.5204   ligament
+        10       755                      0.4906   cruciate
+        11       594                      0.4883   risk
+        12      1166                      0.4815   acl
+        13       591                      0.4579   prevention
+        14       265                      0.4449   athlete
+        15       312                      0.4222   elite
+        16       243                      0.4128   method
+        17        61                      0.4086   result
+        18       287                      0.3942   use
+        19       164                      0.3911   analysis
+        20        71                      0.3762   1
+        21       233                      0.3674   0
+        22       221                      0.3663   control
+        23       517                      0.3632   mechanism
+        24       220                      0.3601   conclusion
+        25       602                      0.3551   3
+        26       532                      0.3548   joint
+        27      1441                      0.3414   prospective
+        28      1157                      0.3355   football
+        29       214                      0.3203   youth
+        30         8                      0.3146   year
+        31       767                      0.3135   anterior
+        32       340                      0.3116   soccer
+        33       342                      0.3054   match
+        34       187                      0.3007   different
+        35       580                      0.2952   2
+        36       695                      0.2889   kinematic
+        37       267                      0.2865   motion
+        38       358                      0.2855   4
+        39      1139                      0.2798   incidence
+        40       151                      0.2729   base
+        41       523                      0.2640   6
+        42       308                      0.2618   test
+        43      2834                      0.2614   trial
+        44       106                      0.2603   training
+        45       102                      0.2490   purpose
+        46      1444                      0.2485   cohort
+        47       659                      0.2475   factor
+        48      1545                      0.2445   association
+        49       109                      0.2417   aim
+        50       209                      0.2399   10
+        51       511                      0.2352   video
+        52       153                      0.2320   difference
+        53       563                      0.2308   ankle
+        54       528                      0.2307   time
+        55       546                      0.2294   mean
+        56        58                      0.2282   measure
+        57       397                      0.2280   5
+        58       186                      0.2271   design
+        59       108                      0.2201   age
+        60       683                      0.2197   jump
+--------------------------------------------------------
+```
 
 #### Otok Petersen
 ![Otok 7](https://github.com/bavla/biblio/assets/88282373/2558483b-cd92-4f7c-bfc6-962ce5617151)
 * Glavna avtorja: Wolf Petersen - https://scholar.google.si/citations?user=74X8-xUAAAAJ&hl=sl&oi=sra, Thore Zantop
 * Področje raziskovanja: Ortopedija, Poškodbe v športu
+```
+Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1        11                      0.0949   sport
+         2       179                      0.0949   injury
+         3       169                      0.0949   team
+         4        80                      0.0949   study
+         5         9                      0.0949   handball
+         6       591                      0.0949   prevention
+         7       575                      0.0843   knee
+         8       517                      0.0832   mechanism
+         9       773                      0.0824   ligament
+        10       265                      0.0756   athlete
+        11       683                      0.0724   jump
+        12       245                      0.0715   non
+        13        59                      0.0715   player
+        14       106                      0.0715   training
+        15       755                      0.0715   cruciate
+        16      1166                      0.0715   acl
+        17       220                      0.0674   conclusion
+        18       563                      0.0649   ankle
+        19       110                      0.0632   contact
+        20       927                      0.0618   situation
+        21       230                      0.0599   female
+        22       455                      0.0599   program
+        23       767                      0.0599   anterior
+        24        61                      0.0549   result
+        25       243                      0.0549   method
+        26      1406                      0.0539   reduce
+        27       109                      0.0538   aim
+        28       340                      0.0538   soccer
+        29        71                      0.0527   1
+        30      1139                      0.0522   incidence
+        31       580                      0.0522   2
+        32      1147                      0.0516   rupture
+        33       788                      0.0504   occur
+        34       594                      0.0499   risk
+        35       426                      0.0487   ball
+        36      1441                      0.0479   prospective
+        37       221                      0.0442   control
+        38       287                      0.0437   use
+        39       607                      0.0436   report
+        40       278                      0.0435   high
+        41       176                      0.0426   injure
+        42       318                      0.0426   rate
+        43      1419                      0.0420   severe
+        44      1524                      0.0419   foot
+        45       251                      0.0418   lower
+        46       425                      0.0417   european
+        47        29                      0.0408   include
+        48       300                      0.0405   exercise
+        49      1577                      0.0399   frequent
+        50       532                      0.0391   joint
+        51      1086                      0.0387   demonstrate
+        52       351                      0.0384   position
+        53        91                      0.0384   specific
+        54       502                      0.0382   prevent
+        55      1303                      0.0379   case
+        56       391                      0.0377   male
+        57      4227                      0.0377   landing
+        58      1077                      0.0354   season
+        59        85                      0.0351   muscle
+        60       555                      0.0333   neuromuscular
+--------------------------------------------------------
+```
 
 
 
