@@ -313,25 +313,6 @@ Stroga normalizacija
 * indetificiram določenega avtorja - Network/Info/Vertex Label -> Vertex Number, s tem dobim na katerem mestu je določen avtor
 * pogledam kateremu otoku pripada avtor - lupa in pogledam stevilko
 
-#### Zanimivi otoki
-![otok 58](https://github.com/bavla/biblio/assets/88282373/2fa01a42-0e54-46f8-bd98-c418e6916605)
-* Glavni avtor: Dinko Vuleta - https://www.kif.unizg.hr/djelatnici/dinko.vuleta
-* Področje raziskovanja: Kineziologija v povezavi z rokometom
-
-![Otok 1](https://github.com/bavla/biblio/assets/88282373/bf548419-5409-4fd8-a688-a558f72093d7)
-* Glavni avtor: Timothy E. Hewett - https://www.researchgate.net/profile/Timothy-Hewett
-* Področje raziskovanja: Športna medicina
-* Glavna soavtorja: Gregory D. Myer (https://scholar.google.com/citations?user=dxI8iXEAAAAJ&hl=en), Kevin R. Ford (https://scholar.google.com/citations?user=xL2RzG0AAAAJ&hl=en)
-
-![Otok 14](https://github.com/bavla/biblio/assets/88282373/034fd549-e783-4bd3-806c-0784b32b5baf)
-* Glavni avtor: Gonzalez-Badillo JJ - https://scholar.google.es/citations?user=xmX0Wq4AAAAJ&hl=es
-* Področje raziskovanja: Strength Training, Sport science
-
-![Otok 7](https://github.com/bavla/biblio/assets/88282373/2558483b-cd92-4f7c-bfc6-962ce5617151)
-* Glavna avtorja: Wolf Petersen - https://scholar.google.si/citations?user=74X8-xUAAAAJ&hl=sl&oi=sra, Thore Zantop
-* Področje raziskovanja: Ortopedija, Poškodbe v športu
-
-
 ### Postopek Keywords 
 Normalizacija
 * preberem omrezje WKr
@@ -456,14 +437,18 @@ Kako dobim Cn
 * Partition/Binarize Pertition/Številka otoka
 * To je zdaj samo rabitje mnozice A
 * Izberem omrežje nAK -> Določim velikost K-ja na Info/Netwrok/Columns -> kopiram
-* Partition/Create Constant Partition/Številka columns od prej in 1
+* Partition/Create Constant Partition/Številka columns od prej in 1 - to naredim samo 1x
 * Izdelava razbitja SLO -> Kot prvo partition binarized izbranega otoka, kot drugo Constant partition -> Parititons/Fuse partitions
 * Ustvarimo podomrežje -> izberem omrežje nAK in razibtje SLO -> Operations/Network + Partition/Extract/1-* -> dobimo podomrežje ki pripada avotrjem iz otoka
-* Na tem omrežju izračunam weighted indegree
+* Na tem omrežju izračunam weighted indegree - Network/Vector/Weighted degree/indegree
 * Iz tega podomrežja naredimo razbitje 2-mode na A in K -> Network/2-mode/Partition into 2-modes
 * Operations/Vector + Parititon/Extract/2
 * Izberem omrežje nKK (zato, da so vidna imena) -> info vektorja
 
+#### Omrežje Šibila - 57 
+![otok 58](https://github.com/bavla/biblio/assets/88282373/2fa01a42-0e54-46f8-bd98-c418e6916605)
+* Glavni avtor: Dinko Vuleta - https://www.kif.unizg.hr/djelatnici/dinko.vuleta
+* Področje raziskovanja: Kineziologija v povezavi z rokometom
 ```
  Rank    Vertex                       Value   Id
 --------------------------------------------------------
@@ -519,6 +504,11 @@ Kako dobim Cn
         50       342                      0.0765   match
 ```
 
+#### Omrežje 1
+![Otok 1](https://github.com/bavla/biblio/assets/88282373/bf548419-5409-4fd8-a688-a558f72093d7)
+* Glavni avtor: Timothy E. Hewett - https://www.researchgate.net/profile/Timothy-Hewett
+* Področje raziskovanja: Športna medicina
+* Glavna soavtorja: Gregory D. Myer (https://scholar.google.com/citations?user=dxI8iXEAAAAJ&hl=en), Kevin R. Ford (https://scholar.google.com/citations?user=xL2RzG0AAAAJ&hl=en)
 ```
  Rank    Vertex                       Value   Id
 --------------------------------------------------------
@@ -574,6 +564,154 @@ Kako dobim Cn
         50       147                      0.2131   school
 ```
 
+#### J Gonzalez
+![Otok 14](https://github.com/bavla/biblio/assets/88282373/034fd549-e783-4bd3-806c-0784b32b5baf)
+* Glavni avtor: Gonzalez-Badillo JJ - https://scholar.google.es/citations?user=xmX0Wq4AAAAJ&hl=es
+* Področje raziskovanja: Strength Training, Sport science
+```
+ Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1         9                      0.7896   handball
+         2        59                      0.7352   player
+         3        80                      0.5662   study
+         4       169                      0.5290   team
+         5       299                      0.4835   performance
+         6        61                      0.4477   result
+         7        84                      0.4134   velocity
+         8       374                      0.3670   throw
+         9        11                      0.3547   sport
+        10       106                      0.3293   training
+        11       580                      0.3216   2
+        12       109                      0.3185   aim
+        13       849                      0.3095   maximal
+        14       153                      0.3082   difference
+        15       187                      0.3073   different
+        16       512                      0.2783   experience
+        17       108                      0.2732   age
+        18       345                      0.2630   significant
+        19       164                      0.2586   analysis
+        20      1768                      0.2538   m
+        21       426                      0.2495   ball
+        22        31                      0.2449   body
+        23       969                      0.2425   overarm
+        24       692                      0.2413   force
+        25       553                      0.2409   strength
+        26       391                      0.2380   male
+        27       572                      0.2345   effect
+        28       287                      0.2320   use
+        29       102                      0.2257   purpose
+        30       233                      0.2225   0
+        31        18                      0.2216   goal
+        32       695                      0.2108   kinematic
+        33       305                      0.2013   analyse
+        34      1077                      0.1991   season
+        35        71                      0.1971   1
+        36         8                      0.1938   year
+        37       312                      0.1913   elite
+        38       222                      0.1807   compare
+        39       308                      0.1754   test
+        40       234                      0.1753   perform
+        41       440                      0.1736   accuracy
+        42       388                      0.1704   16
+        43      1014                      0.1698   relate
+        44       251                      0.1686   lower
+        45       244                      0.1619   movement
+        46       316                      0.1617   physical
+        47      2564                      0.1612   resistance
+        48       175                      0.1611   comparison
+        49        62                      0.1602   determine
+        50       268                      0.1563   p
+        51       711                      0.1551   height
+        52       230                      0.1543   female
+        53       398                      0.1541   9
+        54       669                      0.1534   coordination
+        55       614                      0.1518   questionnaire
+        56       304                      0.1517   professional
+        57       585                      0.1507   examine
+        58       436                      0.1500   20
+        59        69                      0.1474   +
+        60       151                      0.1470   base
+--------------------------------------------------------
+```
+
+#### All islands 5-30
+![Fully coennected island](https://github.com/bavla/biblio/assets/88282373/2a548685-0574-4e69-a363-f9e24d0a861a)
+
+#### Menyhart
+![54 - menjart](https://github.com/bavla/biblio/assets/88282373/4971b351-727c-4368-a367-1d39e0dda033)
+```
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1        31                      0.0079   body
+         2       126                      0.0079   lead
+         3       251                      0.0079   lower
+         4      2004                      0.0079   recommend
+         5      1997                      0.0079   draw
+         6        61                      0.0079   result
+         7       489                      0.0079   n
+         8       121                      0.0079   identify
+         9      1946                      0.0079   contraction
+        10      1936                      0.0079   screening
+        11      1922                      0.0079   combine
+        12      3805                      0.0079   lifestyle
+        13       944                      0.0079   100
+        14        58                      0.0079   measure
+        15       233                      0.0079   0
+        16      3731                      0.0079   ecg
+        17      1856                      0.0079   recommendation
+        18       921                      0.0079   stress
+        19      1823                      0.0079   family
+        20       907                      0.0079   referee
+        21      1798                      0.0079   significance
+        22       896                      0.0079   psychological
+        23        55                      0.0079   history
+        24      6992                      0.0079   plaque
+        25      6991                      0.0079   cct
+        26      6990                      0.0079   myocardial
+        27      6989                      0.0079   coronary
+        28      6988                      0.0079   9years
+        29      6987                      0.0079   bridge
+        30      6986                      0.0079   cardiology
+        31      6985                      0.0079   antihypertensive
+        32      6984                      0.0079   holter
+        33      6983                      0.0079   dyslipidaemia
+        34      6982                      0.0079   cmr
+        35      6981                      0.0079   precompetition
+        36      6980                      0.0079   monitorization
+        37       108                      0.0079   age
+        38      3482                      0.0079   38%
+        39      3477                      0.0079   echocardiography
+        40       867                      0.0079   blood
+        41       866                      0.0079   undergo
+        42       107                      0.0079   hour
+        43      1713                      0.0079   percentage
+        44       106                      0.0079   training
+        45       842                      0.0079   rest
+        46       104                      0.0079   change
+        47       209                      0.0079   10
+        48      6628                      0.0079   58%
+        49       820                      0.0079   week
+        50       811                      0.0079   importance
+        51      3239                      0.0079   therapy
+        52       201                      0.0079   modify
+        53      1603                      0.0079   number
+        54       787                      0.0079   tomography
+        55       391                      0.0079   male
+        56      6229                      0.0079   elevate
+        57      1556                      0.0079   examination
+        58      3100                      0.0079   22%
+        59        11                      0.0079   sport
+        60      3069                      0.0079   16%
+--------------------------------------------------------
+```
+
+#### Island 2
+![Island 2](https://github.com/bavla/biblio/assets/88282373/9fbd679c-b202-40d4-825c-8cfb943f41e3)
+
+#### Otok Petersen
+![Otok 7](https://github.com/bavla/biblio/assets/88282373/2558483b-cd92-4f7c-bfc6-962ce5617151)
+* Glavna avtorja: Wolf Petersen - https://scholar.google.si/citations?user=74X8-xUAAAAJ&hl=sl&oi=sra, Thore Zantop
+* Področje raziskovanja: Ortopedija, Poškodbe v športu
 
 
 
