@@ -8,4 +8,5 @@
   * [WoS](https://github.com/bavla/biblio/wiki/WoS)
   * [EUSN2023](https://github.com/bavla/biblio/wiki/EUSN)
   * [Kazalo](https://github.com/bavla/biblio/wiki/kazalo)
+  * [Open Alex](https://github.com/bavla/biblio/wiki/Open Alex)
   * [Analize magistrska](https://github.com/bavla/biblio/wiki/Analize magistrska)
