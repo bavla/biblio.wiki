@@ -408,3 +408,27 @@ https://github.com/bavla/OpenAlex
 --------------------------------------------------------
 Sum (all values):                    381338.0000
 '''
+
+## Program za dopolnjevanje podatkov
+- Shranjen moraš imeti - OpenAlex2.R, kjer so naoisane funkcije za naš program
+- Primer uporabe programa - OpenAlex2PajekCite_Handball.R
+'''
+1. Poženeš 
+- OpenAlex2PajekCite(Q,1,netF="HandballCite1.net")
+
+2. Dobim bazo pomembnih del
+- ko konča z delom poženem HandballCite1.net s Pajkom in poženem makro za dopolnjevanje macro/play/additional_important_works.mcr
+- pogledam določeno število del z info Vector/npr. +300
+- skopiram dela in vzamem samo imena del kot so v OpenAlex, shranim datoteko kot Handball1.csv
+W4285719527
+W2020794622
+W2031647209
+W2168781430
+W1511506129
+W2071666535
+
+3. Dopolnitev 
+- ustvarim novo omrežje OpenAlex2PajekCite s pomočjo prej ustvarjene baze Handball1.csv
+- OpenAlex2PajekCite(Q,2,netF="HandballCite2.net",listF="Handball1.csv")
+- postopek, ki sledi je isti kot v 2. točki, razen da potem prej poganjanjem funkcije OpenAlex2PajekCite, poženem še removeDuplicates("Handball2.csv", "Handball2U.csv"), ki odstrani podvojena dela
+
