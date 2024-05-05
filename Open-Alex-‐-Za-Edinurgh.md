@@ -433,3 +433,8 @@ W2071666535
 - postopek, ki sledi je isti kot v 2. točki, razen da potem prej poganjanjem funkcije OpenAlex2PajekCite, dodam od prejšnega Hanbdall1.csv zadetek in pomenujem Handball2.csv. poženem še removeDuplicates("Handball2.csv", "Handball2U.csv"), ki odstrani podvojena dela
 - nato spet na novo poženem OpenAlex2PajekCite(Q,3,netF="HandballCite3.net",listF="Handball2U.csv")
 
+4. Generiranje omrežij
+- ko sem zadovoljen z dobljenimi deli, ki smo jih dobili z razširjanjem, poženem C:/Users/markb/OneDrive/Vlado/OpenAlex/handball/handball0/OpenAlex2PajekAll.R
+- pomemben je ta del kode 
+OpenAlex2PajekAll(Q,1,netF="handball_network.net",listF="Handball5U.csv")
+
