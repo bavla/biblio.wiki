@@ -430,5 +430,6 @@ W2071666535
 3. Dopolnitev 
 - ustvarim novo omrežje OpenAlex2PajekCite s pomočjo prej ustvarjene baze Handball1.csv
 - OpenAlex2PajekCite(Q,2,netF="HandballCite2.net",listF="Handball1.csv")
-- postopek, ki sledi je isti kot v 2. točki, razen da potem prej poganjanjem funkcije OpenAlex2PajekCite, poženem še removeDuplicates("Handball2.csv", "Handball2U.csv"), ki odstrani podvojena dela
+- postopek, ki sledi je isti kot v 2. točki, razen da potem prej poganjanjem funkcije OpenAlex2PajekCite, dodam od prejšnega Hanbdall1.csv zadetek in pomenujem Handball2.csv. poženem še removeDuplicates("Handball2.csv", "Handball2U.csv"), ki odstrani podvojena dela
+- nato spet na novo poženem OpenAlex2PajekCite(Q,3,netF="HandballCite3.net",listF="Handball2U.csv")
 
