@@ -10,3 +10,4 @@
   * [Kazalo](https://github.com/bavla/biblio/wiki/kazalo)
   * [Open Alex](https://github.com/bavla/biblio/wiki/Open Alex)
   * [Analize magistrska](https://github.com/bavla/biblio/wiki/Analize magistrska)
+  * [Sunbelt](https://github.com/bavla/biblio/wiki/Sunbelt2024)
