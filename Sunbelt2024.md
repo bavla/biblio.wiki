@@ -4,4 +4,3 @@
 * Scopus - 18,634 documents found
 ** query - All fields/handball
 * OpenAlex - 27,650 results
-
